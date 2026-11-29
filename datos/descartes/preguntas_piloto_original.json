@@ -1,0 +1,722 @@
+[
+  {
+    "id": "T31-001",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Según el artículo 35.1 de la Ley 39/2015, ¿cuál de los siguientes actos NO figura en la relación de actos que deben ser motivados?",
+    "opciones": [
+      "Los actos que rechacen pruebas propuestas por los interesados",
+      "Los acuerdos de ampliación de plazos y de realización de actuaciones complementarias",
+      "Los actos que se separen del dictamen de órganos consultivos",
+      "Los actos que acuerden la apertura de un período de información pública"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 35.1 incluye, entre otros, los actos que rechacen pruebas (f), los acuerdos de ampliación de plazos y actuaciones complementarias (e) y los que se separen del dictamen de órganos consultivos (c); no menciona la apertura de información pública.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 35.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a35"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-002",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Conforme al artículo 35.1 de la Ley 39/2015, los actos que deben motivarse lo serán:",
+    "opciones": [
+      "Con sucinta referencia de hechos y fundamentos de derecho",
+      "Con exposición detallada de los hechos probados y de los fundamentos de derecho",
+      "Con referencia a los fundamentos de derecho, sin que sea necesario mencionar los hechos",
+      "Con sucinta referencia de los antecedentes y de la norma que atribuye la competencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El encabezamiento del art. 35.1 exige motivar «con sucinta referencia de hechos y fundamentos de derecho».",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 35.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a35"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-003",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Según el artículo 36.1 de la Ley 39/2015, los actos administrativos se producirán:",
+    "opciones": [
+      "Por escrito en soporte papel o electrónico, a elección del órgano que los dicte",
+      "Por escrito a través de medios electrónicos en todo caso, sin excepción alguna",
+      "Por escrito a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia",
+      "De forma verbal o escrita, debiendo constar por escrito solo cuando lo solicite el interesado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 36.1 establece la forma escrita por medios electrónicos como regla, salvo que la naturaleza del acto exija otra forma más adecuada.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 36.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a36"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-004",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Cuando un órgano administrativo ejerza su competencia de forma verbal, la constancia escrita del acto, cuando sea necesaria, se efectuará y firmará, según el artículo 36.2 de la Ley 39/2015, por:",
+    "opciones": [
+      "El titular del órgano que haya dictado el acto de forma verbal",
+      "El titular del órgano inferior o funcionario que la reciba oralmente",
+      "El secretario del órgano o, en su defecto, el funcionario de mayor rango",
+      "El superior jerárquico del órgano que haya dictado el acto"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 36.2 atribuye la constancia escrita al titular del órgano inferior o funcionario que reciba el acto oralmente, expresando la autoridad de la que procede.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 36.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a36"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-005",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "De acuerdo con el artículo 37 de la Ley 39/2015, una resolución administrativa de carácter particular que vulnere lo establecido en una disposición reglamentaria es:",
+    "opciones": [
+      "Anulable, aunque proceda de un órgano de igual o superior jerarquía",
+      "Válida si procede de un órgano de superior jerarquía al que dictó el reglamento",
+      "Anulable y convalidable por el órgano que dictó la disposición general",
+      "Nula"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 37.2 declara nulas las resoluciones que vulneren una disposición reglamentaria, y el 37.1 aclara que ello es así aunque procedan de un órgano de igual o superior jerarquía.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 37.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a37"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-006",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Según el artículo 39.1 de la Ley 39/2015, los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán válidos y producirán efectos:",
+    "opciones": [
+      "Desde la fecha de su notificación al interesado, en todo caso",
+      "Desde el día siguiente al de su notificación o publicación",
+      "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa",
+      "Desde que adquieran firmeza en vía administrativa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 39.1 fija la producción de efectos desde la fecha en que se dicten, salvo que el propio acto disponga otra cosa.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 39.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-007",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Conforme al artículo 39.3 de la Ley 39/2015, podrá otorgarse excepcionalmente eficacia retroactiva a los actos:",
+    "opciones": [
+      "Cuando se dicten en sustitución de actos anulados",
+      "Cuando se dicten en ejecución de una disposición sancionadora posterior",
+      "Cuando lo acuerde el superior jerárquico por razones de urgencia",
+      "Cuando produzcan efectos desfavorables y así lo exija el interés público"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 39.3 permite la retroactividad de los actos dictados en sustitución de actos anulados y de los que produzcan efectos favorables al interesado, con los límites que señala.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 39.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-008",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Según el artículo 40.2 de la Ley 39/2015, toda notificación deberá ser cursada dentro del plazo de:",
+    "opciones": [
+      "Cinco días a partir de la fecha en que el acto haya sido dictado",
+      "Diez días a partir de la fecha en que el acto haya sido dictado",
+      "Quince días a partir de la fecha en que el acto haya sido dictado",
+      "Diez días a partir de la fecha en que el acto sea firme"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 40.2 establece que la notificación se cursará en el plazo de diez días desde que se dictó el acto.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 40.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-009",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "En la notificación en papel en el domicilio del interesado, si este no se halla presente, ¿quién puede hacerse cargo de ella según el artículo 42.2 de la Ley 39/2015?",
+    "opciones": [
+      "Cualquier persona mayor de dieciocho años que se encuentre en el domicilio y haga constar su identidad",
+      "Cualquier persona mayor de dieciséis años que acredite su relación con el interesado",
+      "Cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad",
+      "Solo el cónyuge o un familiar mayor de edad que conviva con el interesado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 42.2 permite que se haga cargo cualquier persona mayor de catorce años que esté en el domicilio y haga constar su identidad.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 42.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-010",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Si nadie se hace cargo de una notificación en papel en el domicilio, el intento se repetirá por una sola vez y en una hora distinta, según el artículo 42.2 de la Ley 39/2015:",
+    "opciones": [
+      "Dentro de los dos días siguientes, con un margen de al menos tres horas entre ambos intentos",
+      "Dentro de los cinco días siguientes, con un margen de al menos dos horas entre ambos intentos",
+      "Dentro de los tres días siguientes, con un margen de al menos dos horas entre ambos intentos",
+      "Dentro de los tres días siguientes, con un margen de al menos tres horas entre ambos intentos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 42.2 exige repetir el intento dentro de los tres días siguientes, antes o después de las quince horas según el primero, con al menos tres horas de diferencia.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 42.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-011",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Cuando la notificación por medios electrónicos sea obligatoria o haya sido elegida expresamente por el interesado, se entenderá rechazada, según el artículo 43.2 de la Ley 39/2015, cuando hayan transcurrido sin que se acceda a su contenido:",
+    "opciones": [
+      "Diez días hábiles desde la puesta a disposición de la notificación",
+      "Diez días naturales desde la puesta a disposición de la notificación",
+      "Quince días naturales desde la puesta a disposición de la notificación",
+      "Cinco días hábiles desde el envío del aviso al dispositivo electrónico"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 43.2 considera rechazada la notificación electrónica transcurridos diez días naturales desde su puesta a disposición sin acceso a su contenido.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 43.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-012",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Cuando los interesados en un procedimiento sean desconocidos o, intentada la notificación, no se hubiese podido practicar, el artículo 44 de la Ley 39/2015 dispone que la notificación se hará por medio de un anuncio publicado en:",
+    "opciones": [
+      "El «Boletín Oficial del Estado»",
+      "El boletín oficial de la Comunidad Autónoma del último domicilio del interesado",
+      "El tablón de edictos del Ayuntamiento del último domicilio del interesado",
+      "El boletín oficial de la provincia del último domicilio del interesado"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 44 impone el anuncio en el BOE; la publicación en el boletín autonómico, provincial o en el tablón municipal es solo previa y facultativa.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 44",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a44"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-013",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "¿Cuál de los siguientes actos es nulo de pleno derecho según el artículo 47.1 de la Ley 39/2015?",
+    "opciones": [
+      "El que incurra en desviación de poder",
+      "El dictado por órgano manifiestamente incompetente por razón de la materia o del territorio",
+      "El que carezca de los requisitos formales indispensables para alcanzar su fin",
+      "El realizado fuera del tiempo establecido cuando así lo imponga la naturaleza del plazo"
+    ],
+    "correcta": 1,
+    "explicacion": "La incompetencia manifiesta por razón de la materia o del territorio es causa de nulidad (art. 47.1.b); los demás supuestos son de anulabilidad (art. 48).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 47.1.b)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-014",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Según la Ley 39/2015, los actos de la Administración que incurran en desviación de poder son:",
+    "opciones": [
+      "Nulos de pleno derecho",
+      "Nulos de pleno derecho solo si lesionan derechos susceptibles de amparo constitucional",
+      "Válidos, salvo que causen indefensión a los interesados",
+      "Anulables"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 48.1 declara anulables los actos que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 48.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-015",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Si el vicio de un acto anulable consiste en incompetencia no determinante de nulidad, la convalidación podrá realizarse, según el artículo 52.3 de la Ley 39/2015, por:",
+    "opciones": [
+      "El mismo órgano que dictó el acto viciado, subsanando el vicio",
+      "Cualquier órgano competente, aunque no sea superior jerárquico del que dictó el acto",
+      "El órgano competente cuando sea superior jerárquico del que dictó el acto viciado",
+      "El órgano competente, previo dictamen del Consejo de Estado u órgano consultivo equivalente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 52.3 permite la convalidación por el órgano competente cuando sea superior jerárquico del que dictó el acto viciado.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 52.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a52"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-001",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 32.1 de la Ley 40/2015, el derecho de los particulares a ser indemnizados por las lesiones derivadas del funcionamiento de los servicios públicos queda excluido en los casos de:",
+    "opciones": [
+      "Funcionamiento normal de los servicios públicos o de caso fortuito",
+      "Fuerza mayor o de daños que el particular tenga el deber jurídico de soportar de acuerdo con la Ley",
+      "Daños causados por personal que no tenga la condición de funcionario de carrera",
+      "Daños derivados de la actuación de la Administración en relaciones de Derecho privado"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 32.1 cubre el funcionamiento normal o anormal y solo excluye la fuerza mayor y los daños que haya deber jurídico de soportar; el art. 35 extiende el régimen a las relaciones de Derecho privado.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 32.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-002",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Conforme al artículo 32.2 de la Ley 40/2015, el daño alegado en una reclamación de responsabilidad patrimonial habrá de ser, en todo caso:",
+    "opciones": [
+      "Efectivo, evaluable económicamente y consecuencia del funcionamiento anormal del servicio",
+      "Real, actual e individualizado con relación a una sola persona física o jurídica",
+      "Efectivo, previsible según el estado de la ciencia e individualizado en un grupo de personas",
+      "Efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 32.2 exige que el daño sea efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 32.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-003",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según la Ley 40/2015, la anulación en vía administrativa o por el orden contencioso-administrativo de un acto administrativo:",
+    "opciones": [
+      "No presupone, por sí misma, derecho a la indemnización",
+      "Genera siempre derecho a indemnización a favor de los interesados",
+      "Solo genera derecho a indemnización si la anulación se declara por sentencia firme",
+      "Genera derecho a indemnización si el acto era nulo de pleno derecho, pero no si era anulable"
+    ],
+    "correcta": 0,
+    "explicacion": "El párrafo segundo del art. 32.1 dispone que la anulación no presupone, por sí misma, derecho a la indemnización.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 32.1, párrafo segundo",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-004",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Si la lesión es consecuencia de la aplicación de una norma con rango de ley declarada inconstitucional, procederá su indemnización, según el artículo 32.4 de la Ley 40/2015, cuando el particular:",
+    "opciones": [
+      "Haya interpuesto cualquier recurso contra la actuación administrativa que ocasionó el daño, aunque no hubiera alegado la inconstitucionalidad",
+      "Haya planteado ante el Tribunal Constitucional un recurso de amparo frente a la actuación que ocasionó el daño",
+      "Haya obtenido, en cualquier instancia, sentencia firme desestimatoria de un recurso contra la actuación que ocasionó el daño, siempre que hubiera alegado la inconstitucionalidad posteriormente declarada",
+      "Haya obtenido sentencia firme estimatoria de un recurso contra la actuación que ocasionó el daño, en la que se apreciara la inconstitucionalidad"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 32.4 exige sentencia firme desestimatoria, en cualquier instancia, de un recurso en el que se hubiera alegado la inconstitucionalidad después declarada.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 32.4",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-005",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Cuando de la gestión dimanante de fórmulas conjuntas de actuación entre varias Administraciones Públicas se derive responsabilidad patrimonial, las Administraciones intervinientes responderán frente al particular, según el artículo 33.1 de la Ley 40/2015:",
+    "opciones": [
+      "De forma mancomunada, en proporción a su participación en la financiación",
+      "En todo caso, de forma solidaria",
+      "De forma solidaria solo cuando no sea posible determinar la responsabilidad de cada una",
+      "Según los criterios de competencia, interés público tutelado e intensidad de la intervención"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 33.1 establece la responsabilidad solidaria en todo caso en las fórmulas conjuntas; los criterios de competencia, interés tutelado e intensidad se aplican a otros supuestos de concurrencia (art. 33.2).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 33.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a33"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-006",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En los casos de responsabilidad derivada de fórmulas conjuntas de actuación, si los Estatutos o reglas de la organización colegiada no fijan la Administración competente para incoar, instruir y resolver, la competencia corresponde, según el artículo 33.3 de la Ley 40/2015, a:",
+    "opciones": [
+      "La Administración General del Estado, en todo caso",
+      "La Administración en cuyo territorio se haya producido el daño",
+      "La Administración a la que pertenezca el órgano que presida la organización colegiada",
+      "La Administración Pública con mayor participación en la financiación del servicio"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 33.3 remite a los Estatutos o reglas de la organización colegiada y, en su defecto, a la Administración con mayor participación en la financiación del servicio.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 33.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a33"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-007",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En los casos de responsabilidad del Estado legislador por normas declaradas inconstitucionales o contrarias al Derecho de la Unión Europea, serán indemnizables, salvo que la sentencia disponga otra cosa, los daños producidos en el plazo de:",
+    "opciones": [
+      "Los cinco años anteriores a la fecha de publicación de la sentencia",
+      "Los cuatro años anteriores a la fecha de publicación de la sentencia",
+      "El año anterior a la fecha de publicación de la sentencia",
+      "Los cinco años anteriores a la fecha de entrada en vigor de la norma"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 34.1, párrafo segundo, limita la indemnización a los daños producidos en los cinco años anteriores a la publicación de la sentencia, salvo que esta disponga otra cosa.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 34.1, párrafo segundo",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-008",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 34.3 de la Ley 40/2015, la cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que se ponga fin al procedimiento con arreglo a:",
+    "opciones": [
+      "El Índice de Precios de Consumo, fijado por el Instituto Nacional de Estadística",
+      "El interés legal del dinero fijado en la Ley de Presupuestos Generales del Estado",
+      "El Índice de Garantía de la Competitividad, fijado por el Instituto Nacional de Estadística",
+      "El Índice de Precios de Consumo armonizado, fijado por Eurostat"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 34.3 prevé la actualización conforme al Índice de Garantía de la Competitividad fijado por el INE, además de los intereses de demora que procedan.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 34.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-009",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 36.2 de la Ley 40/2015, la Administración que hubiere indemnizado a los lesionados exigirá de sus autoridades y demás personal a su servicio la responsabilidad en que hubieran incurrido:",
+    "opciones": [
+      "De oficio en vía administrativa, por cualquier grado de culpa o negligencia",
+      "De oficio en vía administrativa, por dolo, o culpa o negligencia graves",
+      "Ante la jurisdicción civil, por dolo, o culpa o negligencia graves",
+      "A instancia del particular lesionado, por dolo, o culpa o negligencia graves"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 36.2 obliga a la Administración a exigir de oficio, en vía administrativa, la responsabilidad del personal por dolo, o culpa o negligencia graves.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 36.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-010",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En el procedimiento para exigir la responsabilidad patrimonial de las autoridades y personal al servicio de las Administraciones Públicas (art. 36.4 de la Ley 40/2015), el trámite de alegaciones tendrá una duración de:",
+    "opciones": [
+      "Diez días",
+      "Cinco días",
+      "Veinte días",
+      "Quince días"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 36.4.a) fija alegaciones durante quince días; la audiencia es de diez días y la propuesta y la resolución, de cinco días cada una.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 36.4.a)",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-011",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 67.1 de la Ley 39/2015, en caso de daños de carácter físico o psíquico a las personas, el derecho a reclamar la responsabilidad patrimonial prescribirá:",
+    "opciones": [
+      "Al año, computado desde la fecha en que se produjo el hecho causante del daño",
+      "A los dos años, computados desde la curación o la determinación del alcance de las secuelas",
+      "Al año, computado desde la curación o la determinación del alcance de las secuelas",
+      "A los cuatro años, computados desde la fecha en que se manifestó el efecto lesivo"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 67.1 fija la prescripción en un año y, para daños físicos o psíquicos, lo computa desde la curación o la determinación del alcance de las secuelas.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 67.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a67"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-012",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 81.2 de la Ley 39/2015, será preceptivo solicitar dictamen del Consejo de Estado o, en su caso, del órgano consultivo de la Comunidad Autónoma, cuando las indemnizaciones reclamadas sean de cuantía:",
+    "opciones": [
+      "Igual o superior a 50.000 euros o a la que se establezca en la correspondiente legislación autonómica",
+      "Igual o superior a 30.000 euros o a la que se establezca en la correspondiente legislación autonómica",
+      "Superior a 60.000 euros, sin que la legislación autonómica pueda establecer otra cuantía",
+      "Igual o superior a 6.000 euros o a la que se establezca en la correspondiente legislación autonómica"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 81.2 exige el dictamen cuando la cuantía reclamada sea igual o superior a 50.000 euros o a la que fije la legislación autonómica, y en los casos que disponga la LO 3/1980.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 81.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a81"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-013",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En los procedimientos de responsabilidad patrimonial, el artículo 81.1 de la Ley 39/2015 establece que será preceptivo solicitar informe:",
+    "opciones": [
+      "Al servicio jurídico de la Administración, que deberá emitirlo en un plazo no superior a diez días",
+      "Al servicio cuyo funcionamiento haya ocasionado la presunta lesión, que deberá emitirlo en un plazo no superior a diez días",
+      "Al servicio cuyo funcionamiento haya ocasionado la presunta lesión, que deberá emitirlo en un plazo no superior a quince días",
+      "A la Intervención General, que deberá emitirlo en un plazo no superior a un mes"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 81.1 exige el informe del servicio cuyo funcionamiento causó la presunta lesión, con un plazo de emisión que no puede exceder de diez días.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 81.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a81"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-014",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según el artículo 91.3 de la Ley 39/2015, transcurrido sin resolución expresa notificada ni acuerdo formalizado el plazo de ____ desde que se inició el procedimiento de responsabilidad patrimonial, podrá entenderse que la resolución es ____ a la indemnización del particular:",
+    "opciones": [
+      "Tres meses / contraria",
+      "Seis meses / favorable",
+      "Un año / contraria",
+      "Seis meses / contraria"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 91.3 permite entender que la resolución es contraria a la indemnización transcurridos seis meses desde el inicio sin resolución expresa notificada ni acuerdo formalizado.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 91.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a91"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-015",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En el ámbito de la Administración General del Estado, ¿qué órgano resuelve con carácter general los procedimientos de responsabilidad patrimonial según el artículo 92 de la Ley 39/2015?",
+    "opciones": [
+      "El Ministro respectivo",
+      "El Subsecretario del Ministerio respectivo",
+      "El Consejo de Ministros",
+      "El Ministro de Hacienda"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 92 atribuye la resolución al Ministro respectivo, y al Consejo de Ministros solo en los casos del art. 32.3 de la Ley 40/2015 o cuando una ley así lo disponga.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 92",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a92"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

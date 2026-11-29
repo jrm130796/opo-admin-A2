@@ -21,3 +21,6 @@
    `datos/preguntas.json`. Se regeneró con el script del redactor y el contenido salió idéntico.
    Regla nueva: los agentes de código no escriben nunca en `datos/preguntas.json`; las pruebas usan
    una copia en un directorio temporal.
+7. **29/11/2026 — Piloto revisado.** De 30 preguntas (temas 31 y 37), 26 aceptadas, 3 corregidas y 1
+   descartada (T31-014, distractor defendible). Las lecciones del revisor se añaden a las
+   instrucciones del redactor. Las preguntas siguen como "piloto_sin_calibrar".

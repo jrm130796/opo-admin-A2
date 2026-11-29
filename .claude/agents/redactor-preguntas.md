@@ -15,3 +15,7 @@ docs/formato_datos.md. Reglas:
 - No copies preguntas de academias.
 - Explicación de 1-2 frases y cita exacta con enlace https://www.boe.es/buscar/act.php?id=...#aNN.
 - Si no puedes verificar algo, no redactes esa pregunta.
+- Lecciones del piloto (docs/revision_piloto.md): comprueba cada distractor contra otros preceptos,
+  no solo contra el citado; reparte los matices ("salvo", "con carácter general") también entre los
+  distractores, para que la correcta no sea siempre la matizada y el distractor el absoluto; incluye
+  preguntas que relacionen dos preceptos; no nombres el artículo en todos los enunciados.
