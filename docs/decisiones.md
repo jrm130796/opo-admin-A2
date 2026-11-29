@@ -29,3 +29,11 @@
    independiente por lote (docs/produccion.md). El bloque III, más conceptual, va después, y el II
    cuando se confirme el acceso a los tratados. Motivo: el reparto se ajusta luego en
    calibracion.json sin tocar las preguntas; el estilo se corrige con una pasada de revisión.
+9. **29/11/2026 — Preceptos derogados con vigencia transitoria.** Se admiten preguntas sobre
+   preceptos que el texto consolidado da por derogados pero que una norma vigente mantiene en vigor
+   de forma expresa (p. ej., art. 23 de la Ley 30/1984 por la disposición final cuarta.2 del TREBEP
+   en la AGE), siempre que la explicación lo diga. Lo mismo para preceptos del TREBEP con efectos
+   diferidos (arts. 21-30): solo si el enunciado dice "según el TREBEP" y la explicación avisa del
+   aplazamiento. Motivo: es derecho aplicado hoy en la AGE y materia habitual de examen. Lo que
+   siga prohibido: preceptos derogados sin cláusula de vigencia transitoria. Pendiente de que el
+   usuario lo confirme.
