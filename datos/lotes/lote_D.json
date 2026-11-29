@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T28-001",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según el Código Civil, las fuentes del ordenamiento jurídico español son:",
+    "opciones": [
+      "La ley, la costumbre y la jurisprudencia del Tribunal Supremo.",
+      "La Constitución, la ley y los tratados internacionales.",
+      "La ley, la costumbre y los principios generales del derecho.",
+      "La ley, la costumbre, los principios generales del derecho y la equidad."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1.1 del Código Civil enumera como fuentes la ley, la costumbre y los principios generales del derecho. La jurisprudencia solo complementa el ordenamiento (art. 1.6) y la equidad se pondera en la aplicación de las normas (art. 3.2).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.1",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-002",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "¿En qué precepto garantiza expresamente la Constitución la jerarquía normativa?",
+    "opciones": [
+      "En el artículo 9.1, al sujetar a los poderes públicos al resto del ordenamiento jurídico.",
+      "En el artículo 103.1, junto con los principios de eficacia, descentralización y coordinación.",
+      "En el artículo 97, al atribuir al Gobierno la potestad reglamentaria.",
+      "En el artículo 9.3, junto con el principio de legalidad y la publicidad de las normas."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 9.3 CE garantiza el principio de legalidad, la jerarquía normativa y la publicidad de las normas, entre otros. La «jerarquía» del art. 103.1 es un principio de organización y actuación de la Administración, no de ordenación de las normas.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 9.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-003",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "De acuerdo con el Código Civil, ¿cuál de los siguientes NO es un requisito para que rija la costumbre?",
+    "opciones": [
+      "Que haya sido reconocida por la jurisprudencia del Tribunal Supremo.",
+      "Que no sea contraria a la moral o al orden público.",
+      "Que no exista ley aplicable.",
+      "Que resulte probada."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1.3 CC exige que la costumbre rija en defecto de ley aplicable, que no sea contraria a la moral o al orden público y que resulte probada. No exige reconocimiento jurisprudencial.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.3",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-004",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Los usos jurídicos que no sean meramente interpretativos de una declaración de voluntad:",
+    "opciones": [
+      "Tendrán la consideración de costumbre.",
+      "Tendrán la consideración de principios generales del derecho.",
+      "Solo serán aplicables si los recoge expresamente una ley.",
+      "Carecerán de eficacia normativa, salvo en el ámbito mercantil."
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 1.3, párrafo segundo, CC, los usos jurídicos no meramente interpretativos de una declaración de voluntad tendrán la consideración de costumbre.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.3, párrafo segundo",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-005",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Conforme al Título Preliminar del Código Civil, los principios generales del derecho:",
+    "opciones": [
+      "Se aplicarán con preferencia a la costumbre, dado su carácter informador del ordenamiento jurídico.",
+      "Se aplicarán únicamente en defecto de ley y no tienen carácter informador del ordenamiento.",
+      "Solo se aplicarán cuando hayan sido recogidos en la doctrina reiterada del Tribunal Supremo.",
+      "Se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.4 CC dispone que los principios generales del derecho se aplicarán en defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento jurídico.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.4",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-006",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según el Código Civil, complementará el ordenamiento jurídico la doctrina que, de modo reiterado, establezca al interpretar y aplicar la ley, la costumbre y los principios generales del derecho:",
+    "opciones": [
+      "El Tribunal Constitucional.",
+      "El Tribunal Supremo.",
+      "El Consejo de Estado.",
+      "La Audiencia Nacional."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 1.6 CC atribuye esa función complementaria a la doctrina reiterada del Tribunal Supremo.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.6",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-007",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según el Código Civil, los Jueces y Tribunales:",
+    "opciones": [
+      "Pueden abstenerse de resolver cuando no exista ley, costumbre ni principio general aplicable al caso.",
+      "Deben resolver en todo caso los asuntos de que conozcan, ateniéndose al sistema de fuentes.",
+      "Pueden resolver exclusivamente conforme a la equidad cuando no exista ley ni costumbre aplicables.",
+      "Deben elevar consulta al Tribunal Supremo cuando no encuentren una norma aplicable al caso."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 1.7 CC impone el deber inexcusable de resolver en todo caso ateniéndose al sistema de fuentes. Resolver solo con equidad requiere que la ley lo permita expresamente (art. 3.2).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.7",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-008",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Si en ella no se dispone otra cosa, una ley entrará en vigor:",
+    "opciones": [
+      "Al día siguiente de su completa publicación en el «Boletín Oficial del Estado».",
+      "A los veinte días hábiles de su completa publicación en el «Boletín Oficial del Estado».",
+      "A los veinte días de su completa publicación en el «Boletín Oficial del Estado».",
+      "A los quince días de su sanción y promulgación por el Rey."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.1 CC fija la entrada en vigor a los veinte días de la completa publicación en el BOE, si la ley no dispone otra cosa. En el cómputo civil no se excluyen los días inhábiles (art. 5.2 CC).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 2.1",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-009",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "La ley A fue derogada por la ley B. Si posteriormente la ley C se limita a derogar la ley B:",
+    "opciones": [
+      "La ley A recobra su vigencia de forma automática.",
+      "La ley A recobra su vigencia, salvo que la ley C disponga lo contrario.",
+      "La ley A no recobra su vigencia.",
+      "La ley A recobra su vigencia si así lo declara el Gobierno mediante real decreto."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.2 CC establece que por la simple derogación de una ley no recobran vigencia las que esta hubiere derogado.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 2.2",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-010",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Una ley ordinaria que pretenda tener efecto retroactivo:",
+    "opciones": [
+      "No puede tenerlo, porque la Constitución prohíbe la retroactividad de las leyes.",
+      "Puede tenerlo si así lo dispone, salvo en las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+      "Solo puede tenerlo si se aprueba con el carácter de ley orgánica y lo declara expresamente.",
+      "Puede tenerlo en todo caso, incluso en las disposiciones sancionadoras no favorables, si lo establece de forma expresa."
+    ],
+    "correcta": 1,
+    "explicacion": "Las leyes no tienen efecto retroactivo si no dispusieren lo contrario (art. 2.3 CC), y la Constitución garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales (art. 9.3 CE).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 2.3",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-011",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según el Código Civil, las normas se interpretarán según el sentido propio de sus palabras, en relación con el contexto, los antecedentes históricos y legislativos y la realidad social del tiempo en que han de ser aplicadas, atendiendo fundamentalmente:",
+    "opciones": [
+      "A la voluntad del legislador expresada en la exposición de motivos.",
+      "A la doctrina reiterada del Tribunal Supremo.",
+      "Al espíritu y finalidad de aquellas.",
+      "A la equidad."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.1 CC ordena atender fundamentalmente al espíritu y finalidad de las normas.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 3.1",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art3"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-012",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Las resoluciones de los Tribunales solo podrán descansar de manera exclusiva en la equidad:",
+    "opciones": [
+      "Cuando no exista ley, costumbre ni principio general del derecho aplicable.",
+      "En ningún caso, pues la equidad solo puede ponderarse en la aplicación de las normas.",
+      "Cuando lo soliciten de común acuerdo todas las partes del proceso.",
+      "Cuando la ley expresamente lo permita."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 3.2 CC dispone que la equidad habrá de ponderarse en la aplicación de las normas, si bien las resoluciones solo podrán descansar exclusivamente en ella cuando la ley expresamente lo permita.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 3.2",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art3"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-013",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "El Código Civil prohíbe aplicar a supuestos y en momentos distintos de los comprendidos expresamente en ellas las leyes penales, las excepcionales y:",
+    "opciones": [
+      "Las leyes orgánicas.",
+      "Las leyes de ámbito temporal.",
+      "Las leyes de bases.",
+      "Las leyes autonómicas."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.2 CC se refiere a las leyes penales, las excepcionales y las de ámbito temporal.",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 4.2",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art4"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-014",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "En materia de supletoriedad, señale la afirmación correcta:",
+    "opciones": [
+      "El Código Civil no es supletorio de las leyes administrativas, salvo que estas lo prevean expresamente para cada materia concreta.",
+      "El Código Civil solo es supletorio en las materias civiles, y el derecho de las Comunidades Autónomas es supletorio del derecho estatal.",
+      "El derecho estatal solo es supletorio del autonómico en las materias de competencia compartida entre el Estado y las Comunidades Autónomas.",
+      "El Código Civil es supletorio en las materias regidas por otras leyes, y el derecho estatal es, en todo caso, supletorio del autonómico."
+    ],
+    "correcta": 3,
+    "explicacion": "Las disposiciones del Código Civil se aplican como supletorias en las materias regidas por otras leyes (art. 4.3 CC) y el derecho estatal es, en todo caso, supletorio del de las Comunidades Autónomas (art. 149.3 CE).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 4.3",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-015",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "La determinación de las fuentes del Derecho es, según la Constitución:",
+    "opciones": [
+      "Competencia compartida, en la que el Estado dicta las bases y las Comunidades Autónomas su desarrollo.",
+      "Competencia de las Comunidades Autónomas con derecho civil foral o especial, dentro de su territorio.",
+      "Competencia exclusiva del Estado, con respeto, en este caso, a las normas de derecho foral o especial.",
+      "Competencia del Estado, salvo en las Comunidades Autónomas que hayan asumido la legislación civil en su Estatuto."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 149.1.8.ª CE reserva en todo caso al Estado la determinación de las fuentes del Derecho, con respeto, en este último caso, a las normas de derecho foral o especial.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 149.1.8.ª",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-016",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Conforme a la Ley del Gobierno, los reglamentos estatales se ordenan según la siguiente jerarquía:",
+    "opciones": [
+      "1.º Reales Decretos del Presidente del Gobierno; 2.º Reales Decretos acordados en Consejo de Ministros; 3.º Órdenes Ministeriales.",
+      "1.º Reales Decretos acordados en Consejo de Ministros; 2.º Reales Decretos del Presidente del Gobierno; 3.º Órdenes Ministeriales.",
+      "1.º Reales Decretos acordados en Consejo de Ministros; 2.º Acuerdos de las Comisiones Delegadas del Gobierno; 3.º Órdenes Ministeriales.",
+      "1.º Disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en Consejo de Ministros; 2.º Disposiciones aprobadas por Orden Ministerial."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 24.2 de la Ley 50/1997 sitúa en el mismo primer nivel los Reales Decretos del Presidente del Gobierno y los acordados en Consejo de Ministros, y en el segundo las Órdenes Ministeriales.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 24.2",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-017",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según la Ley 39/2015, son nulas de pleno derecho las disposiciones administrativas que:",
+    "opciones": [
+      "Establezcan la retroactividad de disposiciones favorables para sus destinatarios.",
+      "Incurran en cualquier infracción del ordenamiento, salvo las meramente formales, que las harán anulables.",
+      "Regulen materias reservadas a la ley.",
+      "No figuren en el Plan Anual Normativo de la Administración que las apruebe."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 47.2 de la Ley 39/2015 declara nulas de pleno derecho las disposiciones que vulneren la Constitución, las leyes u otras disposiciones de rango superior, las que regulen materias reservadas a la ley y las que establezcan la retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales. La falta de inclusión en el Plan solo obliga a justificarlo en la Memoria (art. 25.3 de la Ley 50/1997).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 47.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-018",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Según la Constitución, los Estatutos de Autonomía:",
+    "opciones": [
+      "Son normas de cada Comunidad que el Estado reconoce, pero que no forman parte del ordenamiento jurídico estatal.",
+      "Se reforman por el procedimiento que ellos mismos establezcan, sin necesidad de aprobación por las Cortes Generales.",
+      "Son la norma institucional básica de cada Comunidad Autónoma y forman parte del ordenamiento jurídico del Estado.",
+      "Se aprueban y reforman mediante ley ordinaria de las Cortes Generales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 147.1 CE los define como norma institucional básica que el Estado reconoce y ampara como parte integrante de su ordenamiento; su reforma requiere en todo caso aprobación de las Cortes mediante ley orgánica (arts. 147.3 y 81.1 CE).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 147",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-019",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Para que entren en vigor y produzcan efectos jurídicos, las normas con rango de ley, los reglamentos y las disposiciones administrativas:",
+    "opciones": [
+      "Han de publicarse en el diario oficial correspondiente, sin perjuicio de otros medios de publicidad complementarios facultativos.",
+      "Basta con que se publiquen en la sede electrónica del órgano que las aprueba, que tiene los mismos efectos que el diario oficial.",
+      "Han de publicarse en el diario oficial correspondiente y, además, en el Portal de la Transparencia.",
+      "Han de publicarse en el diario oficial, salvo las organizativas internas, que basta con comunicar a los órganos afectados."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 131 de la Ley 39/2015 exige la publicación en el diario oficial correspondiente para la entrada en vigor y permite, de manera facultativa, otros medios de publicidad complementarios.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 131",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a131"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T28-020",
+    "bloque": "IV",
+    "tema": 28,
+    "enunciado": "Las disposiciones de entrada en vigor de los reglamentos aprobados por el Gobierno que impongan nuevas obligaciones a quienes desempeñen una actividad económica o profesional, como consecuencia del ejercicio de esta, preverán con carácter general el comienzo de su vigencia:",
+    "opciones": [
+      "A los veinte días de su completa publicación en el «Boletín Oficial del Estado».",
+      "El 1 de enero o el 1 de julio siguientes a su aprobación.",
+      "El 1 de enero del año siguiente a su aprobación.",
+      "El 2 de enero o el 1 de julio siguientes a su aprobación."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 23 de la Ley 50/1997 fija el 2 de enero o el 1 de julio siguientes a su aprobación, regla que no se aplica a los reales decretos-leyes ni cuando lo aconsejen la transposición de directivas u otras razones justificadas.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 23",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a23"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-001",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "¿Cuál de las siguientes materias NO está reservada a ley orgánica por el artículo 81.1 de la Constitución?",
+    "opciones": [
+      "El desarrollo de los derechos fundamentales y de las libertades públicas.",
+      "Las bases del régimen jurídico de las Administraciones públicas.",
+      "El régimen electoral general.",
+      "La aprobación de los Estatutos de Autonomía."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 81.1 CE reserva a ley orgánica el desarrollo de los derechos fundamentales y libertades públicas, los Estatutos de Autonomía, el régimen electoral general y las demás previstas en la Constitución. Las bases del régimen jurídico de las Administraciones son competencia estatal del art. 149.1.18.ª, sin reserva de ley orgánica.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 81.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-002",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La aprobación, modificación o derogación de las leyes orgánicas exige:",
+    "opciones": [
+      "Mayoría absoluta del Congreso y del Senado, en una votación final sobre el conjunto del proyecto.",
+      "Mayoría absoluta del Congreso en la votación de cada uno de los artículos del proyecto.",
+      "Mayoría de tres quintos del Congreso, en una votación final sobre el conjunto del proyecto.",
+      "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 81.2 CE exige mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 81.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-003",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Según la Ley Orgánica del Tribunal Constitucional, un decreto-ley que regule materias reservadas a ley orgánica:",
+    "opciones": [
+      "Queda sanado si el Congreso lo convalida por mayoría absoluta en una votación final sobre el conjunto.",
+      "Puede ser declarado inconstitucional por infracción del artículo 81 de la Constitución.",
+      "Solo puede ser anulado por la jurisdicción contencioso-administrativa.",
+      "Se convierte en ley orgánica una vez convalidado por el Congreso."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 28.2 LOTC permite al Tribunal Constitucional declarar inconstitucionales, por infracción del art. 81 CE, los preceptos de un decreto-ley, decreto legislativo o ley no orgánica que regulen materias reservadas a ley orgánica.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 28.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintiocho"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-004",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Las Cortes Generales pueden delegar en el Gobierno la potestad de dictar normas con rango de ley:",
+    "opciones": [
+      "Sobre materias determinadas no incluidas entre las reservadas a ley orgánica.",
+      "Sobre cualquier materia, incluidas las reservadas a ley orgánica, si la delegación se aprueba por mayoría absoluta.",
+      "Solo sobre materias de competencia compartida con las Comunidades Autónomas.",
+      "Sobre materias determinadas, salvo las de carácter tributario."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 82.1 CE permite la delegación sobre materias determinadas no incluidas en el art. 81, es decir, no reservadas a ley orgánica. La Constitución no excluye de la delegación la materia tributaria.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 82.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-005",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La delegación legislativa para refundir varios textos legales en uno solo debe otorgarse mediante:",
+    "opciones": [
+      "Ley de bases.",
+      "Ley orgánica.",
+      "Real decreto-ley.",
+      "Ley ordinaria."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 82.2 CE exige ley de bases para la formación de textos articulados y ley ordinaria para refundir varios textos legales en uno solo.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 82.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-006",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Sobre la delegación legislativa, señale la afirmación correcta:",
+    "opciones": [
+      "Puede entenderse concedida por tiempo indeterminado cuando la ley de delegación no fije plazo.",
+      "Puede subdelegarse en el Ministro competente por razón de la materia.",
+      "Se agota por el uso que de ella haga el Gobierno mediante la publicación de la norma correspondiente.",
+      "Se agota con la aprobación del texto por el Consejo de Ministros, aunque aún no se haya publicado."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 82.3 CE dispone que la delegación se agota por el uso que haga el Gobierno mediante la publicación de la norma; no puede concederse de modo implícito ni por tiempo indeterminado ni permitir la subdelegación en autoridades distintas del propio Gobierno.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 82.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-007",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Las leyes de bases no podrán en ningún caso:",
+    "opciones": [
+      "Facultar para dictar normas con carácter retroactivo.",
+      "Establecer fórmulas adicionales de control de la legislación delegada.",
+      "Delimitar el objeto y alcance de la delegación legislativa.",
+      "Fijar los principios y criterios que han de seguirse en el ejercicio de la delegación."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 83 CE prohíbe a las leyes de bases autorizar la modificación de la propia ley de bases y facultar para dictar normas retroactivas. Las demás opciones son contenidos que la Constitución prevé expresamente (arts. 82.4 y 82.6).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 83",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a83"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-008",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La autorización para refundir textos legales debe especificar si se circunscribe a la mera formulación de un texto único o si incluye también la de:",
+    "opciones": [
+      "Regularizar, aclarar y armonizar los textos legales que han de ser refundidos.",
+      "Introducir innovaciones en la regulación sustantiva de la materia.",
+      "Modificar la propia ley de delegación cuando resulte necesario para la coherencia del texto refundido.",
+      "Derogar los reglamentos que desarrollan los textos refundidos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 82.5 CE distingue entre la mera formulación de un texto único y la de regularizar, aclarar y armonizar los textos legales que han de ser refundidos.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 82.5",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-009",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "En relación con el control de los decretos legislativos, señale la afirmación correcta:",
+    "opciones": [
+      "Corresponde exclusivamente al Tribunal Constitucional, por tratarse de normas con rango de ley.",
+      "Corresponde exclusivamente al Congreso de los Diputados, mediante un trámite de convalidación.",
+      "La jurisdicción contencioso-administrativa conoce de ellos cuando excedan los límites de la delegación.",
+      "Las leyes de delegación no pueden establecer fórmulas de control distintas de las jurisdiccionales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 82.6 CE deja a salvo la competencia de los Tribunales y permite a las leyes de delegación establecer fórmulas adicionales de control; el art. 1.1 LJCA atribuye al orden contencioso-administrativo los decretos legislativos cuando excedan los límites de la delegación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 82.6",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-010",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Cuando una proposición de ley o una enmienda fuere contraria a una delegación legislativa en vigor:",
+    "opciones": [
+      "La Mesa del Congreso debe inadmitirla de oficio.",
+      "Queda suspendida la delegación hasta que concluya su tramitación.",
+      "El Gobierno está facultado para oponerse a su tramitación.",
+      "El Senado debe emitir informe previo sobre su compatibilidad con la delegación."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 84 CE faculta al Gobierno para oponerse a la tramitación; en tal caso puede presentarse una proposición de ley para derogar total o parcialmente la ley de delegación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 84",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a84"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-011",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "¿Cuál de las siguientes materias menciona expresamente el artículo 86.1 de la Constitución entre aquellas a las que no podrán afectar los decretos-leyes?",
+    "opciones": [
+      "El régimen de las Comunidades Autónomas.",
+      "La legislación básica sobre protección del medio ambiente.",
+      "Los Presupuestos Generales del Estado.",
+      "El régimen de las Entidades locales."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 86.1 CE excluye el ordenamiento de las instituciones básicas del Estado, los derechos, deberes y libertades del Título I, el régimen de las Comunidades Autónomas y el Derecho electoral general.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 86.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-012",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Los decretos-leyes deberán ser sometidos a debate y votación de totalidad:",
+    "opciones": [
+      "Del Congreso de los Diputados, en los treinta días siguientes a su promulgación.",
+      "Del Congreso de los Diputados, en los dos meses siguientes a su promulgación.",
+      "Del Congreso y del Senado, sucesivamente, en los treinta días siguientes a su promulgación.",
+      "De las Cortes Generales en sesión conjunta, en los treinta días siguientes a su publicación."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 86.2 CE exige someterlos inmediatamente al Congreso, convocado al efecto si no estuviere reunido, en el plazo de los treinta días siguientes a su promulgación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 86.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-013",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Durante el plazo establecido para su convalidación o derogación, las Cortes podrán tramitar los decretos-leyes:",
+    "opciones": [
+      "Como proposiciones de ley por el procedimiento ordinario.",
+      "Como proyectos de ley orgánica, cuando afecten a derechos fundamentales.",
+      "Como proyectos de ley por el procedimiento de urgencia.",
+      "Como leyes de bases, para su posterior desarrollo por decreto legislativo."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 86.3 CE permite que, durante el plazo de treinta días, las Cortes los tramiten como proyectos de ley por el procedimiento de urgencia.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 86.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-014",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "En la tramitación y aprobación de los reales decretos-leyes, la Ley del Gobierno exige:",
+    "opciones": [
+      "La Memoria del Análisis de Impacto Normativo, con carácter abreviado.",
+      "La consulta pública previa a través del portal web del departamento competente.",
+      "El trámite de audiencia e información públicas durante al menos siete días hábiles.",
+      "El dictamen del Consejo de Estado, por su condición de norma con rango de ley."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 26.11 de la Ley 50/1997 excluye a los decretos-leyes del procedimiento de los arts. 26 y 27, salvo la memoria del apartado 3, con carácter abreviado, y lo dispuesto en los números 1, 8, 9 y 10.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 26.11",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-015",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La iniciativa popular para la presentación de proposiciones de ley NO procede en materia de:",
+    "opciones": [
+      "Protección de los consumidores y usuarios.",
+      "Vivienda.",
+      "Prerrogativa de gracia.",
+      "Medio ambiente."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 87.3 CE excluye la iniciativa popular en materias propias de ley orgánica, tributarias o de carácter internacional y en lo relativo a la prerrogativa de gracia; exige además no menos de 500.000 firmas acreditadas.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 87.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-016",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Aprobado un proyecto de ley ordinaria u orgánica por el Congreso, el Senado puede oponer su veto o introducir enmiendas en el plazo de:",
+    "opciones": [
+      "Un mes desde la recepción del texto, que se reduce a quince días en los proyectos declarados urgentes.",
+      "Dos meses desde la recepción del texto, que se reduce a veinte días naturales en los proyectos declarados urgentes.",
+      "Dos meses desde la recepción del texto, que se reduce a veinte días hábiles en los proyectos declarados urgentes.",
+      "Dos meses desde la aprobación por el Congreso, sin reducción en los proyectos declarados urgentes."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 90.2 y 3 CE fija dos meses desde la recepción del texto, reducidos a veinte días naturales en los proyectos declarados urgentes por el Gobierno o por el Congreso.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 90",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-017",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Según la Constitución, el ejercicio de los derechos y libertades reconocidos en el Capítulo segundo del Título I:",
+    "opciones": [
+      "Podrá regularse por decreto-ley, siempre que se respete su contenido esencial.",
+      "Podrá regularse por ley o, en defecto de esta, por reglamento aprobado por el Gobierno.",
+      "Solo podrá regularse por ley orgánica, en todos los casos y para todos esos derechos.",
+      "Solo podrá regularse por ley, que en todo caso deberá respetar su contenido esencial."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 53.1 CE establece una reserva de ley que debe respetar el contenido esencial. La ley orgánica se exige solo para el desarrollo de los derechos fundamentales y libertades públicas (art. 81.1), y los decretos-leyes no pueden afectar a los derechos del Título I (art. 86.1).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 53.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-018",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "Sobre la reserva de ley en materia tributaria, señale la afirmación correcta:",
+    "opciones": [
+      "La Ley de Presupuestos no puede crear tributos, aunque podrá modificarlos cuando una ley tributaria sustantiva así lo prevea.",
+      "La potestad originaria para establecer tributos corresponde al Estado y a las Comunidades Autónomas, mediante ley.",
+      "Los beneficios fiscales que afecten a tributos del Estado pueden establecerse por real decreto.",
+      "La Ley de Presupuestos puede crear tributos, pero no modificarlos salvo que lo prevea una ley tributaria."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 134.7 CE impide a la Ley de Presupuestos crear tributos y solo le permite modificarlos si lo prevé una ley tributaria sustantiva. La potestad originaria es exclusiva del Estado (art. 133.1) y los beneficios fiscales sobre tributos del Estado requieren ley (art. 133.3).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.7",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-019",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La transferencia o delegación a las Comunidades Autónomas de facultades correspondientes a materias de titularidad estatal se hará mediante:",
+    "opciones": [
+      "Ley marco.",
+      "Ley de armonización.",
+      "Ley orgánica.",
+      "Real decreto de traspaso de servicios."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 150.2 CE exige ley orgánica para transferir o delegar facultades de titularidad estatal; la ley marco (art. 150.1) atribuye facultades legislativas y la de armonización (art. 150.3) armoniza disposiciones autonómicas.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 150.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T29-020",
+    "bloque": "IV",
+    "tema": 29,
+    "enunciado": "La apreciación de la necesidad de dictar leyes que establezcan los principios necesarios para armonizar las disposiciones normativas de las Comunidades Autónomas corresponde:",
+    "opciones": [
+      "Al Gobierno, previo dictamen del Consejo de Estado.",
+      "Al Congreso de los Diputados, por mayoría absoluta.",
+      "A las Cortes Generales, por mayoría de tres quintos de cada Cámara.",
+      "A las Cortes Generales, por mayoría absoluta de cada Cámara."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 150.3 CE atribuye esa apreciación a las Cortes Generales, por mayoría absoluta de cada Cámara.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 150.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-001",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Según la Constitución, el Gobierno ejerce la función ejecutiva y la potestad reglamentaria:",
+    "opciones": [
+      "Por delegación de las Cortes Generales.",
+      "De acuerdo con la Constitución y las leyes.",
+      "De forma exclusiva, sin que ningún otro órgano pueda ejercer potestad reglamentaria.",
+      "Únicamente para la ejecución de las leyes aprobadas por las Cortes Generales."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 97 CE dispone que el Gobierno ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes. La potestad reglamentaria también corresponde a los órganos de gobierno autonómicos y locales (art. 128.1 de la Ley 39/2015).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 97",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-002",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "De acuerdo con la Ley 39/2015, el ejercicio de la potestad reglamentaria corresponde:",
+    "opciones": [
+      "Exclusivamente al Gobierno de la Nación y a los órganos de Gobierno de las Comunidades Autónomas.",
+      "Al Gobierno de la Nación y, por delegación de este, a los órganos de gobierno locales.",
+      "Al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas y a los órganos de gobierno locales.",
+      "Al Gobierno de la Nación, a las Comunidades Autónomas y, salvo en los municipios de régimen común, a los órganos locales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 128.1 de la Ley 39/2015 atribuye la potestad reglamentaria al Gobierno de la Nación, a los órganos de Gobierno de las Comunidades Autónomas y a los órganos de gobierno locales, conforme a la Constitución, los Estatutos y la Ley 7/1985.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 128.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a128"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-003",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Sin perjuicio de su función de desarrollo o colaboración con respecto a la ley, los reglamentos NO podrán:",
+    "opciones": [
+      "Regular la organización interna de los órganos administrativos.",
+      "Establecer exacciones parafiscales.",
+      "Aprobar modelos normalizados de solicitud.",
+      "Desarrollar los trámites de un procedimiento previsto en una ley."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 128.2 de la Ley 39/2015 prohíbe a los reglamentos tipificar delitos, faltas o infracciones administrativas, establecer penas o sanciones, tributos, exacciones parafiscales u otras cargas o prestaciones personales o patrimoniales de carácter público.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 128.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a128"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-004",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Una resolución administrativa de carácter particular dictada por un Ministro vulnera lo establecido en una disposición reglamentaria aprobada por un órgano inferior de su Ministerio. Dicha resolución:",
+    "opciones": [
+      "Es válida, porque procede de un órgano de superior jerarquía al que dictó la disposición.",
+      "Es nula.",
+      "Es anulable, salvo que se motive la excepción a la disposición general.",
+      "Es válida si la disposición general no se ha publicado en el diario oficial."
+    ],
+    "correcta": 1,
+    "explicacion": "Por la inderogabilidad singular, las resoluciones particulares no pueden vulnerar una disposición general aunque procedan de un órgano de igual o superior jerarquía, y son nulas las que vulneren una disposición reglamentaria (art. 37.1 y 2 de la Ley 39/2015).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 37",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a37"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-005",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Los acuerdos adoptados en las Comisiones Delegadas del Gobierno revisten la forma de:",
+    "opciones": [
+      "Real Decreto acordado en Consejo de Ministros, a propuesta del Ministro que presida la Comisión.",
+      "Acuerdo del Consejo de Ministros, por ser decisiones de órganos colegiados del Gobierno.",
+      "Real Decreto del Presidente del Gobierno, por ser este quien preside las Comisiones Delegadas.",
+      "Orden del Ministro competente o, si la competencia es de varios, del Ministro de la Presidencia."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 24.1.e) de la Ley 50/1997 dispone que los acuerdos de las Comisiones Delegadas revisten la forma de Orden del Ministro competente o del Ministro de la Presidencia cuando la competencia corresponda a distintos Ministros.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 24.1.e)",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a24"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-006",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "El dictamen sobre los reglamentos o disposiciones de carácter general que se dicten en ejecución de las leyes, así como sobre sus modificaciones, corresponde a:",
+    "opciones": [
+      "La Comisión Permanente del Consejo de Estado.",
+      "El Pleno del Consejo de Estado.",
+      "La Comisión General de Secretarios de Estado y Subsecretarios.",
+      "La Comisión de Estudios del Consejo de Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 22.3 de la Ley Orgánica 3/1980 atribuye estos dictámenes a la Comisión Permanente; el Pleno dictamina, entre otros, los proyectos de decretos legislativos (art. 21.3). El Consejo de Ministros aprueba los reglamentos de desarrollo de las leyes previo dictamen del Consejo de Estado (art. 5.1.h de la Ley 50/1997).",
+    "cita": {
+      "norma": "Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado",
+      "articulo": "art. 22.3",
+      "boe_id": "BOE-A-1980-8648",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveintidos"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-007",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "En la elaboración de reglamentos por el Gobierno, el plazo mínimo del trámite de audiencia e información públicas es de:",
+    "opciones": [
+      "Quince días naturales, reducible hasta siete días naturales por razones de urgencia.",
+      "Quince días hábiles, reducible hasta siete días hábiles por razones motivadas.",
+      "Veinte días hábiles, reducible hasta diez días hábiles por razones motivadas.",
+      "Diez días hábiles, sin que pueda reducirse en ningún caso."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 26.6 de la Ley 50/1997 fija un mínimo de 15 días hábiles, reducible a 7 días hábiles por razones motivadas o en tramitación urgente. No debe confundirse con la consulta pública previa, cuyo plazo no será inferior a quince días naturales (art. 26.2).",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 26.6",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-008",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "¿En cuál de los siguientes casos NO prevé la Ley del Gobierno que pueda prescindirse del trámite de consulta pública previa?",
+    "opciones": [
+      "Cuando se trate de normas presupuestarias u organizativas de la Administración General del Estado.",
+      "Cuando la norma vaya a aprobarse mediante orden ministerial.",
+      "Cuando la propuesta regule aspectos parciales de una materia.",
+      "Cuando la propuesta normativa no tenga un impacto significativo en la actividad económica."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 26.2 de la Ley 50/1997 enumera los casos en que puede prescindirse de la consulta pública; el rango de orden ministerial no es uno de ellos.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 26.2",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-009",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "En todo caso, los proyectos de disposiciones reglamentarias del Gobierno deberán ser informados por:",
+    "opciones": [
+      "El Consejo de Estado.",
+      "La Abogacía del Estado en el departamento proponente.",
+      "La Secretaría General Técnica del Ministerio o Ministerios proponentes.",
+      "El Ministerio de Política Territorial."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 26.5 de la Ley 50/1997 exige en todo caso el informe de la Secretaría General Técnica. El dictamen del Consejo de Estado se recaba cuando es preceptivo o conveniente (art. 26.7) y el informe del Ministerio de Política Territorial, cuando la norma pueda afectar a la distribución de competencias.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 26.5",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a26"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-010",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Entre los principios de buena regulación que enumera la Ley 39/2015 para el ejercicio de la iniciativa legislativa y la potestad reglamentaria NO figura el de:",
+    "opciones": [
+      "Proporcionalidad.",
+      "Seguridad jurídica.",
+      "Subsidiariedad.",
+      "Eficiencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 129.1 de la Ley 39/2015 enumera los principios de necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 129.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a129"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-011",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Una orden ministerial de carácter reglamentario que se considera ilegal:",
+    "opciones": [
+      "No admite recurso en vía administrativa, pero sus actos de aplicación pueden impugnarse alegando que la disposición no es conforme a Derecho.",
+      "Puede recurrirse en alzada ante el Consejo de Ministros.",
+      "Solo puede impugnarse mediante recurso directo; si no se recurre en plazo, sus actos de aplicación no pueden fundarse en su ilegalidad.",
+      "Puede recurrirse en reposición ante el Ministro que la dictó."
+    ],
+    "correcta": 0,
+    "explicacion": "Contra las disposiciones de carácter general no cabe recurso en vía administrativa (art. 112.3 de la Ley 39/2015), y la LJCA admite impugnar los actos de aplicación por la disconformidad a Derecho de la disposición aunque no se impugnara directamente (art. 26).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 112.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-012",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "¿Cuál de los siguientes principios NO figura entre los que la Constitución garantiza en su artículo 9.3?",
+    "opciones": [
+      "La interdicción de la arbitrariedad de los poderes públicos.",
+      "La proporcionalidad.",
+      "La seguridad jurídica.",
+      "La responsabilidad de los poderes públicos."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 9.3 CE garantiza la legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad. La proporcionalidad no aparece en él.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 9.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-013",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Según el Título Preliminar del Código Civil, ¿cuál de las siguientes afirmaciones es correcta?",
+    "opciones": [
+      "La buena fe solo es exigible en el ejercicio de los derechos de naturaleza contractual.",
+      "El abuso del derecho solo da lugar a indemnización cuando lo declara la jurisdicción penal.",
+      "Los derechos deben ejercitarse conforme a la buena fe y la ley no ampara su abuso.",
+      "Los actos realizados al amparo del texto de una norma son válidos aunque persigan un resultado prohibido."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 7 CC exige ejercitar los derechos conforme a la buena fe y no ampara el abuso del derecho. Los actos en fraude de ley no impiden la aplicación de la norma eludida (art. 6.4 CC).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 7",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#art7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-014",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "La celebración de tratados por los que se atribuya a una organización o institución internacional el ejercicio de competencias derivadas de la Constitución se autorizará mediante:",
+    "opciones": [
+      "Acuerdo de las Cortes Generales adoptado por mayoría simple.",
+      "Ley orgánica.",
+      "Ley ordinaria.",
+      "Acuerdo del Consejo de Ministros, previo dictamen del Consejo de Estado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 93 CE exige ley orgánica para autorizar estos tratados.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 93",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-015",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "¿Cuál de los siguientes tratados NO requiere la previa autorización de las Cortes Generales para la prestación del consentimiento del Estado?",
+    "opciones": [
+      "Los tratados de carácter político.",
+      "Los tratados que impliquen obligaciones financieras para la Hacienda Pública.",
+      "Los tratados de cooperación técnica sin ninguno de los contenidos del artículo 94.1.",
+      "Los tratados que exijan medidas legislativas para su ejecución."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 94.1 CE enumera los tratados que requieren autorización previa de las Cortes; de los restantes, el Congreso y el Senado solo serán inmediatamente informados (art. 94.2).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 94",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a94"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-016",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "La celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución:",
+    "opciones": [
+      "Exige la previa revisión constitucional.",
+      "Requiere su autorización mediante ley orgánica.",
+      "Exige la autorización de las Cortes Generales por mayoría de tres quintos de cada Cámara.",
+      "Es posible si el Gobierno obtiene el dictamen favorable del Consejo de Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 95.1 CE exige la previa revisión constitucional; el Gobierno o cualquiera de las Cámaras puede requerir al Tribunal Constitucional para que declare si existe esa contradicción (art. 95.2).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 95",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-017",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Las normas jurídicas contenidas en los tratados internacionales:",
+    "opciones": [
+      "Son de aplicación directa en España desde la firma del tratado por el plenipotenciario.",
+      "Forman parte del ordenamiento interno desde la ratificación, aunque aún no se hayan publicado.",
+      "Solo son aplicables en España cuando se incorporan al texto de una ley de las Cortes Generales.",
+      "Solo son de aplicación directa una vez publicadas íntegramente en el «BOE»."
+    ],
+    "correcta": 3,
+    "explicacion": "Según el art. 1.5 CC no son de aplicación directa en tanto no hayan pasado a formar parte del ordenamiento interno mediante su publicación íntegra en el BOE (en el mismo sentido, art. 96.1 CE y art. 23.3 de la Ley 25/2014).",
+    "cita": {
+      "norma": "Real Decreto de 24 de julio de 1889 por el que se publica el Código Civil",
+      "articulo": "art. 1.5",
+      "boe_id": "BOE-A-1889-4763",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-018",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "En caso de conflicto, las normas contenidas en los tratados internacionales válidamente celebrados y publicados oficialmente:",
+    "opciones": [
+      "Prevalecen sobre cualquier otra norma del ordenamiento interno, incluidas las de rango constitucional.",
+      "Prevalecen sobre cualquier otra norma del ordenamiento interno, salvo las de rango constitucional.",
+      "Prevalecen únicamente sobre las normas de rango reglamentario.",
+      "Tienen el rango de la ley que autorizó su celebración y pueden ser modificadas por una ley posterior."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 31 de la Ley 25/2014 establece la prevalencia de los tratados salvo sobre las normas de rango constitucional. Sus disposiciones solo pueden derogarse, modificarse o suspenderse en la forma prevista en ellos o conforme al Derecho internacional (art. 96.1 CE).",
+    "cita": {
+      "norma": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales",
+      "articulo": "art. 31",
+      "boe_id": "BOE-A-2014-12326",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a31"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-019",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "Según la Ley de Tratados y otros Acuerdos Internacionales, el acuerdo internacional no normativo:",
+    "opciones": [
+      "Constituye fuente de obligaciones internacionales y se rige por el Derecho Internacional.",
+      "Contiene declaraciones de intenciones o compromisos de actuación y no constituye fuente de obligaciones internacionales.",
+      "Solo puede celebrarse en ejecución y concreción de un tratado internacional que así lo prevea expresamente, por los órganos competentes por razón de la materia.",
+      "Requiere en todo caso la previa autorización de las Cortes Generales."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 2.c) de la Ley 25/2014 lo define como acuerdo con declaraciones de intenciones o compromisos de contenido político, técnico o logístico, que no constituye fuente de obligaciones internacionales ni se rige por el Derecho Internacional. Celebrarse en ejecución de un tratado es propio del acuerdo internacional administrativo (arts. 2.b y 38).",
+    "cita": {
+      "norma": "Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales",
+      "articulo": "art. 2.c)",
+      "boe_id": "BOE-A-2014-12326",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-12326#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T30-020",
+    "bloque": "IV",
+    "tema": 30,
+    "enunciado": "La consulta sobre la necesidad de autorización de las Cortes Generales con carácter previo a la prestación del consentimiento del Estado en obligarse por un tratado debe dirigirse a:",
+    "opciones": [
+      "La Comisión Permanente del Consejo de Estado.",
+      "El Pleno del Consejo de Estado.",
+      "El Tribunal Constitucional.",
+      "La Comisión Mixta Congreso-Senado para la Unión Europea."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 22.1 de la Ley Orgánica 3/1980 atribuye a la Comisión Permanente del Consejo de Estado la consulta, en todos los tratados, sobre la necesidad de autorización de las Cortes; el art. 17.2 de la Ley 25/2014 remite a ese precepto.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado",
+      "articulo": "art. 22.1",
+      "boe_id": "BOE-A-1980-8648",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveintidos"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-001",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Cuando las Administraciones Públicas establezcan medidas que limiten el ejercicio de derechos o exijan requisitos para el desarrollo de una actividad, deberán:",
+    "opciones": [
+      "Elegir la medida más eficaz, aunque sea la más restrictiva, si así lo exige el interés público.",
+      "Aplicar el principio de proporcionalidad y elegir la medida menos restrictiva, motivando su necesidad.",
+      "Someter la medida, en todo caso, a la autorización previa del Consejo de Ministros.",
+      "Establecer un régimen de autorización previa, salvo que una ley prevea la declaración responsable."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.1 de la Ley 40/2015 obliga a aplicar el principio de proporcionalidad, elegir la medida menos restrictiva, motivar su necesidad para la protección del interés público y justificar su adecuación, sin diferencias de trato discriminatorias.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 4.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-002",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Con carácter general, la presentación de una declaración responsable permite el inicio de una actividad:",
+    "opciones": [
+      "Desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección.",
+      "Desde que la Administración compruebe la documentación acreditativa de los requisitos.",
+      "Desde el día siguiente a su presentación, salvo que la Administración requiera documentación.",
+      "Cuando haya transcurrido un mes sin oposición de la Administración."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 69.3 de la Ley 39/2015 dispone que las declaraciones responsables y las comunicaciones permiten el inicio de la actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación, control e inspección.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 69.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-003",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Respecto de la declaración responsable y la comunicación, señale la afirmación correcta:",
+    "opciones": [
+      "Para iniciar una misma actividad pueden exigirse acumulativamente ambas, si lo prevé una ordenanza.",
+      "La declaración responsable solo surte efectos tras su inscripción en el registro de la Administración.",
+      "La comunicación debe presentarse siempre antes del inicio de la actividad, sin excepción alguna.",
+      "Para iniciar una misma actividad solo será exigible una de ellas, sin que puedan exigirse acumulativamente."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 69.6 de la Ley 39/2015 prohíbe exigir ambas acumulativamente. La comunicación puede presentarse después del inicio de la actividad cuando la legislación lo prevea expresamente (art. 69.3).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 69.6",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-004",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "La inexactitud, falsedad u omisión, de carácter esencial, de un dato incorporado a una declaración responsable determinará:",
+    "opciones": [
+      "La nulidad de pleno derecho de todos los actos del interesado desde la presentación de la declaración.",
+      "La imposición de una sanción de plano, sin necesidad de tramitar procedimiento sancionador alguno.",
+      "La apertura de un plazo de diez días para subsanar, durante el cual puede continuarse la actividad.",
+      "La imposibilidad de continuar con la actividad desde que se tenga constancia de tales hechos."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 69.4 de la Ley 39/2015 determina la imposibilidad de continuar con el ejercicio del derecho o actividad desde que se tenga constancia de esos hechos, sin perjuicio de las responsabilidades penales, civiles o administrativas.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 69.4",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-005",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Según la Ley 17/2009, sobre el libre acceso a las actividades de servicios, la normativa reguladora del acceso a una actividad de servicios puede imponer un régimen de autorización:",
+    "opciones": [
+      "Solo excepcionalmente, si concurren no discriminación, necesidad y proporcionalidad, motivadas en la ley.",
+      "Siempre que lo establezca una orden ministerial debidamente motivada.",
+      "Con carácter general, salvo que una ley considere suficiente una comunicación previa.",
+      "En todo caso, cuando la actividad se ejerza en el territorio de más de una Comunidad Autónoma."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 5 de la Ley 17/2009 solo admite el régimen de autorización excepcionalmente y si concurren las condiciones de no discriminación, necesidad y proporcionalidad, que deben motivarse suficientemente en la ley que lo establezca.",
+    "cita": {
+      "norma": "Ley 17/2009, de 23 de noviembre, sobre el libre acceso a las actividades de servicios y su ejercicio",
+      "articulo": "art. 5",
+      "boe_id": "BOE-A-2009-18731",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-18731#a5"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-006",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "¿Cuál de los siguientes NO figura expresamente en la Ley 7/1985 entre los medios de intervención de las Entidades locales en la actividad de los ciudadanos?",
+    "opciones": [
+      "Ordenanzas y bandos.",
+      "Sometimiento a previa licencia y otros actos de control preventivo.",
+      "Órdenes individuales constitutivas de mandato para la ejecución de un acto o la prohibición del mismo.",
+      "Requisa temporal de bienes muebles."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 84.1 de la Ley 7/1985 enumera ordenanzas y bandos, licencia y control preventivo, comunicación previa o declaración responsable, control posterior y órdenes individuales.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 84.1",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a84"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-007",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Según la Ley 39/2015, las leyes podrán sustituir el recurso de alzada, en supuestos o ámbitos sectoriales determinados, por procedimientos de impugnación, reclamación, conciliación, mediación y arbitraje, que se tramitarán:",
+    "opciones": [
+      "Ante el superior jerárquico del órgano que dictó el acto.",
+      "Ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas.",
+      "Ante árbitros designados por el interesado, sin sujeción a los plazos de la Ley 39/2015.",
+      "Ante la Sala de lo Contencioso-administrativo competente."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 112.2 de la Ley 39/2015 exige que se tramiten ante órganos colegiados o Comisiones específicas no sometidas a instrucciones jerárquicas, con respeto a los principios, garantías y plazos de la propia Ley.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 112.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-008",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Si una ley sustituye el recurso de reposición por un procedimiento de conciliación, mediación o arbitraje, dicho procedimiento:",
+    "opciones": [
+      "Será obligatorio para el interesado antes de acudir a la vía contencioso-administrativa.",
+      "Solo podrá aplicarse en el ámbito de la Administración General del Estado.",
+      "Deberá respetar su carácter potestativo para el interesado.",
+      "Sustituirá también, en todo caso, al recurso extraordinario de revisión."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 112.2, párrafo segundo, de la Ley 39/2015 permite sustituir la reposición en las mismas condiciones que la alzada, respetando su carácter potestativo para el interesado.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 112.2, párrafo segundo",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-009",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "La Administración podrá gestionar indirectamente, mediante contrato de concesión de servicios, los servicios de su titularidad o competencia:",
+    "opciones": [
+      "Siempre que sean susceptibles de explotación económica por particulares y no impliquen ejercicio de autoridad.",
+      "En todo caso, incluso los que impliquen ejercicio de autoridad, si lo autoriza el Consejo de Ministros.",
+      "Solo cuando el concesionario sea una entidad del sector público con forma de sociedad mercantil.",
+      "Solo cuando se trate de servicios públicos reservados por ley en régimen de monopolio."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 284.1 de la Ley 9/2017 exige que los servicios sean susceptibles de explotación económica por particulares y excluye en todo caso los que impliquen ejercicio de la autoridad inherente a los poderes públicos.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 284.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-96"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-010",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Antes de contratar una concesión de servicios, cuando se trate de servicios públicos, deberá haberse establecido su régimen jurídico, que declare expresamente:",
+    "opciones": [
+      "Que la actividad se prestará en régimen de monopolio, previa aprobación del órgano competente de la Comunidad Autónoma.",
+      "Que la actividad queda asumida por la Administración respectiva como propia de la misma.",
+      "Que las tarifas serán fijadas libremente por el concesionario, sin intervención de la Administración concedente.",
+      "Que el concesionario no asumirá ningún riesgo operacional."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 284.2 de la Ley 9/2017 exige un régimen jurídico previo que declare la actividad asumida como propia por la Administración, determine el alcance de las prestaciones y regule sus aspectos jurídicos, económicos y administrativos.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 284.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-96"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-011",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "En el contrato de concesión de servicios, el derecho de explotación de los servicios implica:",
+    "opciones": [
+      "La adquisición por el concesionario de la titularidad del servicio.",
+      "La obligación de la Administración de abonar en todo caso un precio al concesionario.",
+      "La garantía por la Administración de un beneficio mínimo al concesionario.",
+      "La transferencia al concesionario del riesgo operacional."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 15 de la Ley 9/2017 define la concesión de servicios como la encomienda de la gestión de un servicio de titularidad o competencia del poder adjudicador y dispone que el derecho de explotación implica la transferencia del riesgo operacional; el precio es solo una contrapartida posible.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 15",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-012",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Si una concesión de servicios que no comprende la ejecución de obras ni la prestación de servicios sanitarios supera los cinco años, su duración máxima, incluidas las prórrogas, no podrá exceder de:",
+    "opciones": [
+      "Diez años.",
+      "Veinte años.",
+      "Cuarenta años.",
+      "Veinticinco años."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 29.6 de la Ley 9/2017 fija 25 años para estas concesiones, 40 cuando comprenden ejecución de obras y explotación de servicio y 10 para servicios sanitarios.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 29.6",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-013",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Según la Ley 7/1985, la gestión directa de un servicio público local mediante entidad pública empresarial local o sociedad mercantil local de capital público:",
+    "opciones": [
+      "Es la forma de gestión preferente, salvo que el Pleno de la Corporación acuerde motivadamente la gestión indirecta del servicio.",
+      "Solo procede si una memoria justificativa acredita que es más sostenible y eficiente que la gestión por la Entidad o por organismo autónomo.",
+      "Requiere en todo caso la aprobación previa del órgano competente de la Comunidad Autónoma, además del acuerdo del Pleno.",
+      "Solo procede para los servicios esenciales reservados por ley a las Entidades locales en régimen de monopolio."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 85.2.A) de la Ley 7/1985 solo permite las formas de las letras c) y d) cuando una memoria justificativa acredite que son más sostenibles y eficientes que la gestión por la propia Entidad local o por organismo autónomo local. La aprobación autonómica se exige para ejecutar en monopolio actividades reservadas (art. 86.2).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 85.2",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a85"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-014",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "¿Cuál de las siguientes actividades o servicios esenciales NO está reservado expresamente por la Ley 7/1985 en favor de las Entidades locales?",
+    "opciones": [
+      "Alumbrado público.",
+      "Abastecimiento domiciliario y depuración de aguas.",
+      "Recogida, tratamiento y aprovechamiento de residuos.",
+      "Transporte público de viajeros."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 86.2 de la Ley 7/1985 reserva el abastecimiento domiciliario y depuración de aguas, la recogida, tratamiento y aprovechamiento de residuos y el transporte público de viajeros; su ejecución en monopolio requiere además aprobación autonómica.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 86.2",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a86"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-015",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Según la Ley General de Subvenciones, para que una disposición dineraria sea subvención es necesario, entre otros requisitos:",
+    "opciones": [
+      "Que el beneficiario sea, en todo caso, una persona o entidad privada.",
+      "Que la entrega no esté sujeta al cumplimiento de ningún objetivo o actividad.",
+      "Que la entrega se realice sin contraprestación directa de los beneficiarios.",
+      "Que se conceda en régimen de concurrencia competitiva, sin excepción."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.1 de la Ley 38/2003 exige que la entrega se realice sin contraprestación directa, que esté sujeta al cumplimiento de un objetivo, proyecto, actividad o situación y que fomente una actividad de utilidad pública o interés social; los beneficiarios pueden ser personas públicas o privadas y cabe la concesión directa (art. 22.2).",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 2.1",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-016",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "¿Cuál de los siguientes supuestos NO queda excluido del carácter de subvención por la Ley General de Subvenciones?",
+    "opciones": [
+      "La subvención al prestatario de la totalidad o parte de los intereses de una operación de crédito oficial.",
+      "Las prestaciones reconocidas por el Fondo de Garantía Salarial.",
+      "Los beneficios fiscales y los beneficios en la cotización a la Seguridad Social que se otorguen a determinados colectivos.",
+      "Las prestaciones contributivas y no contributivas del Sistema de la Seguridad Social."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.4.h) de la Ley 38/2003 excluye el crédito oficial, salvo cuando la Administración subvencione al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación.",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 2.4",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-017",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Con carácter previo al establecimiento de subvenciones, los órganos que las propongan deberán concretar los objetivos y efectos pretendidos, el plazo necesario para su consecución, los costes previsibles y sus fuentes de financiación en:",
+    "opciones": [
+      "Un plan estratégico de subvenciones.",
+      "La Memoria del Análisis de Impacto Normativo.",
+      "El Plan Anual Normativo.",
+      "Las bases de ejecución del presupuesto."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 8.1 de la Ley 38/2003 exige concretarlos en un plan estratégico de subvenciones, supeditado al cumplimiento de los objetivos de estabilidad presupuestaria.",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 8.1",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a8"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-018",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "En la Administración General del Estado, la concesión de subvenciones de cuantía superior a 12 millones de euros requiere:",
+    "opciones": [
+      "La aprobación del gasto por el Consejo de Ministros, sin que pueda intervenir ninguna Comisión Delegada.",
+      "La previa autorización de las Cortes Generales a propuesta del Ministerio de Hacienda.",
+      "El informe previo favorable de la Intervención General y la autorización del Ministro de Hacienda.",
+      "La previa autorización del Consejo de Ministros o, si lo prevé su normativa, de la Comisión Delegada para Asuntos Económicos."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 10.2 de la Ley 38/2003 exige la previa autorización del Consejo de Ministros o, si así lo establece la normativa reguladora, de la Comisión Delegada del Gobierno para Asuntos Económicos; esa autorización no implica la aprobación del gasto.",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 10.2",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a10"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-019",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "¿Cuál de las siguientes subvenciones NO figura entre las que pueden concederse de forma directa según la Ley General de Subvenciones?",
+    "opciones": [
+      "Las previstas nominativamente en los Presupuestos Generales del Estado.",
+      "Aquellas cuyo otorgamiento o cuantía venga impuesto a la Administración por una norma de rango legal.",
+      "Con carácter excepcional, las que acrediten razones de interés público, social, económico o humanitario que dificulten su convocatoria.",
+      "Aquellas en las que, abierta la convocatoria, solo se haya presentado un solicitante."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 22.2 de la Ley 38/2003 admite la concesión directa de las subvenciones nominativas, las impuestas por norma de rango legal y, excepcionalmente, las de interés público, social, económico o humanitario que dificulten su convocatoria pública.",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 22.2",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a22"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T34-020",
+    "bloque": "IV",
+    "tema": 34,
+    "enunciado": "Salvo que una norma con rango de ley establezca un plazo mayor o lo prevea la normativa de la Unión Europea, el plazo máximo para resolver y notificar el procedimiento de concesión de subvenciones y el efecto de su vencimiento sin notificación son:",
+    "opciones": [
+      "Tres meses; la solicitud se entiende estimada.",
+      "Tres meses; la solicitud se entiende desestimada.",
+      "Seis meses; la solicitud se entiende estimada.",
+      "Seis meses; la solicitud se entiende desestimada."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 25.4 de la Ley 38/2003 fija un máximo de seis meses, computado con carácter general desde la publicación de la convocatoria, y el art. 25.5 permite entender desestimada la solicitud por silencio.",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 25.4 y 25.5",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a25"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

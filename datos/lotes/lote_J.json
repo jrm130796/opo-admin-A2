@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T51-001",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Según la Ley General Presupuestaria, los Presupuestos Generales del Estado constituyen:",
+    "opciones": [
+      "La previsión de los ingresos y la autorización máxima de los gastos de la Administración General del Estado para el año natural.",
+      "La expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades que forman parte del sector público estatal.",
+      "La expresión cifrada y sistemática de las obligaciones que, como máximo, puede reconocer el sector público estatal y de los derechos que se prevean liquidar durante el ejercicio, con excepción de los del sector público empresarial.",
+      "El documento contable que refleja los derechos reconocidos y las obligaciones liquidadas por el sector público estatal al cierre del ejercicio."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 32 LGP define los PGE como la expresión cifrada, conjunta y sistemática de los derechos y obligaciones a liquidar durante el ejercicio por cada uno de los órganos y entidades del sector público estatal.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 32",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a32"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-002",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "De acuerdo con la Ley General Presupuestaria, ¿cuáles de las siguientes entidades se integran en los Presupuestos Generales del Estado con presupuestos estimativos?",
+    "opciones": [
+      "Los organismos autónomos.",
+      "Las entidades gestoras y servicios comunes de la Seguridad Social.",
+      "Los órganos con dotación diferenciada que carecen de personalidad jurídica y no están integrados en la Administración General del Estado.",
+      "Los consorcios, las universidades no transferidas y los fondos sin personalidad jurídica."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 33.1.b) LGP incluye entre los presupuestos estimativos los de los sectores empresarial y fundacional, los consorcios, las universidades no transferidas y los fondos sin personalidad jurídica; los demás citados tienen presupuesto limitativo (art. 33.1.a).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 33.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a33"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-003",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Según el artículo 134.2 de la Constitución, en los Presupuestos Generales del Estado se consignará el importe de los beneficios fiscales que afecten:",
+    "opciones": [
+      "A los tributos del Estado.",
+      "A los tributos de todas las Administraciones públicas.",
+      "A los tributos del Estado y a los cedidos a las comunidades autónomas.",
+      "A los tributos y cotizaciones sociales del sector público estatal."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 134.2 CE exige consignar en los PGE el importe de los beneficios fiscales que afecten a los tributos del Estado; en el mismo sentido, el art. 33.2.e) LGP.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-004",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "La Ley General Presupuestaria, con arreglo a su artículo 2.3:",
+    "opciones": [
+      "Se aplica a las Cortes Generales en todo lo relativo a su régimen de contabilidad y control.",
+      "No se aplica a las Cortes Generales, que gozan de autonomía presupuestaria, aunque se mantendrá la coordinación necesaria para elaborar el proyecto de Ley de Presupuestos.",
+      "Se aplica a las Cortes Generales con carácter supletorio, salvo en materia de modificaciones de crédito.",
+      "No se aplica a ninguno de los órganos con dotación diferenciada en los Presupuestos Generales del Estado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 2.3 LGP excluye de su aplicación a las Cortes Generales por su autonomía presupuestaria (art. 72 CE), sin perjuicio de la coordinación para elaborar el proyecto de Ley de PGE; los demás órganos con dotación diferenciada sí forman parte del sector público estatal.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 2.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a2"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-005",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "A los efectos de la Ley General Presupuestaria, ¿cuál de las siguientes entidades forma parte del sector público empresarial?",
+    "opciones": [
+      "Las autoridades administrativas independientes.",
+      "Los organismos autónomos.",
+      "Las sociedades mercantiles estatales.",
+      "Las fundaciones del sector público estatal."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.2 LGP integra en el sector público empresarial a las entidades públicas empresariales y a las sociedades mercantiles estatales; los organismos autónomos y las autoridades independientes son sector público administrativo y las fundaciones, fundacional.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-006",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "El control de la gestión económico-financiera que efectúa la Intervención General de la Administración del Estado se regula en la Ley General Presupuestaria en su:",
+    "opciones": [
+      "Título V.",
+      "Título VII.",
+      "Título IV.",
+      "Título VI."
+    ],
+    "correcta": 3,
+    "explicacion": "El título VI LGP (arts. 140 y siguientes) regula el control de la gestión económico-financiera efectuado por la IGAE; el V trata de la contabilidad, el IV del Tesoro y la Deuda y el VII de las responsabilidades.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "título VI, art. 140",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-007",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "¿Cuál de los siguientes NO figura expresamente entre los principios por los que, según la Ley General Presupuestaria, se rige la programación presupuestaria?",
+    "opciones": [
+      "Plurianualidad.",
+      "Lealtad institucional.",
+      "Universalidad.",
+      "Responsabilidad."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 26.1 LGP enumera estabilidad presupuestaria, sostenibilidad financiera, plurianualidad, transparencia, eficiencia, responsabilidad y lealtad institucional; la universalidad no figura en esa relación.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 26.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a26"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-008",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Según la Ley General Presupuestaria, los recursos del Estado, de sus organismos autónomos y de las entidades del sector público estatal con presupuesto limitativo se destinarán a satisfacer el conjunto de sus respectivas obligaciones:",
+    "opciones": [
+      "Salvo que el Consejo de Ministros acuerde su afectación a fines determinados.",
+      "Salvo que por ley se establezca su afectación a fines determinados.",
+      "Sin excepción, pues no cabe afectar ingresos a gastos concretos.",
+      "Salvo que el Ministro de Hacienda autorice su afectación a fines determinados."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 27.3 LGP recoge la regla de no afectación de los recursos, salvo que por ley se establezca su afectación a fines determinados.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 27.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-009",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Conforme a la Ley General Presupuestaria, los derechos liquidados y las obligaciones reconocidas se aplicarán a los presupuestos por su importe íntegro. ¿Cuál de las siguientes operaciones está expresamente exceptuada de esa regla?",
+    "opciones": [
+      "El pago de intereses de demora a los contratistas.",
+      "Los descuentos por pronto pago concedidos en los contratos administrativos.",
+      "Los gastos de gestión recaudatoria de los tributos estatales.",
+      "Las devoluciones de ingresos que se declaren indebidos por el tribunal o autoridad competentes."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 27.4 LGP exceptúa de la aplicación por el importe íntegro, entre otras, las devoluciones de ingresos declarados indebidos, el reembolso del coste de garantías y las participaciones en la recaudación previstas legalmente.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 27.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a27"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-010",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "De acuerdo con la Ley General Presupuestaria, al ejercicio presupuestario, que coincide con el año natural, se imputarán:",
+    "opciones": [
+      "Los derechos económicos liquidados durante el ejercicio, cualquiera que sea el período del que deriven, y las obligaciones reconocidas hasta el fin de diciembre que correspondan a gastos realizados dentro del ejercicio.",
+      "Los derechos económicos devengados durante el ejercicio y las obligaciones reconocidas hasta el 31 de enero del año siguiente por gastos realizados en el ejercicio.",
+      "Los derechos económicos recaudados durante el ejercicio, siempre que deriven de ese ejercicio, y las obligaciones pagadas hasta el fin de diciembre.",
+      "Los derechos económicos liquidados en el ejercicio que deriven de ese período y las obligaciones reconocidas hasta fin de diciembre, cualquiera que sea el ejercicio en que se realizó el gasto."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 34.1 LGP imputa al ejercicio los derechos liquidados en él, sea cual sea el período del que deriven, y las obligaciones reconocidas hasta fin de diciembre por gastos realizados dentro del ejercicio.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 34.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-011",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Las obligaciones que resulten de la liquidación de atrasos a favor del personal que perciba sus retribuciones con cargo a los Presupuestos Generales del Estado se aplicarán:",
+    "opciones": [
+      "A los créditos del ejercicio en que se devengaron, mediante incorporación de remanentes.",
+      "A los créditos del presupuesto vigente en el momento de la expedición de las órdenes de pago.",
+      "A un crédito extraordinario que deberá aprobarse por ley.",
+      "Al Fondo de Contingencia de ejecución presupuestaria."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 34.2 LGP aplica a los créditos del presupuesto vigente al expedir las órdenes de pago las obligaciones por atrasos de personal y las derivadas de resoluciones judiciales.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 34.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-012",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "En la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera, se entiende por estabilidad presupuestaria de las Administraciones Públicas:",
+    "opciones": [
+      "La situación de equilibrio o superávit estructural.",
+      "La posición de equilibrio financiero.",
+      "La situación de equilibrio o superávit computada en términos de caja.",
+      "La capacidad para financiar compromisos de gasto presentes y futuros dentro de los límites de déficit y deuda."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 3.2 LOEPSF define la estabilidad de las Administraciones Públicas como equilibrio o superávit estructural; el equilibrio financiero se refiere a los sujetos del art. 2.2 (art. 3.3) y la capacidad de financiar compromisos es la sostenibilidad financiera (art. 4.2).",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 3.2",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-013",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Según la Ley Orgánica de Estabilidad Presupuestaria y Sostenibilidad Financiera, existe sostenibilidad de la deuda comercial cuando:",
+    "opciones": [
+      "La deuda comercial no supera el 3 por ciento del Producto Interior Bruto.",
+      "El periodo medio de pago a los proveedores no supere el plazo máximo previsto en la normativa sobre morosidad.",
+      "Las obligaciones pendientes de pago no superan el 10 por ciento de los créditos iniciales.",
+      "El plan de tesorería prevé pagar a todos los proveedores en un plazo máximo de sesenta días."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.2 LOEPSF entiende que hay sostenibilidad de la deuda comercial cuando el periodo medio de pago a proveedores no supera el plazo máximo de la normativa sobre morosidad.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 4.2",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a4"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-014",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "De acuerdo con la Ley Orgánica 2/2012, ¿qué Administraciones deben mantener una posición de equilibrio o superávit presupuestario sin que la ley les permita incurrir en déficit estructural?",
+    "opciones": [
+      "Las comunidades autónomas.",
+      "La Administración central.",
+      "Las corporaciones locales.",
+      "Las Administraciones de Seguridad Social, sin excepción alguna."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 11.4 LOEPSF obliga a las corporaciones locales a mantener equilibrio o superávit; la Seguridad Social puede excepcionalmente incurrir en déficit estructural (art. 11.5) y el Estado y las comunidades autónomas en los supuestos del art. 11.3.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 11.4",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-015",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Las situaciones de emergencia extraordinaria que permiten al Estado y a las comunidades autónomas incurrir excepcionalmente en déficit estructural deben ser apreciadas:",
+    "opciones": [
+      "Por el Consejo de Ministros, previo informe del Consejo de Política Fiscal y Financiera.",
+      "Por la mayoría absoluta de los miembros del Congreso de los Diputados.",
+      "Por la mayoría de tres quintos de cada una de las Cámaras.",
+      "Por la mayoría absoluta de los miembros de cada una de las Cámaras."
+    ],
+    "correcta": 1,
+    "explicacion": "Tanto el art. 135.4 CE como el art. 11.3 LOEPSF exigen que estas circunstancias sean apreciadas por la mayoría absoluta de los miembros del Congreso de los Diputados.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 11.3",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a11"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-016",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "El límite de deuda pública del 60 por ciento del PIB nacional que fija la Ley Orgánica 2/2012 se distribuye, para el conjunto de comunidades autónomas, en:",
+    "opciones": [
+      "El 3 por ciento.",
+      "El 44 por ciento.",
+      "El 10 por ciento.",
+      "El 13 por ciento."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 13.1 LOEPSF reparte el límite en un 44 % para la Administración central, un 13 % para el conjunto de comunidades autónomas y un 3 % para el conjunto de corporaciones locales.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 13.1",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a13"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-017",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "A efectos de la regla de gasto de la Ley Orgánica 2/2012, ¿cuál de los siguientes NO se excluye del gasto computable?",
+    "opciones": [
+      "Los intereses de la deuda.",
+      "El gasto no discrecional en prestaciones por desempleo.",
+      "La parte del gasto financiado con fondos finalistas de la Unión Europea.",
+      "Los gastos de personal financiados con recursos propios."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 12.2 LOEPSF excluye del gasto computable los intereses de la deuda, el gasto no discrecional en desempleo, el financiado con fondos finalistas y las transferencias de los sistemas de financiación; los gastos de personal no están excluidos.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 12.2",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a12"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-018",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Si los objetivos de estabilidad presupuestaria y de deuda pública, una vez aprobados por el Congreso de los Diputados, son rechazados por el Senado:",
+    "opciones": [
+      "Se someten a nueva votación en el Pleno del Congreso y se aprueban si este los ratifica por mayoría simple.",
+      "Se someten a nueva votación en el Pleno del Congreso y se aprueban si este los ratifica por mayoría absoluta.",
+      "El Gobierno debe remitir directamente un nuevo acuerdo en el plazo máximo de un mes.",
+      "Quedan definitivamente rechazados y se aplican los objetivos del ejercicio anterior."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 15.6 LOEPSF, en la redacción dada por la Ley Orgánica 2/2024, prevé que el Congreso vuelva a votar los objetivos rechazados por el Senado y que se aprueben si los ratifica por mayoría simple.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 15.6",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-019",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Los objetivos de estabilidad presupuestaria y de deuda pública para el conjunto de Administraciones Públicas los fija el Gobierno, mediante acuerdo del Consejo de Ministros:",
+    "opciones": [
+      "En el segundo semestre de cada año, referidos al ejercicio siguiente.",
+      "En el primer semestre de cada año, referidos a los tres ejercicios siguientes.",
+      "Antes del 1 de agosto de cada año, referidos a los cuatro ejercicios siguientes.",
+      "Antes del 1 de abril de cada año, referidos a los tres ejercicios siguientes."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 15.1 LOEPSF dispone que el Gobierno fije los objetivos en el primer semestre de cada año para los tres ejercicios siguientes; antes del 1 de abril solo se remiten las propuestas al CPFF y a la CNAL.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 15.1",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a15"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T51-020",
+    "bloque": "VI",
+    "tema": 51,
+    "enunciado": "Según la Ley Orgánica 2/2012, los créditos presupuestarios para satisfacer los intereses y el capital de la deuda pública de las Administraciones:",
+    "opciones": [
+      "Podrán ser objeto de enmienda en la tramitación parlamentaria cuando se compense con baja en otros créditos.",
+      "Solo se entenderán incluidos en el estado de gastos cuando así lo disponga la ley de presupuestos de cada ejercicio.",
+      "Se entenderán siempre incluidos en el estado de gastos y no podrán ser objeto de enmienda o modificación mientras se ajusten a las condiciones de la ley de emisión.",
+      "Gozan de prioridad de pago salvo frente a los gastos de personal y las prestaciones sociales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 14 LOEPSF, en línea con el art. 135.3 CE, considera estos créditos siempre incluidos y no enmendables mientras se ajusten a la ley de emisión, y atribuye a su pago prioridad absoluta frente a cualquier otro gasto.",
+    "cita": {
+      "norma": "Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera",
+      "articulo": "art. 14",
+      "boe_id": "BOE-A-2012-5730",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-5730#a14"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-001",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Según la Constitución, la elaboración de los Presupuestos Generales del Estado corresponde:",
+    "opciones": [
+      "Al Gobierno, y su examen, enmienda y aprobación a las Cortes Generales.",
+      "Al Ministerio de Hacienda, y su examen, enmienda y aprobación al Congreso de los Diputados.",
+      "Al Gobierno, y su examen y aprobación al Congreso de los Diputados, sin intervención del Senado.",
+      "A las Cortes Generales, a partir del anteproyecto que les remita el Gobierno."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 134.1 CE atribuye al Gobierno la elaboración de los PGE y a las Cortes Generales su examen, enmienda y aprobación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-002",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "El proyecto de Ley de Presupuestos Generales del Estado debe remitirse a las Cortes Generales, según la Ley General Presupuestaria:",
+    "opciones": [
+      "Antes del día 1 de septiembre del año anterior al que se refiera.",
+      "Al menos dos meses antes de la expiración de los presupuestos del año anterior.",
+      "Antes del día 1 de octubre del año anterior al que se refiera.",
+      "Antes del día 15 de octubre del año anterior al que se refiera."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 37.1 LGP fija la remisión antes del 1 de octubre del año anterior, lo que respeta el mínimo de tres meses antes de la expiración de los presupuestos que exige el art. 134.3 CE.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 37.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-003",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Si la Ley de Presupuestos Generales del Estado no se aprueba antes del primer día del ejercicio, se prorrogan automáticamente los presupuestos iniciales del ejercicio anterior. Según la Ley General Presupuestaria, la prórroga:",
+    "opciones": [
+      "Comprende todos los créditos del ejercicio anterior, incluidos los de programas que terminaban en él.",
+      "Solo alcanza a los créditos para gastos de personal y a los derivados de obligaciones legales.",
+      "Requiere un acuerdo expreso del Consejo de Ministros que la declare.",
+      "No afecta a los créditos para gastos de programas o actuaciones que terminen en el ejercicio cuyos presupuestos se prorrogan."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 38.2 LGP excluye de la prórroga automática los créditos de programas o actuaciones que terminen en el ejercicio prorrogado o de obligaciones que se extingan en él; la prórroga opera sin acuerdo expreso (art. 38.1 y art. 134.4 CE).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 38.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a38"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-004",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En caso de prórroga de los Presupuestos Generales del Estado, los criterios para instrumentar su aplicación los acuerda:",
+    "opciones": [
+      "El Ministro de Hacienda, mediante orden.",
+      "El Consejo de Ministros, a propuesta del Ministerio de Hacienda.",
+      "Las Cortes Generales, a propuesta del Gobierno.",
+      "La Dirección General de Presupuestos, mediante resolución."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 38.4 LGP atribuye al Consejo de Ministros, a propuesta del Ministerio de Hacienda, acordar los criterios de aplicación de la prórroga, incluida la adaptación de la estructura orgánica sin alterar la cuantía total (art. 38.3).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 38.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a38"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-005",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Según la Constitución, toda proposición o enmienda que suponga aumento de los créditos o disminución de los ingresos presupuestarios:",
+    "opciones": [
+      "Requerirá la conformidad del Gobierno para su tramitación.",
+      "Requerirá el informe previo del Consejo de Estado.",
+      "Solo podrá presentarse una vez aprobados los Presupuestos.",
+      "Deberá aprobarse por mayoría absoluta del Congreso de los Diputados."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 134.6 CE exige la conformidad del Gobierno para tramitar las proposiciones o enmiendas que aumenten créditos o disminuyan ingresos; el art. 134.5 se refiere a los proyectos de ley del Gobierno tras aprobarse los Presupuestos.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.6",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-006",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Con arreglo al artículo 134.7 de la Constitución, la Ley de Presupuestos:",
+    "opciones": [
+      "Puede crear y modificar tributos cuando lo justifique el objetivo de estabilidad presupuestaria.",
+      "No puede crear ni modificar tributos en ningún caso.",
+      "No puede crear tributos, pero puede modificarlos cuando una ley tributaria sustantiva así lo prevea.",
+      "Puede crear tributos, pero solo con vigencia limitada al ejercicio presupuestario."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 134.7 CE prohíbe a la Ley de Presupuestos crear tributos y solo le permite modificarlos cuando una ley tributaria sustantiva así lo prevea.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.7",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-007",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En el procedimiento de elaboración de los Presupuestos Generales del Estado, las directrices para la distribución del gasto, con los criterios de elaboración de las propuestas y sus límites cuantitativos, las determina:",
+    "opciones": [
+      "El Consejo de Ministros, a propuesta de la Comisión Delegada del Gobierno para Asuntos Económicos.",
+      "La Comisión de Políticas de Gasto, presidida por la persona titular de la Secretaría de Estado de Presupuestos y Gastos.",
+      "Cada ministerio para su sección, dentro del límite de gasto no financiero.",
+      "El Ministro de Hacienda, para lo cual se constituye la Comisión de Políticas de Gasto."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 36.2, norma primera, LGP atribuye al Ministro de Hacienda la determinación de las directrices y prevé la Comisión de Políticas de Gasto; la Orden HAC/557/2026 la sitúa bajo la presidencia del titular del Ministerio de Hacienda (y solo en su ausencia, de la Secretaría de Estado).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 36.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a36"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-008",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "¿A quién corresponde elevar al acuerdo del Gobierno el anteproyecto de Ley de Presupuestos Generales del Estado?",
+    "opciones": [
+      "Al Ministro de Hacienda.",
+      "A la Dirección General de Presupuestos.",
+      "A la Comisión General de Secretarios de Estado y Subsecretarios.",
+      "Al Presidente del Gobierno, a propuesta del Ministro de Hacienda."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 36.5 LGP atribuye al Ministro de Hacienda elevar al acuerdo del Gobierno el anteproyecto de Ley de PGE.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 36.5",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a36"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-009",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "¿Cuál de los siguientes documentos NO figura expresamente entre la documentación complementaria que, según la Ley General Presupuestaria, se acompaña al proyecto de Ley de Presupuestos Generales del Estado?",
+    "opciones": [
+      "El informe de alineamiento con los Objetivos de Desarrollo Sostenible de la Agenda 2030.",
+      "El informe del impacto en la infancia, en la adolescencia y en la familia.",
+      "La memoria de los beneficios fiscales.",
+      "La memoria del análisis de impacto normativo del articulado."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 37.2 LGP enumera, entre otros, el informe de impacto de género, el de infancia, adolescencia y familia, el de alineamiento con los ODS y la memoria de beneficios fiscales; no menciona una memoria del análisis de impacto normativo.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 37.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a37"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-010",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En la clasificación económica de los estados de gastos de los Presupuestos Generales del Estado, dentro de los créditos para operaciones de capital se distinguen:",
+    "opciones": [
+      "Las inversiones reales y las transferencias de capital.",
+      "Las inversiones reales, las transferencias de capital y los activos financieros.",
+      "Los gastos financieros y las inversiones reales.",
+      "Las transferencias de capital y el Fondo de Contingencia."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 40.1.c) LGP distingue en las operaciones de capital las inversiones reales y las transferencias de capital; los activos y pasivos financieros son operaciones financieras y los gastos financieros, operaciones corrientes.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 40.1.c)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-011",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Con independencia de la estructura presupuestaria, la Ley General Presupuestaria dispone que los créditos se identifiquen de acuerdo con su finalidad, deducida del programa en que aparezcan o, excepcionalmente, de su propia naturaleza. Ello permite disponer de una clasificación:",
+    "opciones": [
+      "Orgánica.",
+      "Económica.",
+      "Funcional.",
+      "Territorial."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 40.2 LGP prevé esta identificación por la finalidad para disponer de una clasificación funcional del gasto, al margen de las clasificaciones orgánica, por programas y económica del art. 40.1.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 40.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-012",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Según la Ley General Presupuestaria, los estados de ingresos de los presupuestos con carácter limitativo se estructuran siguiendo las clasificaciones:",
+    "opciones": [
+      "Orgánica, por programas y económica.",
+      "Orgánica y económica.",
+      "Económica y funcional.",
+      "Por programas y económica."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 41 LGP estructura los estados de ingresos solo con las clasificaciones orgánica y económica; la clasificación por programas es propia de los estados de gastos (art. 40).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 41",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-013",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En el presupuesto del Estado, con carácter general, los créditos destinados a inversiones reales se especifican a nivel de:",
+    "opciones": [
+      "Concepto.",
+      "Artículo.",
+      "Subconcepto.",
+      "Capítulo."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 43.1 LGP fija como regla el nivel de concepto, el de artículo para personal y gastos corrientes en bienes y servicios y el de capítulo para las inversiones reales, salvo los créditos del art. 43.2.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 43.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-014",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Según la Ley General Presupuestaria, ¿cuál de los siguientes créditos NO se especifica al nivel que corresponda conforme a su concreta clasificación económica, sino conforme a la regla general?",
+    "opciones": [
+      "Los destinados a gastos reservados.",
+      "Los declarados ampliables.",
+      "Los destinados a arrendamientos de edificios y otras construcciones.",
+      "Los destinados, con carácter general, a gastos de personal."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 43.2 LGP especifica a su nivel concreto, entre otros, los créditos para atenciones protocolarias y gastos reservados, arrendamientos de edificios y créditos ampliables; los de personal siguen la regla general del art. 43.1 (nivel de artículo).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 43",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a43"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-015",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En la clasificación económica del gasto recogida en el anexo II de la Orden HAC/557/2026, de elaboración de los Presupuestos Generales del Estado para 2027, el capítulo 5 corresponde a:",
+    "opciones": [
+      "Gastos financieros.",
+      "Fondo de contingencia y otros imprevistos.",
+      "Inversiones reales.",
+      "Transferencias de capital."
+    ],
+    "correcta": 1,
+    "explicacion": "El anexo II de la Orden HAC/557/2026 asigna el capítulo 5 a «Fondo de contingencia y otros imprevistos»; los gastos financieros son el capítulo 3, las inversiones reales el 6 y las transferencias de capital el 7.",
+    "cita": {
+      "norma": "Orden HAC/557/2026, de 3 de junio, por la que se dictan las normas para la elaboración de los Presupuestos Generales del Estado para 2027",
+      "articulo": "anexo II",
+      "boe_id": "BOE-A-2026-12037",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-016",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "En la clasificación económica del gasto de la orden de elaboración de los Presupuestos Generales del Estado para 2027, el artículo 48 del capítulo 4 «Transferencias corrientes» recoge las transferencias:",
+    "opciones": [
+      "A empresas privadas.",
+      "A entidades locales.",
+      "A familias e instituciones sin fines de lucro.",
+      "Al exterior."
+    ],
+    "correcta": 2,
+    "explicacion": "En el anexo II de la Orden HAC/557/2026, el artículo 48 corresponde a transferencias corrientes a familias e instituciones sin fines de lucro; el 46 es a entidades locales, el 47 a empresas privadas y el 49 al exterior.",
+    "cita": {
+      "norma": "Orden HAC/557/2026, de 3 de junio, por la que se dictan las normas para la elaboración de los Presupuestos Generales del Estado para 2027",
+      "articulo": "anexo II",
+      "boe_id": "BOE-A-2026-12037",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-12037#ai-2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-017",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Según la Ley 31/2022, de Presupuestos Generales del Estado para el año 2023, ¿qué presupuestos se integran en ellos con carácter estimativo?",
+    "opciones": [
+      "Los de las entidades públicas empresariales y las sociedades mercantiles estatales.",
+      "Los de las agencias estatales.",
+      "Los de las entidades integrantes del Sistema de la Seguridad Social.",
+      "Los de los organismos autónomos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1.b) de la Ley 31/2022 integra con carácter estimativo, entre otros, los presupuestos de las entidades públicas empresariales y de las sociedades mercantiles estatales; los de organismos autónomos, Seguridad Social y agencias estatales son limitativos (art. 1.a).",
+    "cita": {
+      "norma": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para el año 2023",
+      "articulo": "art. 1",
+      "boe_id": "BOE-A-2022-22128",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-018",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "De acuerdo con la Ley General Presupuestaria, los actos administrativos y las disposiciones generales con rango inferior a ley que adquieran compromisos de gasto por cuantía superior al importe de los créditos autorizados son:",
+    "opciones": [
+      "Anulables, salvo que se tramite una modificación de crédito antes del fin del ejercicio.",
+      "Nulos de pleno derecho, sin perjuicio de las responsabilidades que procedan.",
+      "Válidos, aunque ineficaces hasta que exista crédito adecuado y suficiente.",
+      "Nulos de pleno derecho, salvo que el Consejo de Ministros los convalide."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 46 LGP declara limitativos los créditos para gastos y nulos de pleno derecho los actos y disposiciones de rango inferior a ley que superen su importe, sin perjuicio de las responsabilidades del título VII.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 46",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a46"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-019",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "Los escenarios presupuestarios plurianuales en que se enmarcan los Presupuestos Generales del Estado determinan los límites que la acción de gobierno debe respetar, referidos:",
+    "opciones": [
+      "Al ejercicio siguiente.",
+      "A los dos ejercicios siguientes.",
+      "A los cuatro ejercicios siguientes.",
+      "A los tres ejercicios siguientes."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 28.1 LGP refiere los límites de los escenarios presupuestarios plurianuales a los tres ejercicios siguientes; los confecciona el Ministerio de Hacienda (art. 28.3).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 28.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a28"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T52-020",
+    "bloque": "VI",
+    "tema": 52,
+    "enunciado": "El Fondo de Contingencia de ejecución presupuestaria que incluye el presupuesto del Estado tiene un importe del:",
+    "opciones": [
+      "Uno por ciento del total de gastos para operaciones no financieras, sin exclusión alguna.",
+      "Dos por ciento del total de gastos para operaciones no financieras, excluidos los destinados a financiar a comunidades autónomas y entidades locales en aplicación de sus sistemas de financiación.",
+      "Dos por ciento del total de créditos del presupuesto del Estado, incluidas las operaciones financieras.",
+      "Tres por ciento del total de gastos para operaciones no financieras, excluidos los de la sección de Deuda Pública."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 50.1 LGP fija el Fondo de Contingencia en el 2 % del total de gastos para operaciones no financieras, excluidos los destinados a la financiación de comunidades autónomas y entidades locales.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 50.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a50"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-001",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Según la Ley General Presupuestaria, podrán adquirirse compromisos de gasto que hayan de extenderse a ejercicios posteriores a aquel en que se autoricen:",
+    "opciones": [
+      "Siempre que su ejecución se inicie en el propio ejercicio y no superen los límites y anualidades fijados legalmente.",
+      "Siempre que exista crédito inicial en cada uno de los ejercicios posteriores a los que se extiendan.",
+      "Solo cuando se trate de contratos de obra o de arrendamientos de inmuebles.",
+      "Siempre que lo autorice el Consejo de Ministros, cualquiera que sea el ejercicio en que se inicie su ejecución."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 47.1 LGP permite los compromisos plurianuales siempre que su ejecución se inicie en el propio ejercicio y no superen los límites y anualidades del art. 47.2.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-002",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "En los compromisos de gasto de carácter plurianual, el gasto que se impute al segundo ejercicio posterior no podrá exceder, con carácter general, de la cantidad que resulte de aplicar al crédito inicial correspondiente el:",
+    "opciones": [
+      "70 por ciento.",
+      "50 por ciento.",
+      "60 por ciento.",
+      "80 por ciento."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 47.2 LGP fija el 70 % para el ejercicio inmediato siguiente, el 60 % para el segundo y el 50 % para el tercero y el cuarto, con un máximo de cuatro ejercicios.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-003",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "En los contratos de obra de carácter plurianual, salvo los realizados bajo la modalidad de abono total del precio, se efectuará una retención adicional de crédito en el momento de la adjudicación del:",
+    "opciones": [
+      "5 por ciento del importe de adjudicación, que no computa dentro de los porcentajes de los ejercicios posteriores.",
+      "10 por ciento del importe de adjudicación, que computa dentro de los porcentajes establecidos para los ejercicios posteriores.",
+      "10 por ciento del presupuesto base de licitación, que no computa dentro de los porcentajes de los ejercicios posteriores.",
+      "20 por ciento del importe de adjudicación, aplicable al primer ejercicio."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 47.2 LGP exige una retención adicional del 10 % del importe de adjudicación, aplicada al ejercicio de terminación de la obra o al siguiente, que computa dentro de los porcentajes del artículo.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-004",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "En casos especialmente justificados, la modificación de los porcentajes de los compromisos de gasto plurianuales o el incremento del número de anualidades puede acordarlos:",
+    "opciones": [
+      "El Ministro de Hacienda, previo informe de la Intervención General de la Administración del Estado.",
+      "El titular del departamento afectado, previo informe favorable de la Intervención Delegada.",
+      "Las Cortes Generales, mediante ley.",
+      "El Gobierno, a propuesta del Ministro de Hacienda y previo informe de la Dirección General de Presupuestos."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 47.3 LGP atribuye esta facultad al Gobierno, a propuesta del Ministro de Hacienda a iniciativa del ministerio correspondiente, previo informe de la Dirección General de Presupuestos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-005",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Cuando, en un ejercicio posterior a aquel en que se asumió un compromiso de gasto plurianual, la Ley de Presupuestos no autorice créditos suficientes para atenderlo, el órgano competente para aprobar y comprometer el gasto deberá, en primer lugar:",
+    "opciones": [
+      "Acordar la resolución del negocio, fijando las compensaciones que procedan.",
+      "Comunicar tal circunstancia al tercero, tan pronto como tenga conocimiento de ello.",
+      "Solicitar un crédito extraordinario al Consejo de Ministros.",
+      "Suspender la ejecución del contrato hasta que se apruebe una modificación de crédito."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 47 bis LGP ordena primero comunicarlo al tercero, después reprogramar y reajustar anualidades si lo permiten los créditos y, solo si no es posible, acordar la resolución.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47 bis",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47bis"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-006",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "¿Cuál de las siguientes figuras NO aparece entre las modificaciones de los créditos iniciales que enumera expresamente el artículo 51 de la Ley General Presupuestaria?",
+    "opciones": [
+      "Las generaciones de crédito.",
+      "Las incorporaciones de crédito.",
+      "Los anticipos de Tesorería.",
+      "Las ampliaciones de crédito."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 51 LGP enumera transferencias, generaciones, ampliaciones, créditos extraordinarios y suplementos e incorporaciones; los anticipos de Tesorería se regulan aparte, en el art. 60, para atender gastos inaplazables mientras se tramita un crédito extraordinario o suplementario.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 51",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a51"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-007",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Con arreglo a las restricciones generales del artículo 52.1 de la Ley General Presupuestaria, ¿cuál de las siguientes transferencias de crédito está permitida?",
+    "opciones": [
+      "Desde créditos para operaciones financieras a créditos para operaciones de capital.",
+      "Desde créditos para operaciones de capital a créditos para operaciones corrientes.",
+      "Desde créditos para operaciones financieras a créditos para operaciones corrientes.",
+      "Desde créditos para operaciones corrientes a créditos para operaciones de capital."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 52.1.a) LGP prohíbe transferir desde operaciones financieras al resto de créditos y desde operaciones de capital a corrientes; no impide hacerlo desde operaciones corrientes a operaciones de capital.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 52.1.a)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a52"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-008",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Las restricciones a las transferencias de crédito del artículo 52.1 de la Ley General Presupuestaria NO afectan, según su apartado 2, a las transferencias:",
+    "opciones": [
+      "Que se realicen como consecuencia de reorganizaciones administrativas.",
+      "Que acuerde el titular del departamento con informe favorable de la Intervención Delegada.",
+      "Que incrementen créditos de gastos de personal de cualquier departamento.",
+      "Que se financien con baja en créditos extraordinarios concedidos en el ejercicio."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 52.2 LGP excluye de las restricciones, entre otras, las transferencias derivadas de reorganizaciones administrativas, traspasos de competencias a comunidades autónomas, convenios entre departamentos, la Ley de Patrimonio Histórico y las realizadas desde el programa de imprevistos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 52.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a52"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-009",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Según la Ley General Presupuestaria, con carácter general, un crédito del presupuesto del Estado que haya sido ampliado en el ejercicio:",
+    "opciones": [
+      "Puede minorarse mediante transferencia, siempre que la transferencia no afecte a distintas secciones.",
+      "Puede minorarse mediante transferencia si lo autoriza el Ministro de Hacienda.",
+      "No puede minorarse mediante transferencia, salvo, entre otros casos, cuando afecte a créditos de la sección 06 «Deuda Pública».",
+      "No puede minorarse mediante transferencia en ningún caso."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 52.1.c) LGP impide que las transferencias minoren créditos extraordinarios o suplementados o ampliados en el ejercicio, restricción que no afecta a los ampliables de la Seguridad Social ni a la sección 06 Deuda Pública; además, el art. 52.2 excluye otros supuestos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 52.1.c)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a52"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-010",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "¿Cuál de los siguientes ingresos NO figura entre los que, según la Ley General Presupuestaria, pueden dar lugar a generaciones de crédito?",
+    "opciones": [
+      "Los procedentes de ventas de bienes y prestación de servicios.",
+      "Los procedentes de enajenaciones de inmovilizado.",
+      "Los procedentes de reembolsos de préstamos.",
+      "Los procedentes de la emisión de Deuda Pública."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 53.2 LGP enumera aportaciones para financiar conjuntamente gastos, ventas de bienes y servicios, enajenaciones de inmovilizado, reembolsos de préstamos, ingresos legalmente afectados y reintegros de pagos indebidos del presupuesto corriente; no incluye la emisión de Deuda.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 53.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a53"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-011",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Los ingresos procedentes de reembolso de préstamos únicamente podrán dar lugar a generaciones de crédito:",
+    "opciones": [
+      "En los créditos destinados a la concesión de nuevos préstamos.",
+      "En los créditos de operaciones de la misma naturaleza económica que la del inmovilizado enajenado.",
+      "En cualquier crédito del mismo programa.",
+      "En los créditos destinados a la amortización de la Deuda del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 53.4 LGP limita las generaciones por reembolso de préstamos a los créditos destinados a conceder nuevos préstamos; la regla de la misma naturaleza económica se aplica a la enajenación de inmovilizado.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 53.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a53"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-012",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Como regla general, la generación de crédito sólo podrá realizarse cuando se hayan efectuado los ingresos que la justifican. Con carácter excepcional, la Ley General Presupuestaria permite que generen crédito en el presupuesto del ejercicio:",
+    "opciones": [
+      "Los ingresos previstos para el primer trimestre del ejercicio siguiente.",
+      "Los ingresos realizados en el último trimestre del ejercicio anterior.",
+      "Los ingresos realizados en cualquier momento del ejercicio anterior.",
+      "Los derechos reconocidos en el último mes del ejercicio anterior, aunque no se hayan ingresado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 53.5 LGP admite, con carácter excepcional, que generen crédito los ingresos realizados en el último trimestre del ejercicio anterior; el art. 53.3 permite además en ciertos casos generar con el reconocimiento del derecho o un compromiso firme de aportación.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 53.5",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a53"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-013",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Según la Ley General Presupuestaria, tendrán la condición de ampliables, entre otros, los créditos destinados:",
+    "opciones": [
+      "A gastos de personal funcionario de cualquier departamento ministerial.",
+      "A subvenciones nominativas que figuren en el estado de gastos.",
+      "Al pago de pensiones de Clases Pasivas del Estado.",
+      "A atender cualquier necesidad inaplazable para la que no exista crédito adecuado."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 54.1 LGP considera ampliables, excepcionalmente, los créditos para pensiones de Clases Pasivas, los de obligaciones derivadas de normas con rango de ley relacionados taxativamente en el estado de gastos y los de la Deuda del Estado y de sus organismos autónomos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 54.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a54"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-014",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Las ampliaciones de crédito que afecten a operaciones del presupuesto del Estado se financiarán:",
+    "opciones": [
+      "Con cargo al remanente de tesorería del ejercicio anterior.",
+      "Con mayores ingresos sobre los previstos inicialmente.",
+      "Exclusivamente con Deuda Pública.",
+      "Con cargo al Fondo de Contingencia o con baja en otros créditos del presupuesto no financiero."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 54.3 LGP financia las ampliaciones del presupuesto del Estado con el Fondo de Contingencia (art. 50) o con baja en otros créditos no financieros; el remanente de tesorería y los mayores ingresos se prevén para organismos autónomos y Seguridad Social.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 54.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a54"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-015",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Cuando haya de realizarse con cargo al presupuesto del Estado un gasto que no pueda demorarse hasta el ejercicio siguiente y el crédito consignado sea insuficiente y no ampliable, procederá tramitar:",
+    "opciones": [
+      "Un crédito extraordinario.",
+      "Un suplemento de crédito.",
+      "Una generación de crédito.",
+      "Una incorporación de crédito."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 55.1 LGP prevé el crédito extraordinario cuando no exista crédito adecuado y el suplemento cuando el consignado sea insuficiente y no ampliable, siempre que no sea posible acudir a las demás figuras del art. 51.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 55.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a55"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-016",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Los créditos extraordinarios y suplementos de crédito para atender obligaciones del propio ejercicio que se financien con cargo al Fondo de Contingencia los autoriza:",
+    "opciones": [
+      "Las Cortes Generales, mediante ley, previo dictamen del Consejo de Estado.",
+      "El Ministro de Hacienda, previo informe de la Dirección General de Presupuestos.",
+      "El Consejo de Ministros.",
+      "El titular del departamento afectado, previo informe de la Intervención Delegada."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 55.3 LGP (y el art. 61.d) atribuye al Consejo de Ministros autorizarlos cuando se financian con el Fondo de Contingencia; si se financian con baja en otros créditos se remite un proyecto de ley a las Cortes (art. 55.2.b).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 55.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a55"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-017",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Iniciada la tramitación de un crédito extraordinario que exige proyecto de ley, el Gobierno puede conceder un anticipo de Tesorería para atender gastos inaplazables una vez que:",
+    "opciones": [
+      "Haya informado favorablemente la Dirección General de Presupuestos, con el límite del dos por ciento de los créditos autorizados al Estado.",
+      "Haya dictaminado favorablemente el Consejo de Estado, con el límite máximo en cada ejercicio del uno por ciento de los créditos autorizados al Estado.",
+      "El proyecto de ley haya sido aprobado por el Congreso de los Diputados, sin límite cuantitativo.",
+      "Lo haya autorizado la Comisión de Presupuestos del Congreso, con el límite del uno por ciento de los créditos autorizados al Estado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 60.1.a) LGP permite el anticipo de Tesorería cuando, iniciado el expediente de crédito extraordinario o suplemento (que según el art. 55.2 requiere dictamen del Consejo de Estado), este haya dictaminado favorablemente, con el límite del 1 % de los créditos autorizados al Estado.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 60.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a60"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-018",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "¿En cuál de los siguientes casos pueden incorporarse a los créditos de un ejercicio los remanentes de crédito del ejercicio anterior, según el artículo 58 de la Ley General Presupuestaria?",
+    "opciones": [
+      "Los que resulten de créditos extraordinarios y suplementos de crédito concedidos mediante norma con rango de ley en el último mes del ejercicio anterior.",
+      "Los que resulten de créditos extraordinarios y suplementos concedidos en el último trimestre del ejercicio anterior, cualquiera que sea la norma que los conceda.",
+      "Los de cualquier crédito, siempre que lo acuerde el Ministro de Hacienda.",
+      "Los procedentes de ampliaciones de crédito aprobadas en el último mes del ejercicio anterior."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 58.d) LGP permite incorporar los remanentes de créditos extraordinarios y suplementos concedidos por norma con rango de ley en el último mes del ejercicio anterior; el resto de supuestos del artículo no comprende las ampliaciones ni una habilitación general al Ministro.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 58",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a58"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-019",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Según la Ley General Presupuestaria, los créditos para gastos que en el último día del ejercicio presupuestario no estén afectados al cumplimiento de obligaciones ya reconocidas:",
+    "opciones": [
+      "Se incorporan automáticamente al ejercicio siguiente.",
+      "Quedan anulados de pleno derecho, sin excepción.",
+      "Se transfieren al Fondo de Contingencia del ejercicio siguiente.",
+      "Quedan anulados de pleno derecho, sin perjuicio de las incorporaciones de crédito previstas en la ley."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 49.2 LGP anula de pleno derecho esos créditos, sin perjuicio de lo establecido en el art. 58 sobre incorporaciones de remanentes.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 49.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a49"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T53-020",
+    "bloque": "VI",
+    "tema": 53,
+    "enunciado": "Un crédito extraordinario para atender obligaciones de ejercicios anteriores, para las que no se anuló crédito en el ejercicio de procedencia, que se financie con cargo al Fondo de Contingencia:",
+    "opciones": [
+      "Requiere la remisión de un proyecto de ley a las Cortes Generales, previo informe de la Dirección General de Presupuestos y dictamen del Consejo de Estado.",
+      "Lo autoriza el Consejo de Ministros, al financiarse con el Fondo de Contingencia.",
+      "Lo autoriza el Ministro de Hacienda, previo informe de la Dirección General de Presupuestos.",
+      "No puede tramitarse, porque esas obligaciones solo pueden imputarse mediante incorporación de remanentes."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 55.2.a) LGP exige proyecto de ley, previo informe de la DGP y dictamen del Consejo de Estado, para atender obligaciones de ejercicios anteriores sin crédito anulado, se financien con el Fondo de Contingencia o con baja en otros créditos; el Consejo de Ministros solo autoriza los casos del art. 55.3.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 55.2.a)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a55"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-001",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "Según la Ley General Presupuestaria, la Intervención General de la Administración del Estado ejerce el control interno de la gestión económica y financiera del sector público estatal:",
+    "opciones": [
+      "Por delegación de las Cortes Generales.",
+      "Con plena autonomía respecto de las autoridades y demás entidades cuya gestión controle.",
+      "Bajo la dependencia funcional de las subsecretarías de los departamentos ministeriales cuya gestión económica controle.",
+      "Con sujeción a las instrucciones del Tribunal de Cuentas."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 140.2 LGP atribuye a la IGAE el control interno con plena autonomía respecto de las autoridades y entidades controladas; el control externo corresponde al Tribunal de Cuentas, que depende de las Cortes (art. 140.1 LGP y art. 136 CE).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 140.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a140"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-002",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "¿Cuál de las siguientes NO es, según la Ley General Presupuestaria, una de las formas en que se realiza el control de la Intervención General de la Administración del Estado?",
+    "opciones": [
+      "La función interventora.",
+      "El control financiero permanente.",
+      "La fiscalización externa y consuntiva.",
+      "La auditoría pública."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 142.2 LGP prevé que el control se realice mediante la función interventora, el control financiero permanente y la auditoría pública; la fiscalización externa, permanente y consuntiva es función del Tribunal de Cuentas (art. 2.a de la LO 2/1982).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 142.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a142"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-003",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "La Intervención General de la Administración del Estado ejercerá sus funciones de control conforme a los principios de:",
+    "opciones": [
+      "Autonomía, ejercicio desconcentrado y jerarquía interna.",
+      "Legalidad, eficacia y coordinación con el Tribunal de Cuentas.",
+      "Autonomía, descentralización funcional y contradicción.",
+      "Independencia, inamovilidad y jerarquía interna."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 144.1 LGP establece los principios de autonomía, ejercicio desconcentrado y jerarquía interna; el procedimiento contradictorio rige la solución de diferencias en la función interventora (art. 144.3).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 144.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a144"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-004",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "La función interventora tiene por objeto controlar los actos del sector público estatal que den lugar al reconocimiento de derechos o a la realización de gastos, así como los ingresos y pagos que de ellos se deriven:",
+    "opciones": [
+      "Una vez aprobados, de forma continua y a través de la intervención delegada.",
+      "Con posterioridad a su aprobación, mediante procedimientos de revisión selectivos.",
+      "Antes de que sean aprobados.",
+      "Únicamente cuando lo acuerde el Consejo de Ministros a propuesta de la Intervención General."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 148 LGP define la función interventora como control previo, antes de la aprobación de los actos; el control continuo es el financiero permanente (art. 157) y el posterior y selectivo, la auditoría pública (art. 162).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 148",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a148"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-005",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "¿Respecto de cuál de las siguientes entidades NO se ejerce la función interventora, aunque sí el control financiero permanente?",
+    "opciones": [
+      "Los organismos autónomos.",
+      "Las entidades gestoras y servicios comunes de la Seguridad Social.",
+      "La Administración General del Estado.",
+      "Las entidades públicas empresariales."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 149.1 LGP limita la función interventora a la Administración General del Estado, los organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social, mientras que el art. 158.1.c) somete a control financiero permanente a las entidades públicas empresariales.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "arts. 149.1 y 158.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a149"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-006",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "La aplicación del control financiero permanente en sustitución de la función interventora en determinados tipos de expedientes de gasto puede acordarla, de forma motivada:",
+    "opciones": [
+      "El Consejo de Ministros, a propuesta de la Intervención General de la Administración del Estado.",
+      "El Interventor General de la Administración del Estado, mediante resolución.",
+      "El Ministro de Hacienda, a propuesta de la Dirección General de Presupuestos.",
+      "El titular del departamento afectado, previo informe de la Intervención Delegada."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 149.2 LGP atribuye al Consejo de Ministros, a propuesta de la IGAE, acordar motivadamente la sustitución de la función interventora por el control financiero permanente.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 149.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a149"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-007",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "En el ejercicio de la función interventora, la ordenación del pago es objeto de:",
+    "opciones": [
+      "Fiscalización previa.",
+      "Intervención material.",
+      "Intervención formal.",
+      "Comprobación material de la inversión."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 150.2 LGP comprende la fiscalización previa, la intervención del reconocimiento de obligaciones y de la comprobación de la inversión, la intervención formal de la ordenación del pago y la intervención material del pago.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 150.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a150"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-008",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "¿Cuál de los siguientes gastos SÍ está sometido a fiscalización previa conforme a la Ley General Presupuestaria?",
+    "opciones": [
+      "Los contratos menores.",
+      "Las subvenciones con asignación nominativa.",
+      "Los gastos menores de 5.000 euros que se paguen mediante anticipo de caja fija.",
+      "Las subvenciones concedidas en régimen de concurrencia competitiva."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 151 LGP excluye de la fiscalización previa, entre otros, los contratos menores, las subvenciones nominativas y los gastos menores de 5.000 euros pagados por anticipo de caja fija; las subvenciones en concurrencia competitiva no figuran entre las excepciones.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 151",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a151"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-009",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "El régimen de fiscalización e intervención previa de requisitos básicos, acordado por el Consejo de Ministros conforme al artículo 152 de la Ley General Presupuestaria:",
+    "opciones": [
+      "Se aplica también a los gastos que deban ser aprobados por el propio Consejo de Ministros, siempre que así lo disponga el acuerdo que lo implanta.",
+      "No se aplica a los gastos que deban ser aprobados por el Consejo de Ministros, que siguen el régimen general de fiscalización previa.",
+      "Se aplica a todos los gastos de la Administración General del Estado sin excepción.",
+      "Solo puede acordarse a propuesta del Tribunal de Cuentas."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 152.2 LGP mantiene el régimen general de fiscalización previa para los gastos que deba aprobar el Consejo de Ministros; el régimen de requisitos básicos se acuerda a propuesta de la IGAE (art. 152.1).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 152.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a152"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-010",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "En el régimen especial de fiscalización e intervención previa de requisitos básicos, las observaciones complementarias que formulen los interventores:",
+    "opciones": [
+      "Suspenden la tramitación del expediente hasta que se subsanen.",
+      "Tienen el mismo efecto que un reparo.",
+      "Condicionan la eficacia del acto a su subsanación antes de la aprobación del expediente.",
+      "No tienen en ningún caso efectos suspensivos en la tramitación de los expedientes."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 154.3 LGP permite formular observaciones complementarias sin efectos suspensivos; en este régimen solo procede reparo si no se cumple algún extremo del art. 152.1 y no se aplica el informe favorable condicionado del art. 154.2.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 154.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a154"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-011",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "En el régimen general de fiscalización e intervención previa, si los defectos observados en el expediente derivan del incumplimiento de requisitos o trámites no esenciales, la Intervención:",
+    "opciones": [
+      "Debe formular reparo por escrito, que suspenderá la tramitación del expediente hasta su subsanación.",
+      "Podrá emitir informe favorable, pero la eficacia del acto quedará condicionada a la subsanación de dichos defectos antes de la aprobación del expediente.",
+      "Debe emitir informe desfavorable, sin efectos suspensivos, y dar cuenta a la Intervención General.",
+      "Debe remitir el expediente al Consejo de Ministros para que resuelva."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 154.2 LGP permite en ese caso un informe favorable condicionado a la subsanación previa a la aprobación; si el órgano gestor no subsana, se considera formulado el reparo.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 154.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a154"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-012",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "Cuando el órgano gestor no acepte un reparo formulado por una intervención delegada en un ministerio civil, la discrepancia la resuelve:",
+    "opciones": [
+      "El Consejo de Ministros.",
+      "El Subsecretario del departamento.",
+      "La Intervención General de la Administración del Estado.",
+      "El Ministro de Hacienda."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 155.a) LGP atribuye a la IGAE conocer de la discrepancia sobre reparos de las intervenciones delegadas; solo si el reparo es de la IGAE o lo confirma, resuelve el Consejo de Ministros (art. 155.b).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 155",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a155"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-013",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "En los supuestos de omisión de la función interventora preceptiva, ¿a quién corresponde acordar, en su caso, el sometimiento del asunto al Consejo de Ministros?",
+    "opciones": [
+      "Al titular del departamento al que pertenezca el órgano responsable de la tramitación, sin que pueda delegar esta competencia.",
+      "Al Interventor General de la Administración del Estado.",
+      "Al titular del departamento afectado, que podrá delegar esta competencia en el Subsecretario del departamento.",
+      "Al Ministro de Hacienda, a propuesta de la intervención que detecte la omisión."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 156.3 LGP atribuye esa decisión al titular del departamento al que pertenezca el órgano responsable, sin posibilidad de delegación; el acuerdo favorable del Consejo de Ministros no exime de responsabilidades (art. 156.4).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 156.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a156"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-014",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "Las actuaciones de control financiero permanente que se efectúan en cada ejercicio y su alcance específico se determinan en:",
+    "opciones": [
+      "El programa anual de fiscalizaciones aprobado por el Pleno del Tribunal de Cuentas a propuesta de la Sección de Fiscalización.",
+      "El acuerdo del Consejo de Ministros que aprueba el límite de gasto no financiero.",
+      "La orden ministerial de cierre del ejercicio.",
+      "El plan anual de control financiero permanente elaborado por la Intervención General de la Administración del Estado."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 159.3 LGP remite al plan anual de control financiero permanente que elabora la IGAE y que puede modificarse cuando concurran circunstancias que lo justifiquen.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 159.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a159"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-015",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "La modalidad de auditoría pública que consiste en la revisión y verificación de la información y documentación contable para comprobar su adecuación a la normativa contable y, en su caso, presupuestaria es la auditoría:",
+    "opciones": [
+      "De cumplimiento.",
+      "Operativa.",
+      "De regularidad contable.",
+      "De sistemas y procedimientos."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 164.1.a) LGP define así la auditoría de regularidad contable; la de cumplimiento verifica la conformidad de actos y procedimientos con las normas y la operativa valora su racionalidad económico-financiera.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 164.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a164"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-016",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "¿Cuál de las siguientes NO es una de las modalidades a través de las cuales la Intervención General realiza la auditoría operativa?",
+    "opciones": [
+      "Auditoría de programas presupuestarios.",
+      "Auditoría de sistemas y procedimientos.",
+      "Auditoría de economía, eficacia y eficiencia.",
+      "Auditoría de las cuentas anuales."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 170 LGP prevé como modalidades de auditoría operativa la de programas presupuestarios, la de sistemas y procedimientos y la de economía, eficacia y eficiencia; la de cuentas anuales es una modalidad de la auditoría de regularidad contable (art. 167).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 170",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a170"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-017",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "Según la Ley Orgánica 2/1982, son funciones propias del Tribunal de Cuentas:",
+    "opciones": [
+      "La fiscalización externa, permanente y consuntiva de la actividad económico-financiera del sector público y el enjuiciamiento de la responsabilidad contable.",
+      "El control interno previo de los actos de contenido económico y el enjuiciamiento de los delitos contra la Hacienda Pública.",
+      "La fiscalización externa del sector público estatal y la aprobación de la Cuenta General del Estado.",
+      "La auditoría de las cuentas anuales del sector público y la imposición de sanciones por infracciones presupuestarias."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. segundo de la LO 2/1982 atribuye al Tribunal de Cuentas la fiscalización externa, permanente y consuntiva y el enjuiciamiento de la responsabilidad contable; los hechos constitutivos de delito quedan fuera de la jurisdicción contable (art. dieciséis).",
+    "cita": {
+      "norma": "Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas",
+      "articulo": "art. segundo",
+      "boe_id": "BOE-A-1982-11584",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#asegundo"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-018",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "El Presidente del Tribunal de Cuentas es nombrado:",
+    "opciones": [
+      "Por el Rey, a propuesta del Congreso de los Diputados, por un período de nueve años.",
+      "De entre sus miembros por el Rey, a propuesta del propio Tribunal en Pleno, por un período de tres años.",
+      "Por las Cortes Generales, por mayoría de tres quintos de cada Cámara, por un período de nueve años.",
+      "De entre sus miembros por el Rey, a propuesta del Gobierno, por un período de cinco años."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. veintinueve de la LO 2/1982 dispone que el Presidente sea nombrado de entre sus miembros por el Rey, a propuesta del Pleno, por tres años; los nueve años y la mayoría de tres quintos se refieren a la designación de los Consejeros (art. treinta).",
+    "cita": {
+      "norma": "Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas",
+      "articulo": "art. veintinueve",
+      "boe_id": "BOE-A-1982-11584",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#aveintinueve"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-019",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "La Cuenta General del Estado se remite al Tribunal de Cuentas y este procede a su examen y comprobación. Según la Ley General Presupuestaria:",
+    "opciones": [
+      "La forma la Intervención General, que la remite directamente al Tribunal antes del 30 de junio del año siguiente, y el Tribunal dispone de tres meses para examinarla.",
+      "La forma la Dirección General de Presupuestos y el Gobierno la remite antes del 31 de octubre del año siguiente; el Tribunal dispone de un año para examinarla.",
+      "La forma la Intervención General y el Gobierno la remite antes del 31 de octubre del año siguiente; el Tribunal dispone de seis meses desde su recepción para examinarla.",
+      "La forma la Intervención General y el Gobierno la remite antes del 31 de diciembre del año siguiente; el Tribunal dispone de seis meses desde su recepción para examinarla."
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 131.1 LGP, la IGAE forma la Cuenta General y el Gobierno la remite al Tribunal antes del 31 de octubre del año siguiente; el art. 132 LGP y el art. diez de la LO 2/1982 dan al Tribunal seis meses para su examen y comprobación.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "arts. 131.1 y 132",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a131"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T54-020",
+    "bloque": "VI",
+    "tema": 54,
+    "enunciado": "En materia de responsabilidad contable, según la Ley Orgánica del Tribunal de Cuentas:",
+    "opciones": [
+      "La responsabilidad directa será siempre solidaria y comprenderá todos los perjuicios causados.",
+      "La responsabilidad directa podrá moderarse en forma prudencial y equitativa.",
+      "La responsabilidad subsidiaria será siempre solidaria y comprenderá todos los perjuicios causados.",
+      "Las responsabilidades no se transmiten a los causahabientes en ningún caso."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. treinta y ocho de la LO 2/1982 declara la responsabilidad directa siempre solidaria y por todos los perjuicios; la moderación se prevé solo para los responsables subsidiarios y la responsabilidad se transmite a los causahabientes hasta el líquido de la herencia.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas",
+      "articulo": "art. treinta y ocho",
+      "boe_id": "BOE-A-1982-11584",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-11584#atreintayocho"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

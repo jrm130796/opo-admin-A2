@@ -1,0 +1,1730 @@
+[
+  {
+    "id": "T38-001",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Según la Ley 39/2015, la inclusión de trámites adicionales o distintos a los contemplados en ella:",
+    "opciones": [
+      "Puede hacerse mediante real decreto del Consejo de Ministros, previo dictamen del Consejo de Estado",
+      "Puede hacerse reglamentariamente cuando lo exijan los plazos propios del concreto procedimiento por razón de la materia",
+      "Solo puede hacerse mediante ley, cuando resulte eficaz, proporcionado y necesario para los fines del procedimiento, y de manera motivada",
+      "Puede hacerse mediante orden ministerial en los procedimientos de concurrencia competitiva"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1.2 reserva a la ley, motivadamente, la inclusión de trámites adicionales o distintos; el reglamento solo puede establecer especialidades sobre órganos, plazos, formas de iniciación y terminación, publicación e informes.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 1.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-002",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "¿Cuál de las siguientes materias NO forma parte del objeto de la Ley 40/2015, de Régimen Jurídico del Sector Público, sino del de la Ley 39/2015?",
+    "opciones": [
+      "Las bases del régimen jurídico de las Administraciones Públicas",
+      "Los principios del sistema de responsabilidad de las Administraciones Públicas y de la potestad sancionadora",
+      "La organización y funcionamiento de la Administración General del Estado y de su sector público institucional",
+      "El procedimiento administrativo común, incluido el sancionador y el de reclamación de responsabilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1 de la Ley 40/2015 regula las bases del régimen jurídico, los principios de responsabilidad y potestad sancionadora y la organización de la AGE; el procedimiento común, incluidos el sancionador y el de responsabilidad, es objeto del art. 1.1 de la Ley 39/2015.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-003",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "¿En cuál de los siguientes supuestos la Administración queda exceptuada de la obligación de dictar resolución expresa y notificarla?",
+    "opciones": [
+      "En la terminación del procedimiento por pacto o convenio",
+      "En la declaración de caducidad del procedimiento o de desistimiento de la solicitud",
+      "En los procedimientos iniciados de oficio de los que puedan derivarse efectos desfavorables, una vez vencido el plazo máximo",
+      "En los procedimientos iniciados a solicitud en los que se haya producido la estimación por silencio administrativo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 21.1 exceptúa la terminación por pacto o convenio y los procedimientos sometidos solo a declaración responsable o comunicación; en la caducidad o el desistimiento la resolución declara la circunstancia, y los arts. 24.3 y 25.1 mantienen la obligación de resolver tras el silencio o el vencimiento del plazo.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 21.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-004",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Si la norma reguladora de un procedimiento iniciado a solicitud del interesado no fija el plazo máximo para resolver y notificar, este será de:",
+    "opciones": [
+      "Tres meses, contados desde la fecha de presentación de la solicitud en cualquiera de los registros admitidos por la ley",
+      "Tres meses, desde la entrada de la solicitud en el registro electrónico del órgano competente para tramitarla",
+      "Seis meses, contados desde la fecha en que la solicitud haya tenido entrada en el registro electrónico del órgano competente",
+      "Seis meses, contados desde que el órgano competente comunique al interesado la recepción de su solicitud"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 21.3 fija en tres meses el plazo supletorio y, en los procedimientos iniciados a solicitud, lo computa desde la entrada en el registro electrónico de la Administración u Organismo competente para tramitar; seis meses es el tope que no puede superar la norma reguladora salvo ley o Derecho de la UE (art. 21.2).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 21.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-005",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "¿En cuál de los siguientes casos el transcurso del plazo máximo legal para resolver y notificar se suspende necesariamente, y no solo de forma potestativa?",
+    "opciones": [
+      "Cuando deba requerirse a un interesado la subsanación de deficiencias o la aportación de documentos",
+      "Cuando deba obtenerse un pronunciamiento previo y preceptivo de un órgano de la Unión Europea",
+      "Cuando los interesados promuevan la recusación",
+      "Cuando deban realizarse pruebas técnicas o análisis contradictorios o dirimentes propuestos por los interesados"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 22.2.c) dispone que el plazo «se suspenderá» en caso de recusación; los demás supuestos están en el art. 22.1, donde la suspensión es potestativa («se podrá suspender»).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 22.2.c)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a22"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-006",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Cuando, agotados los medios personales y materiales disponibles, el órgano competente acuerda excepcionalmente ampliar el plazo máximo de resolución y notificación:",
+    "opciones": [
+      "La ampliación no puede exceder de la mitad del plazo establecido y contra el acuerdo cabe recurso de alzada",
+      "La ampliación no puede ser superior al plazo establecido para la tramitación y contra el acuerdo cabe recurso potestativo de reposición",
+      "La ampliación no puede exceder de la mitad del plazo establecido y contra el acuerdo no cabe recurso alguno",
+      "La ampliación no puede ser superior al plazo establecido para la tramitación del procedimiento y contra el acuerdo no cabe recurso alguno"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 23 limita la ampliación del plazo máximo de resolución al establecido para la tramitación y excluye todo recurso contra el acuerdo; el límite de la mitad corresponde a la ampliación de los plazos del art. 32.1.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 23",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a23"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-007",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "En defecto de norma con rango de ley, de Derecho de la Unión Europea o de Derecho internacional que disponga otra cosa, ¿en cuál de los siguientes procedimientos iniciados a solicitud del interesado el vencimiento del plazo sin notificación de resolución expresa permite entender estimada la solicitud?",
+    "opciones": [
+      "Una solicitud de autorización para el ejercicio de una actividad",
+      "Una solicitud cuya estimación transfiriera al solicitante facultades relativas al dominio público",
+      "Una reclamación de responsabilidad patrimonial de la Administración",
+      "Una solicitud de revisión de oficio de un acto administrativo"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 24.1, la regla general es el silencio estimatorio; es desestimatorio, entre otros, en los procedimientos que transfieran facultades sobre el dominio público, en los de responsabilidad patrimonial y en los de revisión de oficio iniciados a solicitud.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 24.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-008",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Interpuesto recurso de alzada contra la desestimación por silencio de una solicitud, si llegado el plazo de resolución del recurso el órgano competente no dicta y notifica resolución expresa:",
+    "opciones": [
+      "El recurso se entenderá desestimado, como en todo procedimiento de impugnación de actos y disposiciones",
+      "Se entenderá estimado, salvo en materias como el dominio público o la responsabilidad patrimonial",
+      "El recurso se entenderá estimado solo si la solicitud originaria versaba sobre el ejercicio del derecho de petición",
+      "El recurso se entenderá estimado en todo caso, cualquiera que sea la materia de la solicitud"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 24.1, párrafo tercero, establece el silencio estimatorio en este caso salvo en las materias del párrafo anterior; el art. 122.2 remite a esa excepción para el plazo de tres meses de la alzada.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 24.1, párrafo tercero",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-009",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Producida la estimación por silencio administrativo, la resolución expresa posterior:",
+    "opciones": [
+      "Se adoptará sin vinculación alguna al sentido del silencio",
+      "Podrá ser de sentido contrario si se dicta dentro de los quince días siguientes al vencimiento del plazo",
+      "Solo podrá dictarse de ser confirmatoria del acto presunto",
+      "Podrá ser denegatoria cuando se motive en razones imperiosas de interés general"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 24.3.a) solo admite una resolución expresa posterior confirmatoria del acto estimatorio presunto; la falta de vinculación al sentido del silencio rige para la desestimación (art. 24.3.b).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 24.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-010",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "En un procedimiento sancionador, el vencimiento del plazo máximo sin que se haya dictado y notificado resolución expresa produce:",
+    "opciones": [
+      "La desestimación presunta, al tratarse de un procedimiento del que se derivan efectos desfavorables",
+      "La caducidad, que por sí sola produce la prescripción de la infracción",
+      "La estimación por silencio de las alegaciones formuladas por el presunto responsable",
+      "La caducidad, y la resolución que la declare ordenará el archivo de las actuaciones"
+    ],
+    "correcta": 3,
+    "explicacion": "En los procedimientos de oficio de efectos desfavorables o sancionadores se produce la caducidad con archivo de las actuaciones (art. 25.1.b); la caducidad no produce por sí sola la prescripción (art. 95.3).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 25.1.b)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-011",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Salvo que reste menos para su tramitación ordinaria, los procedimientos tramitados de manera simplificada deberán resolverse en:",
+    "opciones": [
+      "Treinta días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada",
+      "La mitad del plazo previsto para la tramitación ordinaria, a contar desde la iniciación del procedimiento",
+      "Quince días, a contar desde el siguiente al que se notifique al interesado el acuerdo de tramitación simplificada",
+      "Un mes, a contar desde la presentación de la solicitud de tramitación simplificada"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 96.6 fija el plazo de treinta días desde el siguiente a la notificación del acuerdo de tramitación simplificada; la reducción a la mitad de los plazos es propia de la tramitación de urgencia (art. 33).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 96.6",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-012",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Las medidas provisionales adoptadas antes de la iniciación del procedimiento, por razones de urgencia inaplazable, deberán ser confirmadas, modificadas o levantadas en el acuerdo de iniciación, que deberá efectuarse:",
+    "opciones": [
+      "Dentro de los diez días siguientes a su adopción",
+      "Dentro de los quince días siguientes a su adopción",
+      "Dentro del mes siguiente a su adopción",
+      "Dentro de los tres días siguientes a su adopción"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 56.2 exige el acuerdo de iniciación dentro de los quince días siguientes a la adopción de las medidas, que quedan sin efecto si no se inicia en ese plazo o si el acuerdo no se pronuncia sobre ellas.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 56.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a56"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-013",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Sobre la iniciación de oficio del procedimiento, señale la afirmación correcta:",
+    "opciones": [
+      "La petición razonada formulada por otro órgano vincula al órgano competente para iniciar el procedimiento",
+      "La orden superior puede emanar de cualquier órgano que tenga atribuidas funciones de inspección en la materia",
+      "La presentación de una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento",
+      "Los procedimientos de naturaleza sancionadora pueden iniciarse de oficio o a solicitud del denunciante"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo dispone el art. 62.5; la petición razonada no vincula (art. 61.2), la orden superior la emite el superior jerárquico (art. 60.1) y los procedimientos sancionadores se inician siempre de oficio (art. 63.1).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 62.5",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a62"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-014",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "El plazo de diez días para subsanar una solicitud que no reúne los requisitos exigidos puede ampliarse prudencialmente:",
+    "opciones": [
+      "Hasta cinco días en cualquier procedimiento, incluidos los selectivos y de concurrencia competitiva",
+      "Hasta diez días, salvo en los procedimientos selectivos o de concurrencia competitiva",
+      "En ningún caso, por tratarse de un plazo relativo a la presentación de solicitudes",
+      "Hasta cinco días, salvo en los procedimientos selectivos o de concurrencia competitiva"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 68.2 permite ampliar el plazo de subsanación hasta cinco días, a petición del interesado o a iniciativa del órgano, siempre que no se trate de procedimientos selectivos o de concurrencia competitiva.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 68.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-015",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Conforme a la Ley 39/2015, la declaración responsable:",
+    "opciones": [
+      "Permite iniciar la actividad desde el día de su presentación, sin perjuicio de las facultades de comprobación",
+      "Puede exigirse acumulativamente con una comunicación para iniciar una misma actividad cuando así lo establezca una norma reglamentaria",
+      "Produce efectos a los quince días de su presentación si la Administración no se opone expresamente",
+      "Puede presentarse dentro de un plazo posterior al inicio de la actividad cuando la legislación correspondiente lo prevea expresamente"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 69.3 da eficacia a la declaración responsable desde su presentación; el art. 69.6 prohíbe exigirla junto con una comunicación, y la presentación posterior al inicio de la actividad solo está prevista para la comunicación (art. 69.3, párrafo segundo).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 69.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-016",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Cuando la Administración no tenga por ciertos los hechos alegados por los interesados, el instructor acordará la apertura de un período de prueba por un plazo:",
+    "opciones": [
+      "No superior a quince días ni inferior a diez",
+      "No superior a treinta días ni inferior a diez",
+      "No superior a veinte días ni inferior a diez",
+      "No inferior a veinte días"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 77.2 fija el período ordinario de prueba entre diez y treinta días, con un posible período extraordinario de hasta diez días; de diez a quince días es el plazo de audiencia (art. 82.2) y el mínimo de veinte días es el de información pública (art. 83.2).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 77.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a77"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-017",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Salvo disposición expresa en contrario, los informes que se soliciten en el procedimiento serán:",
+    "opciones": [
+      "Preceptivos y no vinculantes, y se emitirán en el plazo de quince días",
+      "Facultativos y vinculantes, y se emitirán en el plazo de diez días",
+      "Facultativos y no vinculantes, y se emitirán en el plazo de diez días, salvo que se permita o exija otro plazo",
+      "Preceptivos y vinculantes, y se emitirán en el plazo de un mes"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 80.1 establece que, salvo disposición expresa en contrario, los informes son facultativos y no vinculantes, y el art. 80.2 fija con carácter general el plazo de diez días para emitirlos.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 80.1 y 80.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-018",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Sobre el trámite de audiencia en el procedimiento administrativo común, señale la afirmación correcta:",
+    "opciones": [
+      "Se practicará después de recabar el dictamen del Consejo de Estado, para que los interesados puedan alegar sobre su contenido",
+      "Los interesados dispondrán de un plazo no inferior a quince días ni superior a veinte para alegar",
+      "Es obligatorio en todo caso en los procedimientos iniciados a solicitud del interesado, sin excepción alguna",
+      "Puede prescindirse de él si solo se tienen en cuenta los hechos, alegaciones y pruebas aducidos por el interesado"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 82.4 permite prescindir de la audiencia en ese supuesto; la audiencia es anterior al dictamen del Consejo de Estado (art. 82.1) y su plazo es de diez a quince días (art. 82.2).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 82.4",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a82"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-019",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "En los procedimientos iniciados a solicitud del interesado, cuando se produzca su paralización por causa imputable a este:",
+    "opciones": [
+      "La Administración le advertirá de que, transcurridos tres meses, se producirá la caducidad del procedimiento",
+      "La caducidad se producirá automáticamente a los seis meses de paralización, sin necesidad de advertencia",
+      "La caducidad podrá acordarse por la simple inactividad del interesado en la cumplimentación de cualquier trámite",
+      "La caducidad, una vez declarada, interrumpirá el plazo de prescripción de las acciones del particular"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 95.1 exige advertir de la caducidad a los tres meses; no cabe por la simple inactividad en trámites no indispensables (art. 95.2) y los procedimientos caducados no interrumpen la prescripción (art. 95.3).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 95.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a95"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T38-020",
+    "bloque": "IV",
+    "tema": 38,
+    "enunciado": "Cuando el número de solicitudes formuladas o de personas afectadas pudiera suponer un incumplimiento del plazo máximo de resolución, ¿quién puede habilitar los medios personales y materiales para cumplir con el despacho adecuado y en plazo?",
+    "opciones": [
+      "Únicamente el órgano instructor, a propuesta razonada del titular de la unidad administrativa",
+      "El órgano competente para resolver, o su superior jerárquico, en los términos legalmente previstos",
+      "El Consejo de Ministros u órgano equivalente de la Comunidad Autónoma, previa solicitud del órgano competente",
+      "El Subsecretario del departamento, previo informe de la Inspección General de Servicios"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 21.5; agotados esos medios, el art. 23.1 permite además acordar la ampliación del plazo máximo.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 21.5",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-001",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Cuál de los siguientes derechos corresponde a los interesados en un procedimiento administrativo y NO figura expresamente entre los derechos de las personas en sus relaciones con las Administraciones Públicas del artículo 13 de la Ley 39/2015?",
+    "opciones": [
+      "A comunicarse con las Administraciones a través de un Punto de Acceso General electrónico",
+      "A ser asistidos en el uso de medios electrónicos en sus relaciones con las Administraciones",
+      "A identificar a las autoridades y al personal bajo cuya responsabilidad se tramiten los procedimientos",
+      "A la protección de datos de carácter personal que figuren en los ficheros de las Administraciones"
+    ],
+    "correcta": 2,
+    "explicacion": "El derecho a identificar a las autoridades y al personal responsable de la tramitación figura en el art. 53.1.b), entre los derechos del interesado; los demás están en las letras a), b) y h) del art. 13.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 53.1.b)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-002",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Cuál de los siguientes sujetos NO figura entre los obligados en todo caso por la Ley 39/2015 a relacionarse a través de medios electrónicos con las Administraciones Públicas?",
+    "opciones": [
+      "Las entidades sin personalidad jurídica",
+      "Quienes representen a un interesado que esté obligado a relacionarse electrónicamente con la Administración",
+      "Los notarios y registradores de la propiedad y mercantiles, en el ejercicio de su actividad profesional",
+      "Las personas físicas que ejercen una actividad económica por cuenta propia, por el solo hecho de ejercerla"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 14.2 no incluye a las personas físicas por el solo hecho de ejercer una actividad por cuenta propia; para ellas la obligación solo puede establecerse reglamentariamente para determinados colectivos (art. 14.3).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 14.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-003",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "En relación con la presentación de documentos, los interesados en un procedimiento administrativo tienen derecho:",
+    "opciones": [
+      "A no presentar documentos originales, salvo que excepcionalmente la normativa reguladora aplicable establezca lo contrario",
+      "A no presentar documentos originales en ningún caso, pudiendo sustituirlos siempre por una declaración responsable",
+      "A no presentar datos y documentos ya en poder de la Administración solo cuando los haya elaborado el mismo órgano que tramita",
+      "A presentar en todo caso copias simples, que la Administración deberá cotejar de oficio con los originales"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 53.1.c) reconoce ese derecho, con copia autenticada si excepcionalmente se exige el original; el art. 53.1.d) extiende el derecho a no aportar datos y documentos que obren en poder de las Administraciones Públicas o hayan sido elaborados por estas, sin limitarlo al órgano tramitador.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 53.1.c)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-004",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Cuál de los siguientes derechos reconoce la Ley 39/2015 específicamente a los presuntos responsables en los procedimientos de naturaleza sancionadora, además de los comunes a todo interesado?",
+    "opciones": [
+      "A actuar asistidos de asesor cuando lo consideren conveniente en defensa de sus intereses",
+      "A la presunción de no existencia de responsabilidad administrativa mientras no se demuestre lo contrario",
+      "A conocer, en cualquier momento, el estado de la tramitación del procedimiento",
+      "A formular alegaciones y aportar documentos en cualquier fase anterior al trámite de audiencia"
+    ],
+    "correcta": 1,
+    "explicacion": "La presunción de no existencia de responsabilidad es un derecho propio del procedimiento sancionador (art. 53.2.b); los demás corresponden a todo interesado (art. 53.1.a, e y g).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 53.2.b)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-005",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Para cuál de las siguientes actuaciones realizadas en nombre de otra persona se presume la representación, sin necesidad de acreditarla?",
+    "opciones": [
+      "La interposición de recursos",
+      "El desistimiento de acciones",
+      "Los actos y gestiones de mero trámite",
+      "La presentación de declaraciones responsables"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 5.3 exige acreditar la representación para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar, y la presume para los actos y gestiones de mero trámite.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 5.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-006",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Quiénes tienen la condición de interesados en el procedimiento administrativo aunque no se personen en él?",
+    "opciones": [
+      "Quienes tengan intereses legítimos colectivos que puedan resultar afectados por la resolución",
+      "Quienes comparezcan en el trámite de información pública del procedimiento",
+      "Quienes presenten la denuncia que da lugar a la iniciación del procedimiento",
+      "Quienes, sin haberlo iniciado, tengan derechos que puedan resultar afectados por la decisión"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 4.1.b) no exige personación a los titulares de derechos afectados, mientras que el art. 4.1.c) sí la exige a los titulares de intereses legítimos; la comparecencia en información pública (art. 83.3) y la denuncia (art. 62.5) no confieren por sí solas esa condición.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 4.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-007",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "¿Cuál de las siguientes circunstancias NO es motivo de abstención de las autoridades y el personal al servicio de las Administraciones?",
+    "opciones": [
+      "Tener parentesco de afinidad en tercer grado con uno de los interesados",
+      "Haber prestado a una persona jurídica interesada directamente en el asunto servicios profesionales hace dieciocho meses",
+      "Haber intervenido como testigo en el procedimiento de que se trate",
+      "Tener cuestión litigiosa pendiente con algún interesado"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 23.2 de la Ley 40/2015 solo incluye el parentesco de afinidad dentro del segundo grado (letra b); los servicios profesionales en los dos últimos años (letra e), la intervención como testigo (letra d) y la cuestión litigiosa pendiente (letra a) sí son motivos de abstención.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 23.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-008",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "En relación con la recusación, señale la afirmación correcta:",
+    "opciones": [
+      "Solo puede promoverse por los interesados antes de que se abra el trámite de audiencia",
+      "Contra lo resuelto no cabe recurso, sin perjuicio de alegarla al recurrir el acto final",
+      "Si el recusado niega la causa alegada, el superior resolverá en el plazo de diez días",
+      "Puede plantearse verbalmente ante el propio recusado, que resolverá sobre ella"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 24.5 de la Ley 40/2015 excluye el recurso contra lo resuelto, sin perjuicio de alegarla al recurrir; la recusación cabe en cualquier momento (art. 24.1), se plantea por escrito (art. 24.2) y, negada la causa, el superior resuelve en tres días (art. 24.4).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 24",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-009",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "La actuación de autoridades o personal al servicio de las Administraciones en quienes concurran motivos de abstención:",
+    "opciones": [
+      "Determina la nulidad de pleno derecho de los actos en que hayan intervenido",
+      "Determina en todo caso la anulabilidad de los actos en que hayan intervenido",
+      "No implicará, necesariamente y en todo caso, la invalidez de los actos en que hayan intervenido",
+      "Es una irregularidad no invalidante que no genera responsabilidad alguna"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 23.4 de la Ley 40/2015 excluye la invalidez automática y el art. 23.5 dispone que la no abstención dará lugar a la responsabilidad que proceda.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 23.4",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-010",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "La revisión de oficio de los actos administrativos nulos de pleno derecho que hayan puesto fin a la vía administrativa o no hayan sido recurridos en plazo:",
+    "opciones": [
+      "Debe acordarse en el plazo de cuatro años desde que se dictó el acto, previa audiencia de los interesados",
+      "Solo puede iniciarse de oficio y no requiere dictamen del Consejo de Estado cuando el acto es favorable",
+      "Solo puede iniciarse a solicitud de interesado y requiere informe previo del servicio jurídico",
+      "Puede acordarse en cualquier momento, previo dictamen favorable del órgano consultivo correspondiente"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 106.1 permite declarar la nulidad en cualquier momento, de oficio o a solicitud de interesado, previo dictamen favorable del órgano consultivo; el plazo de cuatro años corresponde a la declaración de lesividad (art. 107.2).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 106.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-011",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "En el procedimiento de revisión de oficio de actos nulos, transcurrido el plazo de seis meses desde su inicio sin dictarse resolución:",
+    "opciones": [
+      "Si se inició de oficio, se produce la caducidad; si se inició a solicitud de interesado, esta puede entenderse desestimada",
+      "Se produce en todo caso la caducidad del procedimiento, cualquiera que sea la forma de iniciación",
+      "Si se inició a solicitud de interesado, esta se entiende estimada por silencio administrativo",
+      "Si se inició de oficio, se entiende declarada la nulidad; si se inició a solicitud, se produce la caducidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dispone el art. 106.5; el silencio en la revisión de oficio a solicitud es desestimatorio, conforme también al art. 24.1, párrafo tercero.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 106.5",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-012",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "La declaración de lesividad de un acto favorable anulable:",
+    "opciones": [
+      "No podrá adoptarse una vez transcurridos dos años desde que se notificó el acto",
+      "No podrá adoptarse una vez transcurridos cuatro años desde que se dictó el acto",
+      "Es susceptible de recurso de alzada por los interesados en el acto",
+      "Exige el dictamen favorable del Consejo de Estado u órgano consultivo equivalente"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 107.2 fija el límite de cuatro años desde que se dictó el acto, exige audiencia de los interesados y excluye el recurso contra la declaración; no requiere dictamen del órgano consultivo, a diferencia de la nulidad del art. 106.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 107.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a107"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-013",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "En el ámbito estatal, ¿qué órgano es competente para la revisión de oficio de los actos nulos dictados por un Secretario de Estado?",
+    "opciones": [
+      "El Consejo de Ministros",
+      "El propio Secretario de Estado",
+      "El Ministro",
+      "El Subsecretario del departamento"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 111.b).1.º atribuye a los Ministros la revisión de los actos de los Secretarios de Estado; el Consejo de Ministros revisa sus propios actos y los de los Ministros (art. 111.a).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 111",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a111"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-014",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "Las Administraciones Públicas podrán revocar sus actos de gravamen o desfavorables:",
+    "opciones": [
+      "En cualquier momento, de oficio o a instancia de los interesados",
+      "Dentro del plazo de cuatro años desde que se dictaron",
+      "Solo previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente",
+      "Mientras no haya transcurrido el plazo de prescripción"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 109.1 permite la revocación mientras no haya prescrito, con los límites que señala; la rectificación de errores materiales, de hecho o aritméticos puede hacerse «en cualquier momento» (art. 109.2).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 109.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a109"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-015",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "A efectos del recurso de alzada, los tribunales y órganos de selección del personal al servicio de las Administraciones Públicas se consideran dependientes:",
+    "opciones": [
+      "Del órgano al que estén adscritos o, en su defecto, del que haya nombrado al presidente de los mismos",
+      "Del órgano que haya convocado el proceso selectivo, en todo caso",
+      "Del Ministro del departamento, al carecer de superior jerárquico",
+      "De ningún órgano, por lo que sus actos ponen fin a la vía administrativa"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 121.1 considera a los órganos de selección y demás órganos con autonomía funcional dependientes del órgano al que estén adscritos o, en su defecto, del que nombró a su presidente.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 121.1",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-016",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "Según la Ley 39/2015, en el ámbito estatal ponen fin a la vía administrativa, sin necesidad de otra disposición que lo establezca, los actos:",
+    "opciones": [
+      "Emanados de los órganos directivos con nivel de Director general o superior, en cualquier materia de su competencia",
+      "De los órganos directivos con nivel de Director general o superior, en materia de personal",
+      "Emanados de los Subdirectores generales en relación con las competencias que tengan atribuidas en materia de personal",
+      "De los órganos de los organismos públicos estatales distintos de sus máximos órganos de dirección"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 114.2.c) limita el fin de la vía a los actos de los órganos con nivel de Director general o superior en materia de personal; en los organismos públicos, a los de sus máximos órganos de dirección (art. 114.2.d).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 114.2.c)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a114"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-017",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "Los plazos para interponer el recurso de alzada contra un acto expreso y para dictar y notificar su resolución son, respectivamente:",
+    "opciones": [
+      "Un mes y un mes",
+      "Dos meses y tres meses",
+      "Un mes y tres meses",
+      "Tres meses y un mes"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 122 fija un mes para interponer la alzada contra un acto expreso y tres meses para resolverla; un mes y un mes son los plazos del recurso de reposición (art. 124).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 122",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-018",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "Interpuesto recurso potestativo de reposición contra un acto que pone fin a la vía administrativa:",
+    "opciones": [
+      "Podrá interponerse simultáneamente recurso contencioso-administrativo contra el mismo acto",
+      "Contra su resolución podrá interponerse de nuevo recurso de reposición si aparecen hechos nuevos",
+      "El plazo máximo para dictar y notificar su resolución será de tres meses",
+      "No cabe recurso contencioso-administrativo hasta su resolución expresa o desestimación presunta"
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo dispone el art. 123.2; el art. 124.2 fija en un mes el plazo para resolver y el art. 124.3 prohíbe interponer de nuevo reposición contra su resolución.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 123.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-019",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "El recurso extraordinario de revisión fundado en que al dictar el acto se incurrió en error de hecho que resulta de los propios documentos incorporados al expediente deberá interponerse:",
+    "opciones": [
+      "Dentro de los cuatro años siguientes a la fecha de la notificación de la resolución impugnada",
+      "Dentro de los tres meses siguientes a la fecha de la notificación de la resolución impugnada",
+      "Dentro de los tres meses siguientes al conocimiento del error",
+      "En cualquier momento, al tratarse de un acto firme"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 125.2 fija cuatro años desde la notificación para la causa a) y tres meses, desde el conocimiento de los documentos o la firmeza de la sentencia, para las demás.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 125.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a125"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T39-020",
+    "bloque": "IV",
+    "tema": 39,
+    "enunciado": "Solicitada la suspensión de la ejecución del acto impugnado en un recurso administrativo, si transcurre un mes desde que la solicitud haya tenido entrada en el registro electrónico del órgano competente para decidir sin que este haya dictado y notificado resolución expresa:",
+    "opciones": [
+      "La solicitud de suspensión se entenderá desestimada",
+      "La ejecución del acto se entenderá suspendida",
+      "Se entenderá desestimado el propio recurso",
+      "El órgano deberá suspender necesariamente si la impugnación se funda en una causa de nulidad"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 117.3 establece que la ejecución se entiende suspendida en ese caso, como excepción a la regla general de no suspensión del art. 117.1.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 117.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a117"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-001",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Respecto de los Decretos legislativos, los Juzgados y Tribunales del orden contencioso-administrativo conocen de las pretensiones que se deduzcan en relación con ellos:",
+    "opciones": [
+      "En ningún caso, por tener rango de ley",
+      "En todo caso, como disposiciones dictadas por el Gobierno",
+      "Cuando excedan los límites de la delegación",
+      "Solo cuando el Tribunal Constitucional haya declarado previamente su inconstitucionalidad"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1.1 de la Ley 29/1998 incluye las pretensiones sobre los Decretos legislativos cuando excedan los límites de la delegación.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 1.1",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-002",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿A qué órgano corresponde conocer en única instancia del recurso contra un acto en materia de personal adoptado por el órgano competente del Congreso de los Diputados?",
+    "opciones": [
+      "A la Sala de lo Contencioso-administrativo de la Audiencia Nacional",
+      "Al Tribunal Constitucional, en recurso de amparo",
+      "A la Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia de Madrid",
+      "A la Sala de lo Contencioso-administrativo del Tribunal Supremo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.3.a) somete esos actos a la jurisdicción contencioso-administrativa y el art. 12.1.c) atribuye su conocimiento en única instancia a la Sala Tercera del Tribunal Supremo.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 12.1.c)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a12"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-003",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Las reclamaciones de responsabilidad patrimonial de las Administraciones Públicas corresponden al orden jurisdiccional contencioso-administrativo:",
+    "opciones": [
+      "Cualquiera que sea la naturaleza de la actividad o el tipo de relación de que derive",
+      "Salvo cuando la Administración haya actuado en relaciones de Derecho privado, que corresponden al orden civil",
+      "Salvo cuando en la producción del daño concurran particulares, en cuyo caso conoce el orden civil",
+      "Solo cuando deriven de la actuación de la Administración sujeta al Derecho administrativo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.e) de la Ley 29/1998 lo establece así y prohíbe demandar a las Administraciones por este motivo ante los órdenes civil o social; en el mismo sentido, el art. 35 de la Ley 40/2015.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 2.e)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-004",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Cuál de las siguientes cuestiones NO corresponde al orden jurisdiccional contencioso-administrativo?",
+    "opciones": [
+      "Los actos y disposiciones de las Corporaciones de Derecho público adoptados en el ejercicio de funciones públicas",
+      "Los recursos contra las Normas Forales fiscales de las Juntas Generales de los Territorios Históricos de Álava, Guipúzcoa y Vizcaya",
+      "Los actos de preparación y adjudicación de los contratos sujetos a la legislación de contratación de las Administraciones públicas",
+      "La actuación de la Administración electoral, en los términos de la Ley Orgánica del Régimen Electoral General"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 3.d) atribuye esos recursos en exclusiva al Tribunal Constitucional; las demás materias corresponden al orden contencioso-administrativo (arts. 1.3.c, 2.b y 2.c).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 3.d)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a3"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-005",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Los órganos del orden jurisdiccional contencioso-administrativo apreciarán la falta de jurisdicción:",
+    "opciones": [
+      "Solo a instancia de parte, mediante la oportuna declinatoria",
+      "De oficio, previa audiencia de las partes por plazo común de cinco días, sin intervención del Ministerio Fiscal",
+      "De oficio, previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días",
+      "De oficio y sin audiencia de las partes, al ser la jurisdicción improrrogable"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 5.2 de la Ley 29/1998 obliga a apreciar de oficio la falta de jurisdicción, previa audiencia de las partes y del Ministerio Fiscal por plazo común de diez días.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 5.2",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a5"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-006",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Qué órgano conoce en única instancia del recurso directo contra una ordenanza municipal?",
+    "opciones": [
+      "La Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia, pero solo en apelación",
+      "La Sala de lo Contencioso-administrativo de la Audiencia Nacional",
+      "La Sala de lo Contencioso-administrativo del Tribunal Supremo",
+      "La Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 10.1.b) atribuye a las Salas de los Tribunales Superiores de Justicia, en única instancia, los recursos contra las disposiciones generales de las Comunidades Autónomas y de las Entidades locales.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 10.1.b)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a10"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-007",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Qué órgano conoce en única instancia del recurso contra una disposición general dictada por un Ministro previo acuerdo del Consejo de Ministros?",
+    "opciones": [
+      "La Sala de lo Contencioso-administrativo de la Audiencia Nacional",
+      "La Sala de lo Contencioso-administrativo del Tribunal Supremo, por haber intervenido el Consejo de Ministros",
+      "La Sala de lo Contencioso-administrativo del Tribunal Superior de Justicia de Madrid",
+      "La Sala de lo Contencioso-administrativo del Tribunal Supremo, al tratarse de una disposición general de ámbito estatal"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 11.1.a), en la redacción dada por la Ley Orgánica 1/2025, atribuye a la Audiencia Nacional los recursos contra disposiciones y actos de los Ministros aun cuando se adopten previo informe o acuerdo del Consejo de Ministros o de las Comisiones Delegadas.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 11.1.a)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a11"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-008",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Cuál de los siguientes recursos corresponde conocer en única instancia a la Sala de lo Contencioso-administrativo del Tribunal Supremo?",
+    "opciones": [
+      "El recurso contra un acto de un Secretario de Estado en materia de personal relativo a la extinción de la relación de servicio de un funcionario de carrera",
+      "El recurso contra un acto del Fiscal General del Estado",
+      "El recurso contra una resolución del Tribunal Económico-Administrativo Central que no verse sobre tributos cedidos",
+      "El recurso contra un reglamento aprobado por el Consejo de Gobierno de una Comunidad Autónoma"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 12.1.b) atribuye al Tribunal Supremo los actos y disposiciones del Fiscal General del Estado; los de los Secretarios de Estado y del TEAC corresponden a la Audiencia Nacional (art. 11.1.a y d) y las disposiciones autonómicas al TSJ (art. 10.1.b).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 12.1.b)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a12"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-009",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "En un recurso contencioso-administrativo contra una sanción impuesta por un órgano de la Administración General del Estado, la competencia territorial de los Juzgados y de los Tribunales Superiores de Justicia corresponde:",
+    "opciones": [
+      "En todo caso, al órgano en cuya circunscripción tenga su sede el órgano que hubiere dictado el acto originario",
+      "En todo caso, al órgano en cuya circunscripción tenga su domicilio el demandante",
+      "A elección del demandante, al de su domicilio o al de la sede del órgano autor del acto originario",
+      "Al órgano en cuya circunscripción se hubiera cometido la infracción sancionada"
+    ],
+    "correcta": 2,
+    "explicacion": "La regla segunda del art. 14.1 permite al demandante elegir entre su domicilio y la sede del órgano autor en materia de responsabilidad patrimonial, personal, propiedades especiales y sanciones; para actos autonómicos y locales la elección se limita a la circunscripción del TSJ.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 14.1, regla segunda",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a14"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-010",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Cuál de los siguientes sujetos está legitimado ante el orden jurisdiccional contencioso-administrativo?",
+    "opciones": [
+      "Cualquier ciudadano, en defensa de la legalidad, frente a cualquier actuación administrativa",
+      "El Ministerio Fiscal, en todos los procesos salvo los relativos a cuestiones de personal",
+      "Los órganos de una Administración pública, para impugnar en todo caso la actividad de esta",
+      "Cualquier ciudadano, en ejercicio de la acción popular, en los casos expresamente previstos por las leyes"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 19.1.h) limita la acción popular a los casos expresamente previstos por las leyes; el Ministerio Fiscal interviene en los procesos que determine la ley (art. 19.1.f) y los órganos de una Administración no pueden recurrir su actividad salvo que una ley lo autorice (art. 20.a).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 19.1.h)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a19"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-011",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Tras la reforma de la Ley 29/1998 por la Ley Orgánica 1/2025, los sindicatos están también legitimados para actuar en nombre e interés:",
+    "opciones": [
+      "Del personal funcionario y estatutario afiliado que así lo autorice, en defensa de sus derechos individuales",
+      "De todo el personal funcionario y estatutario del ámbito en que actúen, esté o no afiliado, en defensa de sus derechos individuales",
+      "Del personal funcionario afiliado, aunque no lo autorice, cuando se trate de cuestiones retributivas",
+      "Del personal laboral afiliado, recayendo sobre el sindicato los efectos de esa actuación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 19.1.k), añadido por la Ley Orgánica 1/2025 con efectos desde el 3 de abril de 2025, exige afiliación y autorización y hace recaer los efectos sobre los afiliados; el art. 45.2.e) exige acreditar ambas al interponer el recurso.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 19.1.k)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a19"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-012",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "En el recurso contencioso-administrativo, las aseguradoras de las Administraciones públicas:",
+    "opciones": [
+      "Solo serán parte codemandada si el demandante las demanda expresamente",
+      "Serán siempre parte codemandada junto con la Administración a quien aseguren",
+      "No pueden ser parte, debiendo dirigirse contra ellas la acción ante el orden civil",
+      "Solo podrán personarse como coadyuvantes cuando la cuantía exceda de 30.050 euros"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 21.1.c) de la Ley 29/1998 considera parte demandada a las aseguradoras de las Administraciones, que siempre serán codemandadas junto con la Administración asegurada.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 21.1.c)",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a21"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-013",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Un funcionario público que recurre en defensa de sus derechos estatutarios, en una cuestión de personal que no implica la separación de empleados públicos inamovibles:",
+    "opciones": [
+      "Deberá ser asistido en todo caso por Abogado, aunque podrá prescindir de Procurador",
+      "Podrá comparecer por sí mismo, pudiendo elegir libremente entre la presentación en papel o por medios electrónicos",
+      "Podrá comparecer por sí mismo, pero estará obligado a usar los sistemas electrónicos",
+      "Deberá conferir su representación a un Procurador si el órgano judicial es colegiado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 23.3 de la Ley 29/1998, en la redacción del Real Decreto-ley 6/2023 vigente desde el 20 de marzo de 2024, permite al funcionario comparecer por sí mismo con la obligación de usar los sistemas electrónicos.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 23.3",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a23"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-014",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "¿Respecto de cuál de los siguientes actos NO es admisible el recurso contencioso-administrativo?",
+    "opciones": [
+      "Los actos de trámite que producen indefensión o perjuicio irreparable a derechos o intereses legítimos",
+      "Las actuaciones materiales de la Administración que constituyan vía de hecho",
+      "Los actos presuntos que pongan fin a la vía administrativa",
+      "Los actos confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 28 excluye los actos que reproducen otros definitivos y firmes y los confirmatorios de actos consentidos; los demás son actividad impugnable según el art. 25.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 28",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a28"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-015",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Cuando un Juez o Tribunal de lo Contencioso-administrativo distinto del Tribunal Supremo dicta sentencia firme estimatoria por considerar ilegal el contenido de la disposición general aplicada, y no es competente para conocer del recurso directo contra ella:",
+    "opciones": [
+      "Deberá plantear la cuestión de ilegalidad ante el Tribunal competente para el recurso directo",
+      "Declarará en la propia sentencia la nulidad de la disposición general",
+      "Deberá plantear cuestión de inconstitucionalidad ante el Tribunal Constitucional",
+      "Remitirá la sentencia a la Administración autora para que inicie la revisión de oficio de la disposición"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 27.1 impone plantear la cuestión de ilegalidad; solo si el mismo órgano es competente para el recurso directo declarará la validez o nulidad de la disposición en la sentencia (art. 27.2), y el Tribunal Supremo la anula sin cuestión (art. 27.3).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 27",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a27"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-016",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "En el recurso contra la inactividad de la Administración obligada a realizar una prestación concreta, los interesados pueden recurrir si la Administración no da cumplimiento a lo reclamado en el plazo de ___ desde la reclamación, y el plazo para interponer el recurso es de ___ desde el día siguiente al vencimiento de aquel:",
+    "opciones": [
+      "Un mes; dos meses",
+      "Tres meses; dos meses",
+      "Tres meses; seis meses",
+      "Un mes; diez días"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 29.1 fija tres meses desde la reclamación y el art. 46.2 computa los dos meses para recurrir desde el día siguiente al vencimiento de ese plazo; el plazo de un mes es el de la solicitud de ejecución de actos firmes (art. 29.2).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "arts. 29.1 y 46.2",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a29"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-017",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Si el interesado no ha formulado requerimiento previo a la Administración, el plazo para interponer recurso contencioso-administrativo contra una actuación en vía de hecho es de:",
+    "opciones": [
+      "Diez días desde el día en que se inició la actuación administrativa en vía de hecho",
+      "Dos meses desde el día en que el interesado tuvo conocimiento de la actuación",
+      "Veinte días desde el día en que se inició la actuación administrativa en vía de hecho",
+      "Diez días desde el día siguiente a la terminación de la actuación"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 46.3 fija diez días desde la terminación del plazo del requerimiento del art. 30 y, si no lo hubo, veinte días desde que se inició la vía de hecho.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 46.3",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a46"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-018",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "En los litigios entre Administraciones públicas, la Administración que pretenda recurrir la actuación de otra:",
+    "opciones": [
+      "Deberá interponer previamente recurso de alzada o de reposición, según el acto ponga o no fin a la vía administrativa",
+      "Deberá requerirla previamente en todo caso, y el requerimiento se entenderá rechazado si no es contestado en tres meses",
+      "Podrá requerirla previamente en el plazo de un mes desde la publicación de la norma o el conocimiento del acto",
+      "Podrá requerirla previamente, y el requerimiento se entenderá rechazado si no es contestado dentro del mes siguiente a su recepción"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 44 excluye el recurso administrativo entre Administraciones y configura el requerimiento como potestativo, a formular en dos meses y rechazado tácitamente si no se contesta en el mes siguiente a su recepción.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 44",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a44"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-019",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Declarada la lesividad de un acto favorable anulable, el recurso contencioso-administrativo de lesividad:",
+    "opciones": [
+      "Se iniciará por demanda y deberá interponerse en el plazo de dos meses desde el día siguiente a la fecha de la declaración de lesividad",
+      "Se iniciará por escrito de interposición y deberá presentarse en el plazo de dos meses desde la declaración de lesividad",
+      "Se iniciará por demanda y deberá interponerse dentro de los cuatro años siguientes a la fecha en que se dictó el acto",
+      "Se iniciará por escrito de interposición y deberá presentarse en el plazo de un mes desde la declaración de lesividad"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 45.4 dispone que el recurso de lesividad se inicia por demanda y el art. 46.5 fija el plazo de dos meses desde el día siguiente a la declaración; el límite de cuatro años es para adoptar la declaración (art. 107.2 de la Ley 39/2015).",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "arts. 45.4 y 46.5",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a46"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T40-020",
+    "bloque": "IV",
+    "tema": 40,
+    "enunciado": "Cuando se haya interpuesto recurso potestativo de reposición, el plazo para interponer el recurso contencioso-administrativo se contará:",
+    "opciones": [
+      "Desde el día siguiente a la notificación del acto originario, sin que la reposición interrumpa el plazo",
+      "Desde el día siguiente a la notificación de su resolución expresa o a su desestimación presunta",
+      "Desde el día siguiente a aquel en que se interpuso el recurso de reposición",
+      "Desde el día siguiente a la notificación de la resolución expresa del recurso, sin que quepa recurrir su desestimación presunta"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 46.4 de la Ley 29/1998, en coherencia con el art. 123.2 de la Ley 39/2015, que impide acudir a la vía contenciosa mientras no se resuelva o desestime presuntamente la reposición.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "art. 46.4",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a46"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-016",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "La eficacia de un acto administrativo quedará demorada:",
+    "opciones": [
+      "Cuando el acto sea objeto de recurso de alzada, hasta que este se resuelva",
+      "Cuando el acto se dicte en sustitución de otro anulado",
+      "Cuando así lo exija su contenido o esté supeditada a su notificación, publicación o aprobación superior",
+      "Cuando su ejecución pueda causar perjuicios de imposible o difícil reparación"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 39.2 de la Ley 39/2015 recoge esos supuestos; la interposición de recursos no suspende la ejecución con carácter general (art. 117.1) y la sustitución de actos anulados permite la retroactividad (art. 39.3).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 39.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-017",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Una notificación que contiene el texto íntegro del acto pero omite la expresión de los recursos procedentes:",
+    "opciones": [
+      "Es nula de pleno derecho y no produce efecto alguno",
+      "Surtirá efecto transcurridos seis meses desde su práctica, salvo que el interesado haya solicitado antes que se rectifique la deficiencia",
+      "Surtirá efecto desde su práctica, ya que basta con que contenga el texto íntegro del acto",
+      "Surtirá efecto cuando el interesado actúe conociendo su contenido y alcance o interponga recurso"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 40.3 de la Ley 39/2015 lo dispone así para las notificaciones con el texto íntegro que omiten los demás requisitos del art. 40.2; el texto íntegro y el intento acreditado bastan solo para entender cumplido el plazo máximo de resolución (art. 40.4).",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 40.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-018",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "Cuando el interesado fuera notificado de un mismo acto por distintos cauces, se tomará como fecha de notificación:",
+    "opciones": [
+      "La de aquella que se hubiera producido en primer lugar",
+      "La de aquella que se hubiera producido en último lugar",
+      "La de la notificación electrónica, en todo caso",
+      "La que resulte más favorable al interesado a efectos de recurso"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo establece el art. 41.7 de la Ley 39/2015.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 41.7",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-019",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "En los actos integrantes de un procedimiento selectivo o de concurrencia competitiva:",
+    "opciones": [
+      "Es obligatoria la notificación individual, siendo la publicación meramente complementaria",
+      "La publicación surte los efectos de la notificación, y las publicaciones realizadas en lugares distintos del indicado en la convocatoria carecen de validez",
+      "La publicación debe hacerse en todo caso en el diario oficial, sin que la convocatoria pueda indicar otro medio",
+      "La publicación surte los efectos de la notificación aunque se realice en lugar distinto del indicado en la convocatoria, si consta también en el diario oficial"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 45.1.b) de la Ley 39/2015 impone la publicación con efectos de notificación y exige que la convocatoria indique el medio de las sucesivas publicaciones, sin validez para las hechas en otros lugares.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 45.1.b)",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a45"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-020",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "La realización de actuaciones administrativas fuera del tiempo establecido para ellas:",
+    "opciones": [
+      "Determinará siempre la anulabilidad del acto",
+      "Determinará la nulidad de pleno derecho del acto si el plazo estaba fijado por ley",
+      "Solo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo",
+      "Solo implicará la anulabilidad del acto cuando dé lugar a la indefensión de los interesados"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo dispone el art. 48.3 de la Ley 39/2015; la indefensión es criterio de anulabilidad del defecto de forma (art. 48.2), no de las actuaciones fuera de plazo.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 48.3",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T31-021",
+    "bloque": "IV",
+    "tema": 31,
+    "enunciado": "La regla según la cual los actos nulos o anulables que contengan los elementos constitutivos de otro distinto producirán los efectos de este se denomina en la Ley 39/2015:",
+    "opciones": [
+      "Conservación de actos y trámites",
+      "Convalidación",
+      "Rectificación de errores",
+      "Conversión de actos viciados"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la conversión del art. 50; la conservación (art. 51) mantiene los actos cuyo contenido no habría cambiado, y la convalidación (art. 52) subsana los vicios de los actos anulables.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 50",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a50"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-016",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Según la Ley 40/2015, los daños que se deriven de hechos o circunstancias que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica existentes en el momento de su producción:",
+    "opciones": [
+      "No serán indemnizables, sin perjuicio de las prestaciones que las leyes puedan establecer",
+      "Serán indemnizables, al derivar del funcionamiento normal de los servicios públicos",
+      "Serán indemnizables solo si se acredita culpa o negligencia grave del personal de la Administración",
+      "Serán indemnizables solo si se producen en los cinco años anteriores a la reclamación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 34.1, párrafo primero, excluye la indemnización de estos daños (riesgos del desarrollo), sin perjuicio de las prestaciones que establezcan las leyes.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 34.1, párrafo primero",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-017",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Para hacer efectiva la responsabilidad patrimonial por los daños causados por las autoridades y el personal al servicio de las Administraciones Públicas, los particulares:",
+    "opciones": [
+      "Podrán elegir entre demandar al empleado ante el orden civil o reclamar a la Administración",
+      "Exigirán directamente a la Administración Pública correspondiente las indemnizaciones",
+      "Deberán dirigirse primero contra el empleado causante y, subsidiariamente, contra la Administración",
+      "Solo podrán reclamar a la Administración cuando el empleado haya actuado con dolo, culpa o negligencia graves"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 36.1 impone la reclamación directa a la Administración; el dolo o la culpa o negligencia graves son presupuesto de la acción de regreso de la Administración contra su personal (art. 36.2).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 36.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-018",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "La exigencia de responsabilidad penal del personal al servicio de las Administraciones Públicas, respecto de los procedimientos de reconocimiento de responsabilidad patrimonial que se instruyan:",
+    "opciones": [
+      "Los suspenderá en todo caso hasta que recaiga sentencia penal firme",
+      "No los suspenderá en ningún caso, por tratarse de responsabilidades independientes",
+      "No los suspenderá, salvo que la determinación penal de los hechos sea necesaria para fijarla",
+      "Los suspenderá solo si el perjudicado se ha personado como acusación particular en el proceso penal"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo establece el art. 37.2 de la Ley 40/2015.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 37.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a37"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-019",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "La indemnización procedente por responsabilidad patrimonial podrá sustituirse por una compensación en especie o abonarse mediante pagos periódicos:",
+    "opciones": [
+      "Por decisión unilateral de la Administración, cuando convenga al interés público",
+      "Solo en los casos de muerte o lesiones corporales, conforme a los baremos de seguros obligatorios",
+      "Solo cuando su cuantía sea igual o superior a 50.000 euros, previo dictamen del Consejo de Estado",
+      "Cuando sea más adecuado para la reparación y convenga al interés público, con acuerdo del interesado"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 34.4 de la Ley 40/2015 exige que sea más adecuado para la reparación, que convenga al interés público y que exista acuerdo con el interesado.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 34.4",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-020",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "Cuando una Administración inicia de oficio un procedimiento de responsabilidad patrimonial, el acuerdo de iniciación se notificará a los particulares presuntamente lesionados, concediéndoles un plazo para aportar alegaciones, documentos o información y proponer pruebas de:",
+    "opciones": [
+      "Diez días, y el procedimiento se instruirá aunque no se personen en ese plazo",
+      "Quince días, y el procedimiento se archivará si no se personan en ese plazo",
+      "Diez días, y el procedimiento se archivará si no se personan en ese plazo",
+      "Un mes, y el procedimiento se instruirá aunque no se personen en ese plazo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 65.2 de la Ley 39/2015 fija diez días y dispone que el procedimiento se instruirá aunque los presuntos lesionados no se personen.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 65.2",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a65"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T37-021",
+    "bloque": "IV",
+    "tema": 37,
+    "enunciado": "En un procedimiento de responsabilidad patrimonial ya iniciado, el órgano competente para su tramitación podrá acordar la suspensión del procedimiento general y la iniciación de un procedimiento simplificado:",
+    "opciones": [
+      "A solicitud del interesado, cuando la cuantía reclamada sea inferior a 50.000 euros",
+      "De oficio, si considera inequívocas la relación de causalidad, la valoración del daño y la cuantía",
+      "De oficio, cuando la cuantía reclamada sea inferior a 50.000 euros y no sea preceptivo el dictamen del Consejo de Estado",
+      "Solo con la conformidad expresa del interesado, manifestada en el trámite de audiencia"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 96.4 de la Ley 39/2015 permite acordarlo de oficio cuando sean inequívocas la relación de causalidad, la valoración del daño y el cálculo de la indemnización, sin referencia a la cuantía.",
+    "cita": {
+      "norma": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "articulo": "art. 96.4",
+      "boe_id": "BOE-A-2015-10565",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T55-001",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Según la Ley General Presupuestaria, ¿cuál de las siguientes NO es una de las fases del procedimiento de gestión de los gastos?",
+    "opciones": [
+      "El compromiso de gasto",
+      "La ordenación del pago",
+      "La retención de crédito",
+      "El pago material"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 73.1 LGP enumera como fases la aprobación del gasto, el compromiso, el reconocimiento de la obligación, la ordenación del pago y el pago material. La retención de crédito es una operación contable (documento RC), no una fase legal.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 73.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-002",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "El acto que autoriza la realización de un gasto determinado por una cuantía cierta o aproximada, reservando a tal fin la totalidad o parte de un crédito presupuestario, sin que implique relaciones con terceros ajenos a la Hacienda Pública estatal, es:",
+    "opciones": [
+      "La aprobación del gasto",
+      "El compromiso de gasto",
+      "El reconocimiento de la obligación",
+      "La ordenación del pago"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 73.2 LGP define así la aprobación, que inicia el procedimiento de ejecución del gasto sin relaciones con terceros; el compromiso, en cambio, sí tiene relevancia jurídica frente a terceros (art. 73.3).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 73.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-003",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Conforme a la Ley 47/2003, el compromiso de gasto es el acto mediante el cual se acuerda, tras el cumplimiento de los trámites legalmente establecidos, la realización de gastos previamente aprobados por un importe:",
+    "opciones": [
+      "Cierto o aproximado",
+      "Máximo, sujeto a liquidación posterior en todo caso",
+      "Estimado, que no vincula a la Hacienda Pública salvo que se reconozca la obligación",
+      "Determinado o determinable"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 73.3 LGP habla de importe «determinado o determinable» y atribuye al compromiso relevancia jurídica frente a terceros; la cuantía «cierta o aproximada» es propia de la aprobación (art. 73.2).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 73.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-004",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "El acto mediante el que se declara la existencia de un crédito exigible contra la Hacienda Pública estatal, derivado de un gasto aprobado y comprometido, y que comporta la propuesta de pago correspondiente, se denomina:",
+    "opciones": [
+      "Reconocimiento de la obligación",
+      "Ordenación del pago",
+      "Compromiso de gasto",
+      "Pago material"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 73.4 LGP define el reconocimiento de la obligación y precisa que comporta la propuesta de pago, que exige acreditación documental previa de la prestación o del derecho del acreedor.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 73.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a73"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-005",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "En el ámbito de cada departamento ministerial, ¿quién fija los límites por debajo de los cuales las competencias de aprobar y comprometer gastos y reconocer obligaciones corresponden a los Secretarios de Estado y al Subsecretario?",
+    "opciones": [
+      "El Consejo de Ministros, a propuesta del Ministro de Hacienda",
+      "Los Ministros",
+      "La Intervención General de la Administración del Estado",
+      "La Dirección General de Presupuestos"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 74.1, párrafo segundo, LGP atribuye a los Ministros fijar esos límites en su ámbito respectivo.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 74.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-006",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Respecto de su propio presupuesto, los Ministros aprueban y comprometen los gastos y reconocen las obligaciones, pero deben interesar del Ordenador general de pagos del Estado la realización de los pagos. En cambio, a los presidentes o directores de los organismos autónomos del Estado la LGP les atribuye además:",
+    "opciones": [
+      "La fijación de los límites de los compromisos plurianuales",
+      "La autorización de los convenios de cualquier cuantía",
+      "El pago de las obligaciones",
+      "La aprobación de las modificaciones presupuestarias de su organismo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 74.2 LGP atribuye a presidentes o directores de organismos autónomos la aprobación y compromiso del gasto y «el reconocimiento y el pago de las obligaciones», mientras que el art. 74.1 obliga a los Ministros a interesar el pago del Ordenador general de pagos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 74.1 y 74.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-007",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Los órganos de los departamentos ministeriales competentes para suscribir convenios con otras Administraciones públicas o con entidades públicas o privadas necesitarán autorización del Consejo de Ministros cuando el importe del gasto que de ellos se derive sea superior a:",
+    "opciones": [
+      "Doce millones de euros",
+      "Seis millones de euros",
+      "Quince millones de euros",
+      "Treinta millones de euros"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 74.5 LGP fija el umbral en doce millones de euros, y la autorización del Consejo de Ministros implica la aprobación del gasto. Los seis millones corresponden a otro supuesto (adquisición de inmuebles con pago aplazado, art. 48.1).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 74.5",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a74"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-008",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Las funciones de Ordenador general de pagos del Estado competen, según la Ley General Presupuestaria, a:",
+    "opciones": [
+      "La persona titular de la Dirección General de Presupuestos",
+      "La persona titular de la Dirección General del Tesoro y Política Financiera",
+      "La persona titular de la Intervención General de la Administración del Estado",
+      "La persona titular de la Secretaría de Estado de Hacienda"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 75.1 LGP atribuye las funciones de Ordenador general de pagos del Estado al Director General del Tesoro y Política Financiera, bajo la superior autoridad del Ministro competente en economía.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 75.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a75"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-009",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Cuando en un mismo acto se acumulan la autorización del gasto, su compromiso y el reconocimiento de la obligación, la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado prevé la expedición de un documento:",
+    "opciones": [
+      "ADOK",
+      "AD",
+      "OK",
+      "RC"
+    ],
+    "correcta": 1,
+    "explicacion": "La regla 24.2 de la Instrucción prevé el documento mixto ADOK para la acumulación de las tres fases, y el AD cuando solo se acumulan autorización y compromiso. Es coherente con el art. 73.7 LGP, que permite acumular fases.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 24.2",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla24"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-010",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Al inicio de la tramitación de un expediente de gasto, el servicio gestor solicita que se certifique la existencia de crédito disponible. Para ello expide un documento:",
+    "opciones": [
+      "D, de compromiso de gastos",
+      "MC, de modificación de créditos",
+      "RC, de retención de créditos para gastar",
+      "A, de autorización de gastos"
+    ],
+    "correcta": 3,
+    "explicacion": "Según la regla 14.1 de la Instrucción de operatoria contable, el servicio gestor expide un documento RC y, una vez registrado, el sistema emite el certificado de existencia de crédito que se incorpora al expediente.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 14.1",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla14"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-011",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Excepcionalmente, la Instrucción de operatoria contable permite expedir documentos O, de reconocimiento de la obligación, que no lleven implícita la propuesta de pago. ¿En qué supuesto?",
+    "opciones": [
+      "En operaciones específicas de la Deuda Pública",
+      "En la reposición de fondos de anticipos de caja fija",
+      "En las propuestas de pago a justificar",
+      "En las subvenciones nominativas"
+    ],
+    "correcta": 0,
+    "explicacion": "La regla 23.4 limita los documentos O sin propuesta de pago a operaciones específicas de la Deuda Pública; la propuesta se formula después con un documento K. Los pagos a justificar y la reposición de anticipos de caja fija se contabilizan con ADOK u OK (reglas 29 y 36).",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 23.4",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla23"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-012",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "En la sucesión de operaciones de tramitación de un gasto, el documento de reconocimiento de la obligación debe incorporar como referencia el número de registro contable:",
+    "opciones": [
+      "De la autorización del gasto",
+      "Del compromiso del gasto",
+      "De la retención de crédito",
+      "De la propuesta de pago"
+    ],
+    "correcta": 2,
+    "explicacion": "La regla 27.4 dispone que las autorizaciones se referencian a la retención, los compromisos a la autorización y el reconocimiento de la obligación al compromiso.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 27.4",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla27"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-013",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Con carácter general, la resolución motivada del órgano de contratación que aprueba el expediente de contratación y dispone la apertura del procedimiento de adjudicación implicará también:",
+    "opciones": [
+      "La aprobación del gasto",
+      "El compromiso del gasto",
+      "El reconocimiento de la obligación",
+      "La adjudicación provisional del contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 117.1 LCSP establece que esa resolución implica la aprobación del gasto, salvo que el presupuesto no hubiera podido establecerse previamente o que las normas de desconcentración o la delegación dispongan otra cosa.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 117.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-29"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-014",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Además de los pliegos, al expediente de contratación de una Administración pública deberá incorporarse:",
+    "opciones": [
+      "El acuerdo de adjudicación, salvo en los contratos menores",
+      "El documento OK que acredite el reconocimiento previo de la obligación",
+      "El certificado de existencia de crédito o, en entidades del sector público estatal con presupuesto estimativo, documento equivalente",
+      "El documento D de compromiso de gasto, firmado por el órgano de contratación"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 116.3 LCSP exige incorporar el certificado de existencia de crédito (o documento equivalente) y, en su caso, la fiscalización previa. El documento D se expide al formalizarse el contrato (regla 77.2 de la Instrucción de operatoria contable).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 116.3",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-28"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-015",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "En la tramitación contable de un gasto contractual, el servicio gestor expide el documento D, de compromiso de gasto, cuando:",
+    "opciones": [
+      "Se formalizan los contratos",
+      "Se aprueba el expediente de gasto",
+      "Se inicia el expediente de contratación",
+      "El contratista justifica el cumplimiento de la prestación"
+    ],
+    "correcta": 0,
+    "explicacion": "Según la regla 77 de la Instrucción de operatoria contable, al inicio se expide el RC, al aprobarse el expediente el A y al formalizarse los contratos el D; el OK se expide tras justificarse la prestación (regla 78).",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 77.2",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla77"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-016",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "La Administración tiene obligación de abonar el precio de un contrato dentro de:",
+    "opciones": [
+      "Los sesenta días siguientes a la presentación de la factura en el registro",
+      "Los treinta días siguientes a la fecha de aprobación de las certificaciones de obra o de los documentos que acrediten la conformidad",
+      "Los treinta días siguientes a la entrega efectiva de los bienes o a la prestación del servicio",
+      "Los tres meses siguientes a la recepción del contrato"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 198.4 LCSP fija el plazo de pago en los treinta días siguientes a la aprobación de las certificaciones o documentos de conformidad; los treinta días desde la entrega efectiva son el plazo para aprobar esas certificaciones.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 198.4",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-110"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-017",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "En la gestión de subvenciones, la resolución de concesión conlleva:",
+    "opciones": [
+      "El compromiso del gasto correspondiente",
+      "La aprobación del gasto",
+      "El reconocimiento de la obligación",
+      "El pago anticipado de la subvención"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 34.2 LGS dispone que la resolución de concesión conlleva el compromiso del gasto; la aprobación del gasto debe producirse antes de la convocatoria o de la concesión directa (art. 34.1).",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 34.1 y 34.2",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a34"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-018",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "Con carácter general, el pago de una subvención se realizará:",
+    "opciones": [
+      "Mediante pagos a cuenta, salvo que la naturaleza de la subvención no lo permita",
+      "Una vez fiscalizado el compromiso de gasto, sin necesidad de justificación previa",
+      "Previa justificación por el beneficiario de la realización de la actividad, proyecto u objetivo para el que se concedió",
+      "En el momento de la concesión, salvo que las bases reguladoras dispongan otra cosa"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 34.3 LGS exige la justificación previa; los pagos a cuenta y anticipados son excepciones que deben preverse expresamente en la normativa reguladora (art. 34.4).",
+    "cita": {
+      "norma": "Ley 38/2003, de 17 de noviembre, General de Subvenciones",
+      "articulo": "art. 34.3",
+      "boe_id": "BOE-A-2003-20977",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20977#a34"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-019",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "En las subvenciones no nominativas con convocatoria previa de carácter periódico, el documento contable A se expide:",
+    "opciones": [
+      "Una vez aprobado el expediente de gasto, aprobación que es previa a la publicación de la convocatoria",
+      "Una vez aprobada la concesión de las subvenciones",
+      "Cuando se cumplen las condiciones estipuladas en el acuerdo de concesión",
+      "Al inicio del expediente, para obtener el certificado de existencia de crédito"
+    ],
+    "correcta": 0,
+    "explicacion": "La regla 86.3 de la Instrucción de operatoria contable sitúa el documento A tras aprobarse el expediente de gasto y antes de publicar la convocatoria; el D se expide con la concesión, el OK al cumplirse las condiciones y el RC al inicio.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 86.3",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla86"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T55-020",
+    "bloque": "VI",
+    "tema": 55,
+    "enunciado": "¿Cuál de las siguientes NO figura expresamente entre las funciones que la Ley General Presupuestaria encomienda al Tesoro Público?",
+    "opciones": [
+      "Responder de los avales contraídos por el Estado",
+      "Elaborar el presupuesto de ingresos de la Administración General del Estado",
+      "Servir el principio de unidad de caja mediante la centralización de todos los fondos y valores",
+      "Emitir, contraer y gestionar la deuda del Estado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 91 LGP incluye la unidad de caja, los avales y la deuda; la elaboración del presupuesto de ingresos corresponde al Ministerio de Hacienda (art. 36.3 LGP).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 91",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a91"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-001",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "En la clasificación económica de los estados de gastos de los Presupuestos Generales del Estado, ¿cuál de los siguientes créditos corresponde a operaciones de capital?",
+    "opciones": [
+      "Las transferencias corrientes",
+      "Las inversiones reales",
+      "Los gastos financieros",
+      "Los activos financieros"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 40.1.c) LGP distingue en las operaciones de capital las inversiones reales y las transferencias de capital; los gastos financieros y las transferencias corrientes son operaciones corrientes y los activos financieros, operaciones financieras.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 40.1.c)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a40"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-002",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "En los contratos de obra de carácter plurianual, con excepción de los realizados bajo la modalidad de abono total del precio, se efectuará en el momento de la adjudicación una retención adicional de crédito del:",
+    "opciones": [
+      "10 por ciento del importe de adjudicación",
+      "5 por ciento del importe de adjudicación",
+      "15 por ciento del presupuesto base de licitación",
+      "20 por ciento del importe de adjudicación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 47.2 LGP prevé una retención adicional del 10 por ciento del importe de adjudicación, que se aplica al ejercicio de terminación de la obra o al siguiente y computa dentro de los porcentajes de los compromisos plurianuales.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 47.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a47"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-003",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Los anticipos de caja fija son provisiones de fondos de carácter extrapresupuestario y permanente para la atención inmediata, y posterior aplicación al presupuesto del año, de gastos periódicos o repetitivos imputables al capítulo de:",
+    "opciones": [
+      "Transferencias corrientes",
+      "Gastos de personal",
+      "Gastos corrientes en bienes y servicios",
+      "Inversiones reales"
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo definen el art. 78.1 LGP y el art. 1 del Real Decreto 725/1989, que cita como ejemplos dietas, locomoción, material no inventariable o conservación.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 78.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a78"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-004",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Con carácter general, la cuantía global de los anticipos de caja fija no podrá superar para cada ministerio u organismo autónomo el siguiente porcentaje del total de créditos del capítulo destinado a gastos corrientes en bienes y servicios del presupuesto vigente:",
+    "opciones": [
+      "El 7 por ciento",
+      "El 3 por ciento",
+      "El 10 por ciento",
+      "El 14 por ciento"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 78.3 LGP fija el 7 por ciento. El 14 por ciento es un límite especial para la Agencia Española de Cooperación Internacional, el 10 por ciento se refiere a un artículo concreto del Ministerio del Interior y el 3 por ciento a los fondos de maniobra de la Seguridad Social.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 78.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a78"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-005",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Con cargo al anticipo de caja fija no pueden realizarse pagos individualizados superiores a 5.000 euros, salvo los destinados a determinados gastos. ¿Cuál de los siguientes pagos de 6.000 euros podría atenderse con cargo al anticipo?",
+    "opciones": [
+      "La adquisición de material de oficina no inventariable",
+      "El suministro de energía eléctrica",
+      "Una factura de reparación y conservación de un edificio",
+      "Una suscripción a publicaciones periódicas"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.3 del Real Decreto 725/1989 exceptúa del límite de 5.000 euros los gastos de teléfono, energía eléctrica, combustibles e indemnizaciones por razón del servicio.",
+    "cita": {
+      "norma": "Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija",
+      "articulo": "art. 2.3",
+      "boe_id": "BOE-A-1989-14441",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441#a2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-006",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Establecido el sistema de anticipos de caja fija en un ministerio, no podrán tramitarse libramientos aplicados al presupuesto a favor de perceptores directos, excepto los destinados a reposición del anticipo, por importe inferior a:",
+    "opciones": [
+      "600 euros",
+      "3.000 euros",
+      "5.000 euros",
+      "6.000 euros"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.3 del Real Decreto 725/1989 fija ese límite en 600 euros; los 5.000 euros son el máximo de los pagos individualizados con cargo al anticipo.",
+    "cita": {
+      "norma": "Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija",
+      "articulo": "art. 2.3",
+      "boe_id": "BOE-A-1989-14441",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441#a2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-007",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Los cajeros pagadores rendirán cuentas por los gastos atendidos con anticipos de caja fija:",
+    "opciones": [
+      "En las primeras quincenas de enero, abril, julio y octubre, referidas al último día del trimestre anterior",
+      "Al cierre de cada trimestre natural, salvo que el Interventor delegado acuerde otra periodicidad",
+      "A medida que sus necesidades de tesorería aconsejen la reposición de los fondos y, necesariamente, en el mes de diciembre",
+      "Dentro del mes siguiente a la inversión de los fondos y, en todo caso, en el plazo de tres meses desde su percepción"
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo dispone el art. 7.1 del Real Decreto 725/1989. Las primeras quincenas de enero, abril, julio y octubre corresponden a los estados de situación de tesorería (art. 9.1) y el plazo de tres meses, a los pagos a justificar.",
+    "cita": {
+      "norma": "Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija",
+      "articulo": "art. 7.1",
+      "boe_id": "BOE-A-1989-14441",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441#a7"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-008",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "La aplicación al presupuesto de los gastos realizados con cargo al anticipo de caja fija y la propuesta de reposición de fondos al cajero pagador se contabilizan mediante:",
+    "opciones": [
+      "Un documento ADOK que acompaña a la cuenta justificativa",
+      "Una propuesta de pago no presupuestaria",
+      "Un documento OK expedido a favor de cada acreedor final",
+      "Un documento RC de retención sobre el presupuesto del cajero"
+    ],
+    "correcta": 1,
+    "explicacion": "La regla 36 de la Instrucción de operatoria contable prevé un ADOK con cargo a las aplicaciones de la cuenta justificativa, expedido a favor del cajero (art. 7.3 del Real Decreto 725/1989). La propuesta no presupuestaria sirve para constituir o aumentar el anticipo (regla 35).",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 36",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla36"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-009",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Señale la afirmación correcta sobre los anticipos de caja fija:",
+    "opciones": [
+      "Su cuenta debe rendirse en el plazo de tres meses desde la percepción de los fondos, salvo prórroga",
+      "Son provisiones de fondos de carácter extrapresupuestario y permanente y no tienen la consideración de pagos a justificar",
+      "Son pagos presupuestarios a justificar que pueden imputarse a cualquier capítulo del presupuesto de gastos",
+      "Solo pueden establecerse para atender gastos que se realicen en el extranjero"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1 del Real Decreto 725/1989 los define como provisiones extrapresupuestarias y permanentes y precisa que no son pagos a justificar, que son libramientos presupuestarios regulados en el art. 79 LGP.",
+    "cita": {
+      "norma": "Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija",
+      "articulo": "art. 1",
+      "boe_id": "BOE-A-1989-14441",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-010",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Además del supuesto excepcional en que no pueda aportarse la documentación justificativa en el momento del reconocimiento de la obligación, la Ley General Presupuestaria permite expedir libramientos a justificar:",
+    "opciones": [
+      "Cuando los servicios y prestaciones hayan tenido o vayan a tener lugar en el extranjero",
+      "Para gastos periódicos o repetitivos de material no inventariable",
+      "Cuando el importe del gasto sea inferior a 600 euros",
+      "Cuando el acreedor sea una entidad del sector público estatal"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 79.1 LGP añade el supuesto de servicios y prestaciones en el extranjero, y el art. 79.2, los gastos en localidades sin dependencia del ministerio u organismo. Los gastos periódicos o repetitivos se atienden con anticipos de caja fija (art. 78).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.1",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-011",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Con carácter general, el plazo de rendición de las cuentas justificativas de las órdenes de pago a justificar es de:",
+    "opciones": [
+      "Seis meses",
+      "Doce meses",
+      "Tres meses",
+      "Dos meses"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 79.4 LGP fija tres meses, y seis para expropiaciones y pagos en el extranjero. Los dos meses son el plazo para aprobar o reparar la cuenta (art. 79.6).",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-012",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Según la Ley 47/2003, ¿qué pagos a justificar pueden rendir su cuenta en el plazo de seis meses sin necesidad de ampliación?",
+    "opciones": [
+      "Los de expropiaciones y los pagos en el extranjero",
+      "Los destinados a subvenciones y convenios",
+      "Los de indemnizaciones por razón del servicio y gastos de emergencia",
+      "Los derivados de contratos de obras y suministros"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 79.4 LGP exceptúa del plazo general de tres meses las cuentas de pagos de expropiaciones y pagos en el extranjero, que pueden rendirse en seis meses.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.4",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-013",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "La aprobación o reparo de la cuenta justificativa de un pago a justificar por la autoridad competente se llevará a cabo en el curso de:",
+    "opciones": [
+      "Los tres meses siguientes a la percepción de los fondos",
+      "Los dos meses siguientes a la fecha de aportación de los documentos justificativos",
+      "El mes siguiente a la aportación de los documentos justificativos",
+      "Los seis meses siguientes al cierre del ejercicio"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 79.6 LGP fija dos meses desde la aportación de los documentos justificativos.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.6",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-014",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "La cantidad no invertida de los libramientos a justificar en el ejercicio en que se aprobaron se justificará:",
+    "opciones": [
+      "Mediante un documento ADOK de signo negativo expedido por el servicio gestor",
+      "Con certificación del jefe de la unidad administrativa a la que esté adscrita la caja",
+      "Mediante carta de pago demostrativa de su reintegro al Tesoro Público",
+      "Mediante su incorporación al anticipo de caja fija del ejercicio siguiente"
+    ],
+    "correcta": 3,
+    "explicacion": "Lo establecen el art. 79.3 LGP y el art. 12.1 del Real Decreto 640/1987.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-015",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Con los fondos librados a justificar para gastos en el extranjero imputados a un presupuesto podrán atenderse gastos realizados en el ejercicio siguiente si, por considerarlo relevante para el interés general, lo acuerda:",
+    "opciones": [
+      "El Consejo de Ministros",
+      "El Ministro de Hacienda, previo informe de la Intervención General",
+      "El Ministro del departamento, a propuesta del órgano gestor",
+      "La Dirección General del Tesoro y Política Financiera"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 79.3 LGP limita los libramientos a justificar a obligaciones del ejercicio, salvo que el Consejo de Ministros acuerde lo contrario para los gastos en el extranjero.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 79.3",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a79"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-016",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "¿En cuál de los siguientes casos la falta de presentación de la cuenta justificativa de libramientos anteriores NO paraliza la emisión de nuevos libramientos a justificar a favor de la misma caja pagadora?",
+    "opciones": [
+      "Cuando se trate de pagos de expropiaciones",
+      "Cuando los fondos se libren para atender gastos de emergencia",
+      "Cuando los fondos se destinen a gastos en el extranjero",
+      "Cuando el importe del nuevo libramiento sea inferior a 5.000 euros"
+    ],
+    "correcta": 2,
+    "explicacion": "Como regla general, no pueden expedirse órdenes a justificar a favor de cajas que no hayan justificado en plazo (art. 1.3 del Real Decreto 640/1987). La regla 33.2 de la Instrucción de operatoria contable exceptúa los gastos de emergencia.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 33.2",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla33"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-017",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "En los ministerios con más de una caja pagadora de pagos a justificar, la misión de coordinarlas y de canalizar sus relaciones con la Dirección General del Tesoro y Política Financiera, la Intervención General y el Tribunal de Cuentas corresponde a una Unidad Central dependiente de:",
+    "opciones": [
+      "La Subsecretaría",
+      "La Intervención Delegada en el departamento",
+      "La Dirección General del Tesoro y Política Financiera",
+      "La Oficina Presupuestaria del departamento"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.3 del Real Decreto 640/1987 adscribe esa Unidad Central a la Subsecretaría o al centro que realice funciones similares en los organismos autónomos.",
+    "cita": {
+      "norma": "Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»",
+      "articulo": "art. 4.3",
+      "boe_id": "BOE-A-1987-12158",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12158#a4"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-018",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Una vez aprobadas las cuentas justificativas de los libramientos a justificar de un ministerio, la Unidad Central las enviará a:",
+    "opciones": [
+      "El Tribunal de Cuentas",
+      "La Intervención General de la Administración del Estado",
+      "La Dirección General del Tesoro y Política Financiera",
+      "La Intervención Delegada, para su fiscalización previa"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 12.5 del Real Decreto 640/1987, la Intervención Delegada examina antes las cuentas y las devuelve con su informe; la Unidad Central recaba su aprobación y, aprobadas, las envía al Tribunal de Cuentas.",
+    "cita": {
+      "norma": "Real Decreto 640/1987, de 8 de mayo, sobre pagos librados «a justificar»",
+      "articulo": "art. 12.4 y 12.5",
+      "boe_id": "BOE-A-1987-12158",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12158#a12"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-019",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Si el informe de la Intervención sobre la cuenta justificativa de un anticipo de caja fija pone de manifiesto defectos o anomalías, el órgano gestor realizará las alegaciones que estime oportunas y, en su caso, las subsanará en el plazo de:",
+    "opciones": [
+      "Un mes",
+      "Dos meses",
+      "Quince días",
+      "Diez días"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 7.4 del Real Decreto 725/1989 fija quince días, antes de remitir la cuenta al Tribunal de Cuentas.",
+    "cita": {
+      "norma": "Real Decreto 725/1989, de 16 de junio, sobre anticipos de Caja fija",
+      "articulo": "art. 7.4",
+      "boe_id": "BOE-A-1989-14441",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-14441#a7"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T56-020",
+    "bloque": "VI",
+    "tema": 56,
+    "enunciado": "Según la Instrucción de operatoria contable, lo que distingue a las transferencias con cargo al Presupuesto de Gastos del Estado de las subvenciones es que las transferencias son entregas dinerarias:",
+    "opciones": [
+      "No condicionadas, mientras que las subvenciones están afectadas a una finalidad específica",
+      "Sin contrapartida directa, a diferencia de las subvenciones, que la exigen",
+      "Que solo pueden efectuarse a favor de entidades públicas",
+      "Que se imputan en todo caso al capítulo de transferencias de capital"
+    ],
+    "correcta": 1,
+    "explicacion": "La regla 88 define las transferencias como entregas dinerarias no condicionadas, y la regla 82.1 configura las subvenciones como entregas afectadas a una finalidad específica. Ninguna de las dos tiene contrapartida directa y ambas pueden beneficiar a personas públicas o privadas.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "reglas 82.1 y 88",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla88"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-001",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Según la Ley General Presupuestaria, los derechos de la Hacienda Pública estatal se clasifican en:",
+    "opciones": [
+      "De naturaleza pública y de naturaleza privada",
+      "Tributarios y no tributarios",
+      "Ordinarios y extraordinarios",
+      "Presupuestarios y extrapresupuestarios"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 5.2 LGP los clasifica en derechos de naturaleza pública (tributos y demás derechos derivados del ejercicio de potestades administrativas) y de naturaleza privada.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 5.2",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a5"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-002",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "En la clasificación económica de los estados de ingresos de los Presupuestos Generales del Estado, ¿cuál de los siguientes es un ingreso de capital?",
+    "opciones": [
+      "Las tasas, precios públicos y otros ingresos",
+      "Los pasivos financieros",
+      "La enajenación de inversiones reales",
+      "Los ingresos patrimoniales"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 41.b) LGP sitúa en los ingresos de capital la enajenación de inversiones reales y las transferencias de capital; los ingresos patrimoniales y las tasas son ingresos corrientes y los pasivos financieros, operaciones financieras.",
+    "cita": {
+      "norma": "Ley 47/2003, de 26 de noviembre, General Presupuestaria",
+      "articulo": "art. 41.b)",
+      "boe_id": "BOE-A-2003-21614",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-21614#a41"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-003",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Según la Ley General Tributaria, el fin primordial de los tributos es:",
+    "opciones": [
+      "Obtener los ingresos necesarios para el sostenimiento de los gastos públicos",
+      "Servir como instrumento de la política económica general",
+      "Redistribuir la renta entre los distintos niveles de gobierno",
+      "Compensar el coste de los servicios prestados a los obligados tributarios"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.1 LGT señala como fin primordial obtener ingresos para el sostenimiento de los gastos públicos; los tributos «podrán servir», además, como instrumentos de política económica general.",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 2.1",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a2"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-004",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Los tributos, cualquiera que sea su denominación, se clasifican en:",
+    "opciones": [
+      "Impuestos directos, impuestos indirectos y tasas",
+      "Tasas, contribuciones especiales e impuestos",
+      "Impuestos, tasas y precios públicos",
+      "Impuestos, tasas, contribuciones especiales y prestaciones patrimoniales de carácter público"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.2 LGT clasifica los tributos en tasas, contribuciones especiales e impuestos. Los precios públicos no son tributos (art. 24 de la Ley 8/1989).",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 2.2",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a2"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-005",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "El tributo cuyo hecho imponible consiste en la obtención por el obligado tributario de un beneficio o de un aumento de valor de sus bienes como consecuencia de la realización de obras públicas o del establecimiento o ampliación de servicios públicos es:",
+    "opciones": [
+      "La contribución especial",
+      "La tasa",
+      "El impuesto",
+      "El precio público"
+    ],
+    "correcta": 1,
+    "explicacion": "Es la definición de contribución especial del art. 2.2.b) LGT.",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 2.2.b)",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-006",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Conforme a la Ley General Tributaria, las entidades de derecho público distintas de las comunidades autónomas y de las entidades locales podrán exigir tributos:",
+    "opciones": [
+      "En ningún caso, por corresponder la potestad tributaria a las Administraciones territoriales",
+      "Cuando lo autorice el Ministro de Hacienda mediante orden",
+      "Cuando una ley así lo determine",
+      "De acuerdo con la Constitución y las leyes, en todo caso"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 4.3 LGT lo condiciona a que una ley lo determine; la fórmula «de acuerdo con la Constitución y las leyes» es la del art. 4.2 para comunidades autónomas y entidades locales.",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 4.3",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a4"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-007",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Respecto de los tributos, la Ley de Presupuestos Generales del Estado:",
+    "opciones": [
+      "No puede crearlos, pero podrá modificarlos cuando una ley tributaria sustantiva así lo prevea",
+      "Puede crear tasas, pero no impuestos ni contribuciones especiales",
+      "Puede crearlos y modificarlos sin otra limitación que su carácter anual",
+      "No puede modificarlos en ningún caso, salvo la cuantía de los precios públicos"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 134.7 CE lo establece así. Una de esas habilitaciones es el art. 19.5 de la Ley 8/1989, que permite a las Leyes de Presupuestos modificar la cuantía de las tasas.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 134.7",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-008",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "¿Cuál de los siguientes es un principio de la aplicación del sistema tributario, y no de su ordenación, según la Ley General Tributaria?",
+    "opciones": [
+      "La no confiscatoriedad",
+      "La limitación de costes indirectos derivados del cumplimiento de obligaciones formales",
+      "La progresividad",
+      "La equitativa distribución de la carga tributaria"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.2 LGT basa la aplicación del sistema en la proporcionalidad, la eficacia y la limitación de costes indirectos; los otros tres son principios de ordenación (art. 3.1).",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 3",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-009",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "¿Cuál de las siguientes materias se regulará en todo caso por ley, según la Ley General Tributaria?",
+    "opciones": [
+      "La fijación del tipo de gravamen",
+      "La aprobación de los modelos de declaración y autoliquidación",
+      "Las disposiciones interpretativas o aclaratorias de las normas tributarias",
+      "La determinación de la estructura orgánica de la Agencia Estatal de Administración Tributaria"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 8.a) LGT incluye en la reserva de ley la fijación del tipo de gravamen. Las disposiciones interpretativas corresponden al Ministro y a determinados órganos de la Administración tributaria (art. 12.3).",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 8.a)",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a8"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-010",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Si en ellas no se dispone otra cosa, las normas tributarias entrarán en vigor:",
+    "opciones": [
+      "A los veinte días hábiles de su completa publicación",
+      "Al mes de su completa publicación",
+      "A los veinte días naturales de su completa publicación en el boletín oficial que corresponda",
+      "Al día siguiente de su publicación en el boletín oficial que corresponda"
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo dispone el art. 10.1 LGT, que añade que se aplicarán por plazo indefinido salvo que se fije un plazo determinado.",
+    "cita": {
+      "norma": "Ley 58/2003, de 17 de diciembre, General Tributaria",
+      "articulo": "art. 10.1",
+      "boe_id": "BOE-A-2003-23186",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186#a10"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-011",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Señale la afirmación correcta sobre los principales impuestos estatales:",
+    "opciones": [
+      "El Impuesto sobre el Valor Añadido es un tributo de naturaleza indirecta que recae sobre el consumo",
+      "El Impuesto sobre la Renta de las Personas Físicas es un tributo de carácter real y directo",
+      "El Impuesto sobre Sociedades es un tributo de carácter indirecto y naturaleza personal",
+      "El Impuesto sobre la Renta de las Personas Físicas está cedido totalmente a las comunidades autónomas"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo dice el art. 1 de la Ley 37/1992. El IRPF es personal y directo y está cedido parcialmente (arts. 1 y 3 de la Ley 35/2006), y el Impuesto sobre Sociedades es directo y personal (art. 1 de la Ley 27/2014).",
+    "cita": {
+      "norma": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido",
+      "articulo": "art. 1",
+      "boe_id": "BOE-A-1992-28740",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-012",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "¿Cuál de los siguientes impuestos municipales es de establecimiento potestativo para los ayuntamientos?",
+    "opciones": [
+      "El Impuesto sobre Actividades Económicas",
+      "El Impuesto sobre Construcciones, Instalaciones y Obras",
+      "El Impuesto sobre Bienes Inmuebles",
+      "El Impuesto sobre Vehículos de Tracción Mecánica"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 59 TRLRHL obliga a exigir el IBI, el IAE y el IVTM (apartado 1) y permite establecer el ICIO y el IIVTNU (apartado 2).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales",
+      "articulo": "art. 59",
+      "boe_id": "BOE-A-2004-4214",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a59"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-013",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Según la Ley Orgánica de Financiación de las Comunidades Autónomas, los tributos que establezcan las comunidades autónomas:",
+    "opciones": [
+      "No podrán recaer sobre hechos imponibles gravados por el Estado",
+      "Podrán recaer sobre hechos imponibles gravados por el Estado si lo autoriza el Consejo de Política Fiscal y Financiera",
+      "No podrán recaer, en ningún caso, sobre las materias que la legislación de régimen local reserve a las corporaciones locales",
+      "Solo podrán consistir en tasas y contribuciones especiales"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 6.Dos LOFCA lo prohíbe. El art. 6.Tres sí permite gravar las materias reservadas a las corporaciones locales, con medidas de compensación, aunque no los hechos imponibles ya gravados por tributos locales.",
+    "cita": {
+      "norma": "Ley Orgánica 8/1980, de 22 de septiembre, de Financiación de las Comunidades Autónomas",
+      "articulo": "art. 6",
+      "boe_id": "BOE-A-1980-21166",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-21166#asexto"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-014",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Un servicio prestado en régimen de Derecho público por un ministerio, que es de solicitud voluntaria por parte de los administrados y que también presta el sector privado, da lugar a la exigencia de:",
+    "opciones": [
+      "Una contribución especial",
+      "Un impuesto",
+      "Un precio público",
+      "Una tasa"
+    ],
+    "correcta": 3,
+    "explicacion": "Según el art. 24 de la Ley 8/1989, en ese caso la contraprestación es un precio público. Habría tasa si el servicio no fuera de solicitud o recepción voluntaria o no lo prestara el sector privado (art. 6).",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "arts. 6 y 24",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a24"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-015",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Según la Ley 8/1989, los precios públicos se determinarán a un nivel que cubra:",
+    "opciones": [
+      "Como mínimo, los costes económicos originados por la actividad o el servicio, o a un nivel equivalente a la utilidad derivada de ellos",
+      "Como máximo, el coste real o previsible del servicio o de la actividad",
+      "Exclusivamente los costes directos del servicio, sin incluir amortizaciones",
+      "El valor de mercado correspondiente a la utilidad derivada del dominio público"
+    ],
+    "correcta": 0,
+    "explicacion": "Es lo que dispone el art. 25.1. El límite máximo del coste real o previsible (art. 19.2) y la referencia al valor de mercado del dominio público (art. 19.1) son propios de las tasas.",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "art. 25.1",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a25"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-016",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "En el ámbito estatal, el establecimiento o modificación de la cuantía de los precios públicos se hará:",
+    "opciones": [
+      "Por real decreto acordado en Consejo de Ministros, a propuesta del Ministro de Hacienda",
+      "Por orden del departamento ministerial del que dependa el órgano que ha de percibirlos y a propuesta de este, o directamente por los organismos públicos, previa autorización de su departamento",
+      "Por ley, por tratarse de una prestación patrimonial de carácter público",
+      "Por resolución de la Agencia Estatal de Administración Tributaria"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo establece el art. 26.1 de la Ley 8/1989; toda propuesta debe ir acompañada de una memoria económico-financiera (art. 26.2).",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "art. 26.1",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a26"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-017",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "Cuando así lo autorice una ley, y con subordinación a los criterios o elementos de cuantificación que esta determine, podrán concretarse mediante norma reglamentaria:",
+    "opciones": [
+      "Las cuantías exigibles para cada tasa",
+      "El hecho imponible de cada tasa",
+      "Los sujetos pasivos de cada tasa",
+      "Las exenciones y bonificaciones de cada tasa"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 10 de la Ley 8/1989 reserva a la ley el establecimiento de las tasas y sus elementos esenciales, pero permite concretar por reglamento las cuantías cuando una ley lo autorice. Las exenciones y bonificaciones están reservadas a la ley (art. 8.d) LGT).",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "art. 10",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a10"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-018",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "La falta de la memoria económico-financiera en una propuesta de establecimiento de una nueva tasa o de modificación específica de su cuantía determinará:",
+    "opciones": [
+      "Una irregularidad no invalidante",
+      "La ineficacia de la tasa hasta que se apruebe la memoria",
+      "La nulidad de pleno derecho de las disposiciones reglamentarias que determinen las cuantías de las tasas",
+      "La anulabilidad de la disposición, que podrá convalidarse incorporando la memoria"
+    ],
+    "correcta": 3,
+    "explicacion": "Lo establece el art. 20.1, párrafo segundo, de la Ley 8/1989.",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "art. 20.1",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a20"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-019",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "En materia de tasas, la Ley 8/1989 no admite beneficio tributario alguno, salvo:",
+    "opciones": [
+      "A favor del Estado y de los demás entes públicos territoriales o institucionales, o como consecuencia de tratados o acuerdos internacionales",
+      "A favor de las entidades sin fines lucrativos inscritas en el registro correspondiente",
+      "Cuando lo acuerde el Ministro de Hacienda por razones de interés público",
+      "Cuando el sujeto pasivo practique la autoliquidación de la tasa"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dispone el art. 18, sin perjuicio de tener en cuenta la capacidad económica cuando lo permitan las características del tributo (art. 8).",
+    "cita": {
+      "norma": "Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos",
+      "articulo": "art. 18",
+      "boe_id": "BOE-A-1989-8508",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-8508#a18"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T57-020",
+    "bloque": "VI",
+    "tema": 57,
+    "enunciado": "¿Por cuál de los siguientes servicios pueden las entidades locales establecer una tasa?",
+    "opciones": [
+      "La limpieza de la vía pública",
+      "La recogida de residuos sólidos urbanos",
+      "El alumbrado de vías públicas",
+      "La protección civil"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 20.4.s) TRLRHL incluye la recogida de residuos sólidos urbanos entre los servicios que pueden gravarse con tasas. El art. 21.1 prohíbe exigir tasas por el alumbrado, la limpieza de la vía pública y la protección civil.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales",
+      "articulo": "arts. 20.4 y 21.1",
+      "boe_id": "BOE-A-2004-4214",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#a21"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-001",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, las retribuciones complementarias de los funcionarios son las que retribuyen:",
+    "opciones": [
+      "Exclusivamente los servicios extraordinarios prestados fuera de la jornada normal",
+      "La antigüedad y el grado personal consolidado",
+      "Las características de los puestos de trabajo, la carrera profesional o el desempeño, rendimiento o resultados alcanzados",
+      "La adscripción del cuerpo o escala a un Subgrupo o Grupo y la antigüedad en el mismo"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la definición del art. 22.3 TREBEP; la primera opción define las retribuciones básicas (art. 22.2). El capítulo de derechos retributivos del TREBEP surte efectos cuando se aprueben las leyes de función pública que lo desarrollen (disposición final cuarta).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 22.3",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-002",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según el artículo 23 del TREBEP, las retribuciones básicas, que se fijan en la Ley de Presupuestos Generales del Estado, están integradas única y exclusivamente por:",
+    "opciones": [
+      "El sueldo y los trienios",
+      "El sueldo y el complemento de destino",
+      "El sueldo, los trienios y el complemento específico",
+      "Los trienios y el complemento de carrera"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 23 TREBEP integra las retribuciones básicas única y exclusivamente por el sueldo y los trienios; el complemento de destino y el específico son retribuciones complementarias.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 23",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a23"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-003",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según el TREBEP, los trienios consisten en una cantidad:",
+    "opciones": [
+      "Igual para cada Subgrupo o Grupo de clasificación profesional, por cada tres años de servicio",
+      "Variable según el nivel del puesto de trabajo desempeñado, por cada tres años de servicio",
+      "Igual para todos los funcionarios, cualquiera que sea su Subgrupo, por cada tres años de servicio",
+      "Igual para cada Subgrupo o Grupo, por cada cinco años de servicio"
+    ],
+    "correcta": 0,
+    "explicacion": "Así se definen en el art. 23.b) TREBEP.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 23.b)",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a23"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-004",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según el TREBEP, cada paga extraordinaria comprende una mensualidad de retribuciones básicas y de la totalidad de las retribuciones complementarias, salvo las que retribuyen:",
+    "opciones": [
+      "La especial dificultad técnica, responsabilidad o dedicación del puesto",
+      "El interés, la iniciativa o el esfuerzo y el rendimiento o resultados obtenidos, y los servicios extraordinarios fuera de la jornada normal",
+      "La progresión alcanzada en la carrera administrativa y las condiciones del puesto",
+      "La antigüedad, que se abona en una paga independiente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 22.4 TREBEP excluye de las pagas extraordinarias las retribuciones de las letras c) y d) del art. 24, es decir, el rendimiento y los servicios extraordinarios.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "arts. 22.4 y 24",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-005",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Respecto de los trienios de los funcionarios interinos, el artículo 25.2 del TREBEP, que surte efectos desde su entrada en vigor, dispone que:",
+    "opciones": [
+      "Se reconocen los correspondientes a servicios prestados antes de la entrada en vigor del Estatuto, con efectos retributivos únicamente a partir de dicha entrada en vigor",
+      "No se les reconocen, porque los trienios son propios de los funcionarios de carrera",
+      "Se reconocen solo los correspondientes a servicios prestados después de la entrada en vigor del Estatuto",
+      "Se reconocen con efectos retributivos desde la fecha de prestación de los servicios, sin límite temporal"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 25.2 TREBEP, que la disposición final cuarta exceptúa del aplazamiento de efectos del capítulo de derechos retributivos.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 25.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a25"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-006",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "En la confección de nóminas de la Administración del Estado, la disminución de retribuciones por el ejercicio del derecho de huelga se considera:",
+    "opciones": [
+      "Una baja en nómina, justificada con la formalización del cese en el puesto de trabajo",
+      "Una sanción disciplinaria, que se justifica con su anotación en el Registro Central de Personal",
+      "Una disminución transitoria, justificada con certificación del órgano competente que determine el personal en huelga y la duración",
+      "Una disminución definitiva, justificada con el acuerdo de cambio de situación administrativa"
+    ],
+    "correcta": 3,
+    "explicacion": "El apartado 4.2.2.1 de la Orden de 30 de julio de 1992 la califica como disminución transitoria. Esa deducción no tiene carácter de sanción (art. 30.2 TREBEP).",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 4.2.2.1",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-007",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "En la Administración General del Estado, conforme al artículo 23.3.b) de la Ley 30/1984, que se mantiene en vigor transitoriamente hasta que se dicten las leyes de función pública que desarrollen el TREBEP, a cada puesto de trabajo:",
+    "opciones": [
+      "No podrá asignársele más de un complemento específico",
+      "Podrán asignársele dos complementos específicos cuando concurran peligrosidad y penosidad",
+      "Se le asignará necesariamente un complemento específico",
+      "Podrá asignársele más de un complemento específico si lo autoriza la Comisión Ejecutiva de la Comisión Interministerial de Retribuciones"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 23.3.b) de la Ley 30/1984 dispone que en ningún caso podrá asignarse más de un complemento específico a cada puesto. Ese artículo se mantiene en vigor transitoriamente por la disposición final cuarta.2 del TREBEP.",
+    "cita": {
+      "norma": "Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública",
+      "articulo": "art. 23.3.b)",
+      "boe_id": "BOE-A-1984-17387",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-008",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según la Orden de 30 de julio de 1992 sobre confección de nóminas, se considera alta en nómina:",
+    "opciones": [
+      "El aumento de las retribuciones de un perceptor respecto de las del mes anterior",
+      "La inclusión en la nómina de un perceptor que no figuraba en la del mes anterior",
+      "La exclusión de la nómina de un perceptor que figuraba en la del mes anterior",
+      "La inclusión en la nómina de un perceptor que no figuraba en la del mismo mes del ejercicio anterior"
+    ],
+    "correcta": 2,
+    "explicacion": "Es la definición del apartado 2 de la Orden; la exclusión es una baja (apartado 3) y el aumento, una modificación (apartado 4).",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 2",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-009",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Para justificar el alta en nómina de un funcionario de carrera de nuevo ingreso sin servicios previos en otros cuerpos o escalas, NO es necesario unir:",
+    "opciones": [
+      "La liquidación de trienios",
+      "La copia del título administrativo",
+      "El acuerdo de nombramiento para el puesto o la disposición del «Boletín Oficial del Estado» en la que figure",
+      "La formalización de la toma de posesión en el puesto de trabajo"
+    ],
+    "correcta": 1,
+    "explicacion": "El apartado 2.1 de la Orden exige el título administrativo, el nombramiento y la toma de posesión. La liquidación de trienios solo se añade cuando hay servicios previos en otros cuerpos o escalas (apartado 2.2).",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartados 2.1 y 2.2",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A2"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-010",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Cuando un funcionario de nuevo ingreso tiene servicios prestados en otros cuerpos o escalas, la liquidación de trienios que se une al alta en nómina la extiende:",
+    "opciones": [
+      "El órgano de gestión de personal del departamento al que esté adscrito el cuerpo o escala al que se haya accedido",
+      "La unidad de personal del departamento en el que se prestaron los servicios anteriores",
+      "El habilitado que confecciona la nómina",
+      "El Registro Central de Personal"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dispone el apartado 2.2 de la Orden; las unidades de personal donde se prestaron los servicios expiden las certificaciones en que se basa la liquidación.",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 2.2",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A2"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-011",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "La baja en nómina de un funcionario por jubilación se justifica uniendo:",
+    "opciones": [
+      "El acuerdo de cese en el puesto de trabajo y su formalización",
+      "La anotación de la sanción disciplinaria y la formalización del cese",
+      "El acuerdo de jubilación y la formalización del cese",
+      "El acuerdo de cambio de situación administrativa y la formalización del cese"
+    ],
+    "correcta": 3,
+    "explicacion": "El apartado 3.3 de la Orden exige el acuerdo de jubilación (modelo F.15R) y la formalización del cese (modelo F.4R). Las demás opciones corresponden al pase a otra situación, al fallecimiento o renuncia y a la separación del servicio (apartados 3.2 y 3.4).",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 3.3",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A3"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-012",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Según la Orden de 30 de julio de 1992, ¿cuál de las siguientes constituye un aumento definitivo en nómina?",
+    "opciones": [
+      "El abono de la paga extraordinaria",
+      "El reconocimiento de un trienio por cómputo ordinario",
+      "La asignación del complemento de productividad a tanto alzado y por una sola vez",
+      "El abono de atrasos devengados en periodos anteriores"
+    ],
+    "correcta": 2,
+    "explicacion": "El reconocimiento de trienios es un aumento definitivo de carácter personal (apartado 4.1.1.3.a). La productividad a tanto alzado, las pagas extraordinarias y los atrasos son aumentos transitorios (apartado 4.1.2).",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 4.1",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-013",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "En la nómina, el importe líquido de cada perceptor es la cantidad resultante de:",
+    "opciones": [
+      "Restar al importe íntegro la suma de las deducciones formalizables, que son aquellas cuyo ingreso se realiza en formalización en el Tesoro Público",
+      "Restar al importe íntegro la suma de todas las deducciones, formalizables o no",
+      "Restar al importe neto la suma de las deducciones no formalizables",
+      "Sumar los importes de todas las retribuciones, antes de deducciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Según los apartados 5.1.5 y 5.1.8 de la Orden, el líquido es el íntegro menos las deducciones formalizables, y el neto es el líquido menos las no formalizables.",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartados 5.1.5 y 5.1.8",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A5"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-014",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "A efectos de los estados justificativos, los perceptores incluidos en las nóminas distintas de la ordinaria que se confeccionen durante el mes (numeradas a partir del 02) se consideran:",
+    "opciones": [
+      "Altas en nómina",
+      "Modificaciones transitorias",
+      "Modificaciones definitivas",
+      "Bajas en nómina"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo dispone el apartado 5.5 de la Orden: la nómina ordinaria lleva el número 01 y los perceptores de las restantes nóminas del mes se consideran altas.",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 5.5",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A5"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-015",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Las nóminas ordinarias de cada mes se cierran el día ___ de dicho mes, y los habilitados deben presentar los documentos OK o ADOK, junto con los resúmenes de nómina, en la oficina de contabilidad antes del día ___ de cada mes:",
+    "opciones": [
+      "1 y 5",
+      "10 y 15",
+      "5 y 7",
+      "7 y 10"
+    ],
+    "correcta": 3,
+    "explicacion": "El cierre el día 5 lo fija el apartado 6 de la Orden de 30 de julio de 1992, y la presentación antes del día 7, la regla 69.2 de la Instrucción de operatoria contable.",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 6",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A6"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-016",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Cuando los derechos económicos de un funcionario deban liquidarse por días, como en el mes de toma de posesión del primer destino, el importe diario de cada concepto retributivo es:",
+    "opciones": [
+      "El importe mensual dividido entre los días naturales del mes de que se trate",
+      "La 1/30 parte del importe mensual",
+      "La 1/365 parte del importe anual",
+      "El importe mensual dividido entre los días hábiles del mes"
+    ],
+    "correcta": 2,
+    "explicacion": "El apartado 8 de la Orden de 30 de julio de 1992 fija el importe diario en un treintavo del mensual; la liquidación por días en el mes de toma de posesión del primer destino la prevé el art. 34.a) de la Ley 33/1987.",
+    "cita": {
+      "norma": "Orden de 30 de julio de 1992 sobre instrucciones para la confección de nóminas",
+      "articulo": "apartado 8",
+      "boe_id": "BOE-A-1992-19493",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-19493#A8"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-017",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Las retribuciones de los funcionarios del Estado que se devengan con carácter fijo y periodicidad mensual se liquidan por días en determinados meses. ¿En cuál de los siguientes casos se percibe, sin embargo, la mensualidad completa?",
+    "opciones": [
+      "En el mes en que se cesa en el servicio activo por jubilación",
+      "En el mes de toma de posesión del primer destino en un cuerpo o escala",
+      "En el mes de reingreso al servicio activo",
+      "En el mes de iniciación de una licencia sin derecho a retribución"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 34 de la Ley 33/1987 manda liquidar por días el mes de cese en el servicio activo, salvo que el cese se deba a fallecimiento, jubilación o retiro. Ese artículo es un precepto de vigencia indefinida y sigue en vigor.",
+    "cita": {
+      "norma": "Ley 33/1987, de 23 de diciembre, de Presupuestos Generales del Estado para 1988",
+      "articulo": "art. 34",
+      "boe_id": "BOE-A-1987-28404",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28404#a3-6"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-018",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Las pagas extraordinarias de los funcionarios del Estado se devengarán, con carácter general:",
+    "opciones": [
+      "El primer día hábil de los meses de junio y diciembre, con referencia a la situación y derechos del funcionario en dichas fechas",
+      "El último día hábil de los meses de junio y diciembre, con referencia a los seis meses anteriores",
+      "El día 1 de julio y el día 1 de enero, salvo cese en el servicio activo",
+      "Por sextas partes en cada uno de los seis meses anteriores a junio y diciembre"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo establece el art. 33 de la Ley 33/1987, que reduce proporcionalmente la paga cuando no se han prestado servicios durante todos los seis meses anteriores.",
+    "cita": {
+      "norma": "Ley 33/1987, de 23 de diciembre, de Presupuestos Generales del Estado para 1988",
+      "articulo": "art. 33",
+      "boe_id": "BOE-A-1987-28404",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-28404#a3-5"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-019",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Al inicio del ejercicio, el servicio gestor formula un documento AD por el importe que se prevé gastar en retribuciones de personal de carácter fijo y vencimiento periódico. Esa estimación podrá efectuarse a partir de las cantidades incluidas en la nómina de:",
+    "opciones": [
+      "Junio del ejercicio anterior",
+      "Enero del propio ejercicio",
+      "Diciembre del ejercicio anterior",
+      "La media mensual del ejercicio anterior"
+    ],
+    "correcta": 2,
+    "explicacion": "La regla 67.1 de la Instrucción de operatoria contable remite a la nómina de enero. Diciembre del ejercicio anterior es la referencia para las cuotas sociales a cargo de la Administración (regla 70.2).",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 67.1",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla67"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T58-020",
+    "bloque": "VI",
+    "tema": 58,
+    "enunciado": "Si las órdenes de pago de nóminas tramitadas en las Delegaciones de Economía y Hacienda no se reciben con la antelación debida, los Delegados pueden ordenar pagos no presupuestarios por el importe líquido. Cuando se reciben las órdenes de pago, esos anticipos de retribuciones se cancelan:",
+    "opciones": [
+      "Mediante un documento RC de signo negativo",
+      "Mediante descuento en la nómina del mes siguiente",
+      "Mediante el pago en formalización de las órdenes de pago",
+      "Mediante reintegro del habilitado, justificado con carta de pago"
+    ],
+    "correcta": 3,
+    "explicacion": "La regla 69.5 de la Instrucción de operatoria contable prevé cancelar estos anticipos mediante el pago en formalización de las órdenes de pago.",
+    "cita": {
+      "norma": "Orden de 1 de febrero de 1996 por la que se aprueba la Instrucción de operatoria contable a seguir en la ejecución del gasto del Estado",
+      "articulo": "regla 69.5",
+      "boe_id": "BOE-A-1996-2627",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1996-2627#regla69"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "T48-001",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "A efectos del Estatuto Básico del Empleado Público, el derecho a participar, a través de las organizaciones sindicales, en los órganos de control y seguimiento de las entidades u organismos que legalmente se determine se denomina:",
+  "opciones": [
+   "Participación institucional",
+   "Libertad sindical",
+   "Representación",
+   "Negociación colectiva"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 31.4 define así la participación institucional; la representación (art. 31.3) es la facultad de elegir representantes y constituir órganos unitarios, y la negociación colectiva (art. 31.2) el derecho a negociar las condiciones de trabajo.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 31.4",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a31"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-002",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "¿Cuál de los siguientes principios NO figura expresamente entre aquellos a los que el TREBEP sujeta la negociación colectiva de condiciones de trabajo de los funcionarios públicos?",
+  "opciones": [
+   "Estabilidad presupuestaria",
+   "Publicidad y transparencia",
+   "Cobertura presupuestaria",
+   "Buena fe negocial"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 33.1 enumera los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia; la estabilidad presupuestaria no aparece en esa relación.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 33.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a33"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-003",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Además de las organizaciones sindicales más representativas a nivel estatal y de comunidad autónoma, ¿qué sindicatos están legitimados para estar presentes en las Mesas de Negociación de los funcionarios?",
+  "opciones": [
+   "Los que hayan obtenido el 5 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal del ámbito de la Mesa",
+   "Los que acrediten como afiliados, al menos, al 10 por 100 de los funcionarios incluidos en el ámbito de la Mesa",
+   "Los que hayan obtenido al menos el 15 por 100 de los representantes en las elecciones para Delegados y Juntas de Personal del ámbito de la Mesa",
+   "Los que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal del ámbito de la Mesa"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 33.1, párrafo segundo, legitima a los sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal en las unidades electorales del ámbito de constitución de la Mesa; el 15 por 100 es el umbral autonómico de mayor representatividad del art. 7.1 de la LOLS.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 33.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a33"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-004",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Según la Ley Orgánica de Libertad Sindical, tienen la consideración de sindicatos más representativos a nivel de comunidad autónoma, por su propia audiencia, los sindicatos de dicho ámbito que obtengan en él:",
+  "opciones": [
+   "Al menos el 10 por 100 de los representantes, con un mínimo de 1.500 y sin estar federados o confederados con organizaciones de ámbito estatal",
+   "Al menos el 15 por 100 de los representantes, con un mínimo de 1.500 y sin estar federados o confederados con organizaciones de ámbito estatal",
+   "Al menos el 15 por 100 de los representantes, con un mínimo de 1.500, aunque estén confederados con una organización de ámbito estatal",
+   "Al menos el 15 por 100 de los representantes, con un mínimo de 1.000 y sin estar federados o confederados con organizaciones de ámbito estatal"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 7.1.a) de la LOLS exige el 15 por 100, un mínimo de 1.500 representantes y no estar federado o confederado con organizaciones de ámbito estatal; el 10 por 100 es el umbral estatal del art. 6.2.a).",
+  "cita": {
+   "norma": "Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical",
+   "articulo": "art. 7.1",
+   "boe_id": "BOE-A-1985-16660",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-16660#aseptimo"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-005",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Si la Administración y la mayoría de la representación sindical no fijan de común acuerdo la fecha de apertura del proceso de negociación en una Mesa, este se iniciará, salvo que existan causas legales o pactadas que lo impidan:",
+  "opciones": [
+   "En el plazo máximo de un mes desde que cualquiera de las organizaciones sindicales presentes lo solicite",
+   "En el plazo máximo de dos meses desde que lo acuerde el órgano de gobierno de la Administración correspondiente",
+   "En el plazo máximo de un mes desde que la mayoría de una de las partes legitimadas lo promueva",
+   "En el plazo máximo de quince días desde que la mayoría de una de las partes legitimadas lo promueva"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 34.6 TREBEP dispone que, a falta de acuerdo, el proceso se iniciará en el plazo máximo de un mes desde que la mayoría de una de las partes legitimadas lo promueva, salvo causas legales o pactadas que lo impidan.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 34.6",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a34"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-006",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "En relación con la constitución y composición de las Mesas de Negociación, señale la afirmación correcta:",
+  "opciones": [
+   "Quedan válidamente constituidas cuando las organizaciones sindicales representen, como mínimo, dos tercios de los miembros de los órganos unitarios de representación del ámbito",
+   "Los asesores de las partes negociadoras intervienen en las deliberaciones con voz y voto",
+   "Las variaciones de la representatividad sindical se acreditan cada cuatro años, coincidiendo con el mandato de los órganos de representación",
+   "Ninguna de las partes puede superar el número de quince miembros"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 35.4 fija en quince el máximo de miembros por parte; los asesores tienen voz pero no voto (art. 35.3), las variaciones de representatividad se acreditan cada dos años (art. 35.2) y basta la mayoría absoluta de los miembros de los órganos unitarios (art. 35.1).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 35",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a35"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-007",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "¿Qué materia señala el TREBEP como específicamente objeto de negociación en la Mesa General de Negociación de las Administraciones Públicas?",
+  "opciones": [
+   "La determinación de las condiciones de trabajo del personal directivo de las Administraciones Públicas",
+   "Las decisiones de las Administraciones Públicas que afecten a sus potestades de organización",
+   "La regulación y determinación concreta de los sistemas, órganos y procedimientos de acceso al empleo público",
+   "El incremento global de las retribuciones del personal al servicio de las Administraciones Públicas que corresponda incluir en el Proyecto de Ley de Presupuestos Generales del Estado"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 36.2, párrafo segundo, atribuye específicamente a esa Mesa la negociación del incremento global de las retribuciones que deba incluirse en el Proyecto de Ley de Presupuestos; las otras tres materias están excluidas de la obligatoriedad de la negociación por el art. 37.2.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 36.2",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a36"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-008",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "¿Cuál de las siguientes materias es objeto de negociación, en su ámbito respectivo, según el Estatuto Básico del Empleado Público?",
+  "opciones": [
+   "Los poderes de dirección y control propios de la relación jerárquica",
+   "La determinación de las condiciones de trabajo del personal directivo de las Administraciones Públicas",
+   "Los criterios generales para determinar las prestaciones sociales y las pensiones de clases pasivas",
+   "La regulación del ejercicio de los derechos de los ciudadanos y de los usuarios de los servicios públicos"
+  ],
+  "correcta": 2,
+  "explicacion": "Los criterios generales sobre prestaciones sociales y pensiones de clases pasivas figuran en el art. 37.1.g); las demás opciones están excluidas de la obligatoriedad de la negociación por el art. 37.2.d), b) y c).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 37",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a37"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-009",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Los Acuerdos que los representantes de las Administraciones Públicas concierten en las Mesas de Negociación sobre materias competencia de los órganos de gobierno:",
+  "opciones": [
+   "Solo son válidos si los ratifica la Comisión Paritaria de seguimiento",
+   "Tienen eficacia directa en todo caso, aunque versen sobre materias reservadas a la ley",
+   "Requieren, para su validez y eficacia, la aprobación expresa y formal por esos órganos",
+   "Se aplican directamente al personal del ámbito correspondiente desde su firma, como los Pactos"
+  ],
+  "correcta": 2,
+  "explicacion": "Según el art. 38.3, los Acuerdos necesitan la aprobación expresa y formal de los órganos de gobierno y carecen de eficacia directa en materias con reserva de ley; la aplicación directa es propia de los Pactos (art. 38.2), y las Comisiones Paritarias solo hacen el seguimiento (art. 38.5).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 38.3",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a38"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-010",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Cuando, excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno suspendan el cumplimiento de Pactos y Acuerdos ya firmados, deberán:",
+  "opciones": [
+   "Iniciar la renegociación de las materias afectadas en el plazo de un mes",
+   "Obtener previamente la conformidad de la Comisión Paritaria de seguimiento del Pacto o Acuerdo",
+   "Recabar con carácter previo el dictamen del Consejo de Estado",
+   "Informar a las organizaciones sindicales de las causas de la suspensión o modificación"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 38.10 (y, para los convenios del personal laboral, el art. 32.2) solo exige informar a las organizaciones sindicales de las causas; la renegociación en un mes del art. 38.3 se refiere a la falta de ratificación de un Acuerdo, no a su suspensión.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 38.10",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a38"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-011",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "En una unidad electoral con 40 funcionarios, la representación de estos corresponderá a:",
+  "opciones": [
+   "Una Junta de Personal de cinco miembros",
+   "Tres Delegados de Personal, que la ejercerán conjunta y mancomunadamente",
+   "Dos Delegados de Personal, que la ejercerán conjunta y mancomunadamente",
+   "Un Delegado de Personal"
+  ],
+  "correcta": 1,
+  "explicacion": "Por el art. 39.2, entre 6 y 49 funcionarios la representación corresponde a Delegados de Personal: uno hasta 30 funcionarios y tres de 31 a 49; las Juntas de Personal exigen un censo mínimo de 50 (art. 39.3).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 39.2",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a39"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-012",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "En una unidad electoral de 300 funcionarios, ¿cuántos miembros tendrá la Junta de Personal y qué crédito de horas mensuales retribuidas corresponderá a cada uno de ellos?",
+  "opciones": [
+   "13 miembros y 20 horas",
+   "9 miembros y 30 horas",
+   "17 miembros y 35 horas",
+   "13 miembros y 30 horas"
+  ],
+  "correcta": 3,
+  "explicacion": "La escala del art. 39.5 asigna 13 representantes de 251 a 500 funcionarios, y la del art. 41.1.d) da 30 horas mensuales en ese mismo tramo.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "arts. 39.5 y 41.1.d)",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a39"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-013",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Entre las garantías de los miembros de las Juntas de Personal y de los Delegados de Personal figura la de no ser trasladados ni sancionados por causas relacionadas con el ejercicio de su mandato representativo:",
+  "opciones": [
+   "Durante su vigencia ni en el año siguiente a su extinción, salvo que esta se produzca por revocación o dimisión",
+   "Solo durante la vigencia del mandato, salvo que la sanción derive de una falta muy grave",
+   "Durante su vigencia ni en los dos años siguientes a su extinción, cualquiera que sea la causa de esta",
+   "Durante su vigencia ni en el año siguiente a su extinción, cualquiera que sea la causa de esta"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 41.1.e) extiende la garantía a la vigencia del mandato y al año siguiente a su extinción, exceptuando la extinción por revocación o dimisión.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 41.1.e)",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a41"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-014",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Si al término del mandato de cuatro años de los miembros de una Junta de Personal no se han promovido nuevas elecciones:",
+  "opciones": [
+   "El mandato se prorroga por un máximo de un año, transcurrido el cual se extingue",
+   "El mandato se entiende prorrogado, pero los representantes con mandato prorrogado no se contabilizan para determinar la capacidad representativa de los sindicatos",
+   "El mandato se extingue y la Administración debe convocar elecciones en el plazo de un mes",
+   "El mandato se entiende prorrogado y los representantes se siguen contabilizando, con carácter general, a efectos de la capacidad representativa de los sindicatos"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 42 fija un mandato de cuatro años con posible reelección y lo entiende prorrogado si no se promueven elecciones, sin que los representantes con mandato prorrogado cuenten para la capacidad representativa de los sindicatos.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 42",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a42"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-015",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Conforme a los criterios generales del procedimiento electoral de los órganos de representación de los funcionarios:",
+  "opciones": [
+   "Las Juntas de Personal se eligen mediante listas cerradas y sistema proporcional corregido, y los Delegados de Personal mediante listas abiertas y sistema mayoritario",
+   "Las Juntas de Personal se eligen mediante listas abiertas y sistema mayoritario, y los Delegados de Personal mediante listas cerradas y sistema proporcional corregido",
+   "Tanto las Juntas como los Delegados de Personal se eligen mediante listas cerradas y sistema proporcional corregido",
+   "Tanto las Juntas como los Delegados de Personal se eligen mediante listas abiertas y sistema mayoritario"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 44.d) TREBEP establece listas cerradas y sistema proporcional corregido para las Juntas de Personal, y listas abiertas y sistema mayoritario para los Delegados de Personal.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 44.d)",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a44"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-016",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Además de las organizaciones sindicales, los Delegados de Personal, las Juntas de Personal y los Comités de Empresa, están legitimados para convocar una reunión los empleados públicos de la Administración respectiva en número no inferior al:",
+  "opciones": [
+   "50 por 100 del colectivo convocado",
+   "40 por 100 del colectivo convocado",
+   "33 por 100 del colectivo convocado",
+   "30 por 100 del colectivo convocado"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 46.1.d) TREBEP exige un número no inferior al 40 por 100 del colectivo convocado; además, las reuniones en el centro de trabajo se autorizan fuera de las horas de trabajo, salvo acuerdo (art. 46.2).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 46.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a46"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-017",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "La deducción de haberes que se practica a quienes ejercitan el derecho de huelga, respecto del tiempo en que han permanecido en esa situación:",
+  "opciones": [
+   "Tiene carácter de sanción disciplinaria leve",
+   "No tiene carácter de sanción, pero se computa a efectos de reducir sus prestaciones sociales",
+   "No tiene carácter de sanción ni afecta al régimen respectivo de sus prestaciones sociales",
+   "Solo procede si la huelga ha sido declarada ilegal"
+  ],
+  "correcta": 2,
+  "explicacion": "Según el art. 30.2 TREBEP, quienes ejerciten el derecho de huelga no devengan ni perciben las retribuciones de ese tiempo, sin que la deducción tenga carácter de sanción ni afecte a sus prestaciones sociales.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 30.2",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a30"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-018",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Para el personal funcionario, el incumplimiento de la obligación de atender los servicios esenciales en caso de huelga constituye:",
+  "opciones": [
+   "Una falta muy grave",
+   "Una falta grave",
+   "Una conducta que no es falta disciplinaria y solo da lugar a la deducción proporcional de haberes",
+   "Una falta leve"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 95.2.m) TREBEP la tipifica como falta muy grave, igual que los actos encaminados a coartar el libre ejercicio del derecho de huelga (art. 95.2.l).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 95.2.m)",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a95"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-019",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Cuando la huelga afecte a empresas encargadas de cualquier clase de servicios públicos, el preaviso del comienzo de la huelga al empresario y a la autoridad laboral habrá de ser, al menos, de:",
+  "opciones": [
+   "Quince días naturales",
+   "Diez días naturales",
+   "Cinco días naturales",
+   "Diez días hábiles"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 4 del Real Decreto-ley 17/1977 eleva el preaviso a diez días naturales en los servicios públicos, frente a los cinco días naturales que exige con carácter general su art. 3.3.",
+  "cita": {
+   "norma": "Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo",
+   "articulo": "arts. 3.3 y 4",
+   "boe_id": "BOE-A-1977-6061",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-6061#acuatro"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T48-020",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Según el Real Decreto-ley 17/1977, sobre relaciones de trabajo, la composición del comité de huelga no podrá exceder de:",
+  "opciones": [
+   "Quince personas",
+   "Nueve personas",
+   "Doce personas",
+   "Cinco personas"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 5, párrafo segundo, del Real Decreto-ley 17/1977 limita a doce personas la composición del comité de huelga.",
+  "cita": {
+   "norma": "Real Decreto-ley 17/1977, de 4 de marzo, sobre relaciones de trabajo",
+   "articulo": "art. 5",
+   "boe_id": "BOE-A-1977-6061",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-6061#acinco"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-001",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "El Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado queda integrado por los siguientes mecanismos de cobertura:",
+  "opciones": [
+   "El Régimen General de la Seguridad Social y el Régimen del Mutualismo Administrativo",
+   "El Régimen de Clases Pasivas del Estado y el Régimen del Mutualismo Administrativo",
+   "El Régimen del Mutualismo Administrativo y los planes de pensiones de empleo de la Administración",
+   "El Régimen de Clases Pasivas del Estado y la asistencia social del Sistema Nacional de Salud"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 2.1 de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado integra el régimen especial por el Régimen de Clases Pasivas del Estado y el Régimen del Mutualismo Administrativo.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 2.1",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a2"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-002",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Los funcionarios de carrera de la Administración Civil del Estado que hayan ingresado a partir del 1 de enero de 2011 quedan integrados en el Régimen General de la Seguridad Social:",
+  "opciones": [
+   "Solo si no optan, en el plazo de un mes desde la toma de posesión, por el Régimen de Clases Pasivas",
+   "A los exclusivos efectos de pensiones",
+   "A los exclusivos efectos de la incapacidad temporal",
+   "A todos los efectos, incluida la asistencia sanitaria"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 2.2 los integra en el Régimen General a los exclusivos efectos de pensiones, de acuerdo con el art. 20.1 del Real Decreto-ley 13/2010; el resto de la protección sigue siendo la del mutualismo administrativo.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 2.2",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a2"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-003",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "¿Cuál de los siguientes colectivos está incluido obligatoriamente en el campo de aplicación del Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado?",
+  "opciones": [
+   "Los funcionarios de organismos autónomos",
+   "El personal de administración y servicios propio de las universidades",
+   "Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado",
+   "Los funcionarios de la Administración de la Seguridad Social"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 3.1.b) incluye a los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado; los otros tres colectivos están excluidos expresamente por el art. 3.2.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 3",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a3"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-004",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "El funcionario de carrera de la Administración Civil del Estado que accede por promoción interna a una Escala de un Organismo Autónomo y desea mantener su condición de mutualista de MUFACE debe ejercitar esa opción:",
+  "opciones": [
+   "En cualquier momento mientras permanezca en la nueva Escala",
+   "Por una sola vez, en el plazo de un mes desde la toma de posesión en la nueva Escala",
+   "Por una sola vez, en el plazo de quince días desde la toma de posesión en la nueva Escala",
+   "Por una sola vez, en el plazo de quince días desde la publicación de su nombramiento"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 7.3 lo incluye obligatoriamente en el Régimen General, pero le permite mantener la condición de mutualista optando por una sola vez en el plazo de quince días desde la toma de posesión; ese mantenimiento no supone su inclusión en Clases Pasivas.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 7.3",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a7"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-005",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "La cotización a MUFACE es obligatoria para todos los mutualistas, con excepción de:",
+  "opciones": [
+   "Los mutualistas en situación de suspensión provisional o firme de funciones",
+   "Los mutualistas en situación de servicios especiales o de expectativa de destino",
+   "Los mutualistas voluntarios que mantengan facultativamente su situación de alta",
+   "Los jubilados y quienes estén en excedencia voluntaria para atender al cuidado de hijos o familiares"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 10.1 solo exceptúa a los jubilados y a quienes estén en excedencia voluntaria para el cuidado de hijos o familiares; los mutualistas voluntarios abonan a su cargo las cuotas del funcionario y del Estado (arts. 8.2 y 10.5).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 10.1",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a10"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-006",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "La cuota mensual de cotización al mutualismo administrativo se obtiene dividiendo la cantidad anual resultante de aplicar el tipo a la base de cotización entre:",
+  "opciones": [
+   "Catorce, y se abona doblemente en los meses de junio y diciembre",
+   "Catorce, y se abona doblemente en los meses de julio y diciembre",
+   "Doce, y se abona en un único pago mensual sin incremento en las pagas extraordinarias",
+   "Doce, y se abona doblemente en los meses de junio y diciembre"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 10.4 dispone que la cuota mensual se obtiene dividiendo por catorce y se abona doblemente en junio y diciembre; la base es el haber regulador y el tipo lo fija la Ley de Presupuestos (arts. 10.2 y 10.3).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 10.4",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a10"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-007",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "¿Cuál de las siguientes prestaciones NO forma parte de las que el mutualismo administrativo reconoce a los mutualistas o a sus beneficiarios?",
+  "opciones": [
+   "Las prestaciones para la remuneración de la persona encargada de la asistencia del gran inválido",
+   "Las prestaciones recuperadoras por incapacidad permanente total, absoluta y gran invalidez",
+   "Las ayudas económicas en los casos de parto múltiple",
+   "La pensión de viudedad"
+  ],
+  "correcta": 3,
+  "explicacion": "Las tres últimas figuran en el art. 12.1 de la Ley de Seguridad Social de los Funcionarios Civiles; la pensión de viudedad es una prestación del Régimen de Clases Pasivas (art. 18.2 del texto refundido de Ley de Clases Pasivas).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 12.1",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a12"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-008",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "MUFACE no facilita a su cargo asistencia sanitaria a familiares de los mutualistas que no tengan reconocida la condición de beneficiarios, salvo al recién nacido cuya madre sea mutualista o beneficiaria y en los supuestos de adopción o acogimiento, durante:",
+  "opciones": [
+   "Los tres primeros meses desde el parto o desde la decisión o resolución de acogimiento o adopción",
+   "Los primeros quince días desde el parto o desde la decisión o resolución de acogimiento o adopción",
+   "El primer mes desde el parto o desde la decisión o resolución de acogimiento o adopción",
+   "Los primeros diez días desde el parto o desde la decisión o resolución de acogimiento o adopción"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 15.3 limita esa excepción a los primeros quince días desde el parto, desde la decisión administrativa o judicial de acogimiento o desde la resolución judicial que constituya la adopción.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 15.3",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a15"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-009",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Un funcionario mutualista de MUFACE se encuentra en situación de incapacidad temporal por enfermedad común. ¿Desde cuándo percibe el subsidio por incapacidad temporal a cargo de la Mutualidad?",
+  "opciones": [
+   "Desde el segundo mes de licencia",
+   "Desde el cuarto día de licencia",
+   "Desde el cuarto mes de licencia",
+   "Desde el primer día de licencia"
+  ],
+  "correcta": 2,
+  "explicacion": "Según el art. 21.1, durante los tres primeros meses el mutualista percibe la totalidad de sus retribuciones a cargo de los órganos de personal; desde el cuarto mes percibe las retribuciones básicas, la prestación por hijo a cargo, en su caso, y el subsidio de MUFACE.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 21.1",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a21"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-010",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "La cuantía del subsidio por incapacidad temporal a cargo de MUFACE, fija e invariable mientras dure la incapacidad, será la mayor de estas dos cantidades:",
+  "opciones": [
+   "El 100 por ciento de las retribuciones básicas o el 75 por ciento de las retribuciones complementarias, ambas del tercer mes de licencia",
+   "El 80 por ciento de las retribuciones básicas o el 75 por ciento de las retribuciones complementarias, ambas del primer mes de licencia",
+   "El 80 por ciento de las retribuciones básicas, incrementadas en la sexta parte de una paga extraordinaria, o el 75 por ciento de las retribuciones complementarias, ambas del tercer mes de licencia",
+   "El 75 por ciento de las retribuciones básicas, incrementadas en la sexta parte de una paga extraordinaria, o el 80 por ciento de las retribuciones complementarias, ambas del tercer mes de licencia"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 21.1.b) fija la mayor de dos cantidades: el 80 por ciento de las retribuciones básicas (sueldo, trienios y grado) incrementadas en la sexta parte de una paga extraordinaria y el 75 por ciento de las complementarias, ambas referidas al tercer mes de licencia.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 21.1.b)",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a21"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-011",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "En el mutualismo administrativo de los funcionarios civiles del Estado, la situación de riesgo durante la lactancia natural protege a las funcionarias con hijos menores de:",
+  "opciones": [
+   "Nueve meses, y el subsidio de MUFACE equivale al 100 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia",
+   "Doce meses, y el subsidio de MUFACE equivale al 80 por ciento de las retribuciones básicas del tercer mes de licencia",
+   "Nueve meses, y el subsidio de MUFACE equivale al 75 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia",
+   "Doce meses, y el subsidio de MUFACE equivale al 100 por ciento de las retribuciones complementarias devengadas en el tercer mes de licencia"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 22 se refiere a hijos menores de 9 meses, asimila la situación a la incapacidad temporal derivada de enfermedad profesional y fija el subsidio en el 100 por ciento de las retribuciones complementarias del tercer mes de licencia.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 22",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a22"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-012",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "En el Régimen especial de los funcionarios civiles del Estado, la incapacidad permanente que inhabilita por completo al funcionario para toda profesión u oficio se denomina:",
+  "opciones": [
+   "Incapacidad permanente total para la función habitual",
+   "Gran invalidez",
+   "Incapacidad permanente parcial para la función habitual",
+   "Incapacidad permanente absoluta para todo trabajo"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 23.2.c) define así la incapacidad permanente absoluta; la total inhabilita para todas o las fundamentales funciones del Cuerpo, Escala o plaza, y la gran invalidez exige además la necesidad de asistencia de otra persona.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 23.2",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a23"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-013",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "La gran invalidez de un funcionario mutualista de MUFACE origina su jubilación y le da derecho a una cantidad mensual, destinada a remunerar a la persona encargada de su asistencia, equivalente al:",
+  "opciones": [
+   "50 por 100 de la pensión de jubilación que le corresponda con arreglo al Régimen de Clases Pasivas",
+   "25 por 100 de la pensión de jubilación que le corresponda con arreglo al Régimen de Clases Pasivas",
+   "100 por 100 de la pensión de jubilación que le corresponda con arreglo al Régimen de Clases Pasivas",
+   "50 por 100 de las retribuciones complementarias devengadas en el último mes de servicio activo"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 26 de la Ley de Seguridad Social de los Funcionarios Civiles fija esa cantidad en el 50 por 100 de la pensión de jubilación de Clases Pasivas, prestación incluida en el art. 12.1.d).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 4/2000, de 23 de junio, por el que se aprueba el texto refundido de la Ley sobre Seguridad Social de los Funcionarios Civiles del Estado",
+   "articulo": "art. 26",
+   "boe_id": "BOE-A-2000-12140",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-12140#a26"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-014",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Cuando las lesiones causadas por enfermedad profesional o en acto de servicio sean constitutivas de una incapacidad permanente parcial para la función habitual, el mutualista tiene derecho a una indemnización, por una sola vez, equivalente a:",
+  "opciones": [
+   "12 mensualidades de la base de cotización al mutualismo administrativo",
+   "24 mensualidades de la base de cotización al mutualismo administrativo",
+   "24 mensualidades de las retribuciones complementarias del tercer mes de licencia",
+   "La cantidad que resulte del baremo del Régimen General de la Seguridad Social, en todo caso"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 110.b) del Reglamento General del Mutualismo Administrativo fija 24 mensualidades de la base de cotización; el baremo del Régimen General (art. 110.a) solo se aplica a lesiones que no constituyen incapacidad permanente en ninguno de sus grados.",
+  "cita": {
+   "norma": "Real Decreto 375/2003, de 28 de marzo, por el que se aprueba el Reglamento General del Mutualismo Administrativo",
+   "articulo": "art. 110",
+   "boe_id": "BOE-A-2003-7527",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-7527#a1-22"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-015",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Las prestaciones del Régimen de Clases Pasivas que causa el personal incluido en el título I del texto refundido son:",
+  "opciones": [
+   "Económicas y asistenciales, incluida la asistencia sanitaria a los pensionistas y a sus familiares",
+   "De carácter económico, de pago periódico o de pago único, como el subsidio por defunción y la ayuda de sepelio",
+   "De carácter económico y pago periódico, con excepción de la pensión en favor de los padres, que es de pago único",
+   "Exclusivamente de carácter económico y pago periódico: pensiones de jubilación o retiro, de viudedad, de orfandad y en favor de los padres"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 18.2 del texto refundido de Ley de Clases Pasivas las configura como exclusivamente económicas y de pago periódico; el subsidio por defunción y la ayuda de sepelio son prestaciones de MUFACE (arts. 133 y 134 del Reglamento General del Mutualismo Administrativo).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "art. 18.2",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a18"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-016",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Las pensiones de Clases Pasivas cuyo hecho causante se produce por razón de lesión, muerte o desaparición en acto de servicio o como consecuencia del mismo son pensiones:",
+  "opciones": [
+   "Excepcionales",
+   "Extraordinarias",
+   "Ordinarias",
+   "Especiales"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 19.1 distingue las pensiones ordinarias de las extraordinarias, que son las causadas en acto de servicio o como consecuencia de él; las excepcionales (art. 19.2) son las que reconoce una ley en favor de una persona determinada.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "art. 19",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a19"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-017",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "En el Régimen de Clases Pasivas, la jubilación voluntaria se declara a instancia de parte, salvo que una ley disponga su anticipación, siempre que el interesado tenga cumplidos:",
+  "opciones": [
+   "Sesenta años de edad y treinta años de servicios efectivos al Estado",
+   "Sesenta y cinco años de edad y treinta años de servicios efectivos al Estado",
+   "Sesenta y un años de edad y treinta y cinco años de servicios efectivos al Estado",
+   "Sesenta años de edad y quince años de servicios efectivos al Estado"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 28.2.b) exige sesenta años de edad y treinta de servicios efectivos; los quince años son el periodo de carencia que el art. 29 exige para causar pensión ordinaria de jubilación.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "arts. 28.2.b) y 29",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a28"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-018",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Un funcionario cumple la edad de jubilación forzosa con trece años de servicios efectivos al Estado reconocidos. Según el texto refundido de Ley de Clases Pasivas:",
+  "opciones": [
+   "Debe ser jubilado forzosamente y causará pensión ordinaria proporcional a los años de servicio efectivamente prestados",
+   "Puede solicitar prórroga en el servicio activo hasta completar treinta años de servicios efectivos al Estado",
+   "No puede solicitar prórroga, porque esta solo procede si tiene reconocidos al menos catorce años de servicios",
+   "Puede solicitar prórroga en el servicio activo solo por el tiempo que le falte para completar los quince años de carencia"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 28.2.a) permite la prórroga a quien, al cumplir la edad de jubilación forzosa, tenga doce años de servicios y no haya completado los quince del art. 29, limitada al periodo que le falte para cubrir esa carencia.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "arts. 28.2.a) y 29",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a28"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-019",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "¿A quién corresponde reconocer los derechos pasivos y conceder las prestaciones de Clases Pasivas causadas por el personal del art. 3.1 del texto refundido, y qué efecto tiene la falta de resolución expresa en plazo?",
+  "opciones": [
+   "Al Instituto Nacional de la Seguridad Social; la petición se entiende desestimada",
+   "A la Tesorería General de la Seguridad Social; la petición se entiende estimada",
+   "Al Instituto Nacional de la Seguridad Social; la petición se entiende estimada",
+   "A la Mutualidad General de Funcionarios Civiles del Estado; la petición se entiende desestimada"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 11.1 atribuye el reconocimiento al Instituto Nacional de la Seguridad Social y dispone que, vencido el plazo máximo sin resolución expresa, la petición se entiende desestimada por silencio; a la Tesorería General le corresponden la ordenación del pago y el pago material (art. 12.3).",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "art. 11.1",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a11"
+  },
+  "tipo": "organo",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T49-020",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Para causar pensión de viudedad de Clases Pasivas cuando el fallecimiento derive de una enfermedad común no sobrevenida tras el vínculo conyugal, si no existen hijos comunes ni convivencia previa como pareja de hecho, se requiere que el matrimonio se haya celebrado con una antelación mínima a la fecha del fallecimiento de:",
+  "opciones": [
+   "Cinco años",
+   "Dos años",
+   "Un año",
+   "Seis meses"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 38.1 exige un año de antelación; si no se cumple, el cónyuge tiene derecho a una prestación temporal de igual cuantía que la pensión durante dos años.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de Ley de Clases Pasivas del Estado",
+   "articulo": "art. 38.1",
+   "boe_id": "BOE-A-1987-12636",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-12636#a38"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-001",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Con carácter básico, el Estatuto Básico del Empleado Público establece que en las ofertas de empleo público se reservará para personas con discapacidad un cupo de las vacantes no inferior al:",
+  "opciones": [
+   "Cinco por ciento",
+   "Dos por ciento",
+   "Diez por ciento",
+   "Siete por ciento"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 59.1 TREBEP fija un cupo no inferior al siete por ciento; el diez por ciento es el mínimo que el Real Decreto-ley 6/2023 (art. 108.4) establece para la Administración del Estado.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 59.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-002",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "La reserva mínima del siete por ciento de las vacantes para personas con discapacidad prevista en el TREBEP se realizará de manera que:",
+  "opciones": [
+   "Al menos el dos por ciento de las plazas ofertadas lo sea para personas con un grado de discapacidad igual o superior al 65 por ciento",
+   "Al menos el dos por ciento de las plazas ofertadas lo sea para personas que acrediten discapacidad intelectual",
+   "Al menos el uno por ciento de las plazas ofertadas lo sea para personas que acrediten discapacidad intelectual",
+   "Como máximo el dos por ciento de las plazas ofertadas lo sea para personas que acrediten discapacidad intelectual"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 59.1, párrafo segundo, reserva al menos el dos por ciento de las plazas ofertadas a personas con discapacidad intelectual y el resto a personas con cualquier otro tipo de discapacidad.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 59.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-003",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "La reserva de plazas para personas con discapacidad en las ofertas de empleo público persigue, según el TREBEP, que progresivamente se alcance:",
+  "opciones": [
+   "El dos por ciento de los efectivos totales en cada Administración Pública",
+   "El cinco por ciento de los efectivos totales del conjunto de las Administraciones Públicas",
+   "El siete por ciento de los efectivos totales en cada Administración Pública",
+   "El dos por ciento de los efectivos de cada cuerpo, escala o categoría"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 59.1 TREBEP vincula la reserva al objetivo de alcanzar progresivamente el dos por ciento de los efectivos totales en cada Administración Pública.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+   "articulo": "art. 59.1",
+   "boe_id": "BOE-A-2015-11719",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a59"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-004",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "En la oferta de empleo público de la Administración del Estado, el Real Decreto-ley 6/2023 reserva para personas con discapacidad un porcentaje de las plazas convocadas no inferior al:",
+  "opciones": [
+   "Cinco por ciento",
+   "Siete por ciento",
+   "Treinta por ciento",
+   "Diez por ciento"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 108.4 del Real Decreto-ley 6/2023 fija para la Administración del Estado una reserva no inferior al diez por ciento, superior al mínimo básico del siete por ciento del art. 59.1 TREBEP; el treinta por ciento es el mínimo de plazas de acceso libre para promoción interna (art. 108.3).",
+  "cita": {
+   "norma": "Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo",
+   "articulo": "art. 108.4",
+   "boe_id": "BOE-A-2023-25758",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-005",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "En la Administración del Estado, la reserva de plazas para personas con discapacidad en la oferta de empleo público:",
+  "opciones": [
+   "Se calcula sobre el total de plazas de la oferta y puede concentrarse en las convocatorias de cuerpos, escalas o categorías que mejor se adapten",
+   "Debe aplicarse en cada una de las convocatorias de la oferta en el mismo porcentaje, sin que quepa concentrarla en unas convocatorias concretas",
+   "Se calcula únicamente sobre las plazas de acceso libre, excluidas en todo caso las de promoción interna",
+   "Solo puede concentrarse en convocatorias en turno independiente para personas con discapacidad intelectual"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 108.4, párrafo tercero, del Real Decreto-ley 6/2023 dispone que la reserva se hace sobre el total de plazas de la oferta y permite concentrarla en las convocatorias de cuerpos, escalas o categorías que se adapten mejor a las capacidades y competencias de estas personas.",
+  "cita": {
+   "norma": "Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo",
+   "articulo": "art. 108.4",
+   "boe_id": "BOE-A-2023-25758",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-20"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-006",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "En la Administración del Estado, el acceso a las plazas reservadas a personas con discapacidad intelectual se lleva a cabo:",
+  "opciones": [
+   "Dentro de las convocatorias ordinarias, en un cupo de reserva diferenciado",
+   "Mediante concurso de méritos, sin fase de oposición",
+   "Mediante la convocatoria de pruebas selectivas específicas e independientes",
+   "Dentro de las convocatorias ordinarias, con adaptación de tiempos y medios"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 113.3 del Real Decreto-ley 6/2023 exige pruebas selectivas específicas e independientes para las plazas reservadas a personas con discapacidad intelectual con un grado igual o superior al treinta y tres por cien.",
+  "cita": {
+   "norma": "Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo",
+   "articulo": "art. 113.3",
+   "boe_id": "BOE-A-2023-25758",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#a1-25"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-007",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Además de las personas definidas en el art. 4.1, tienen la consideración de personas con discapacidad, a los efectos del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aquellas a quienes se haya reconocido un grado de discapacidad igual o superior al:",
+  "opciones": [
+   "25 por ciento",
+   "45 por ciento",
+   "65 por ciento",
+   "33 por ciento"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 4.2, párrafo primero, fija el umbral en el 33 por ciento; a esa definición remite el art. 59.1 TREBEP para la reserva de plazas.",
+  "cita": {
+   "norma": "Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social",
+   "articulo": "art. 4.2",
+   "boe_id": "BOE-A-2013-12632",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12632#a4"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-008",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "La valoración, realización y financiación de las adaptaciones necesarias del puesto de trabajo para la incorporación de un empleado con discapacidad corresponden, sin perjuicio de las subvenciones u otras ayudas aplicables:",
+  "opciones": [
+   "Al departamento competente en materia de función pública, con cargo a sus créditos",
+   "Al órgano de selección del proceso del que proceda el empleado",
+   "Al órgano convocante del proceso selectivo, con cargo a sus créditos",
+   "Al ministerio u organismo al que esté adscrito el puesto de trabajo"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 10.2 del Real Decreto 2271/2004 atribuye la valoración, la realización y la financiación de las adaptaciones al ministerio u organismo al que esté adscrito el puesto.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 10.2",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a10"
+  },
+  "tipo": "organo",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-009",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Un aspirante que se presentó por el cupo de reserva de personas con discapacidad supera los ejercicios pero no obtiene plaza, y su puntuación es superior a la de otros aspirantes del sistema de acceso general. Según el Real Decreto 2271/2004:",
+  "opciones": [
+   "Solo podrá ser incluido en el sistema general si renuncia expresamente al cupo de reserva",
+   "Quedará en una lista de reserva para las plazas del cupo de la siguiente oferta",
+   "Será incluido por su orden de puntuación en el sistema de acceso general",
+   "Obtendrá plaza en el sistema general con preferencia sobre todos los aspirantes de ese sistema"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 3.2, párrafo primero, del Real Decreto 2271/2004 lo incluye por su orden de puntuación en el sistema de acceso general, para avanzar en la igualdad de oportunidades.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 3.2",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a3"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-010",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Al finalizar un proceso selectivo de una convocatoria ordinaria con plazas reservadas para personas con discapacidad:",
+  "opciones": [
+   "Se elaboran dos relaciones separadas, y la del cupo de reserva tiene preferencia en la petición de destinos",
+   "Se elabora una relación única de aprobados ordenada por la puntuación total, con independencia del turno",
+   "Se elabora una relación única en la que figuran en primer lugar, en todo caso, los aspirantes del cupo de reserva",
+   "La relación de aprobados del cupo de reserva se publica aparte y es la que determina sus destinos"
+  ],
+  "correcta": 1,
+  "explicacion": "Según el art. 3.3, durante el proceso los dos turnos tienen tratamiento diferenciado, pero al final se elabora una relación única ordenada por la puntuación total, que es la que determina la petición y adjudicación de destinos, salvo lo previsto en el art. 9.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 3.3",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a3"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-011",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Las plazas incluidas en convocatorias independientes para personas con discapacidad, no supeditadas a las ordinarias:",
+  "opciones": [
+   "Se computan en el cupo de promoción interna de la oferta de empleo público",
+   "Se computan, en todo caso, en el cupo reservado en la oferta de empleo público",
+   "Se suman al cupo reservado en la oferta de empleo público, sin computarse en él",
+   "Solo se computan en el cupo reservado si llegan a cubrirse"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 4 del Real Decreto 2271/2004 dispone que esas plazas se computan, en todo caso, en el cupo reservado, y que las pruebas tienen el mismo contenido y grado de exigencia que las ordinarias, sin perjuicio de las adaptaciones.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 4",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a4"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-012",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Según el Real Decreto 2271/2004, las plazas reservadas a personas con discapacidad en una convocatoria de promoción interna que queden desiertas:",
+  "opciones": [
+   "Se acumulan al cupo de reserva de la oferta de empleo público siguiente",
+   "Se acumulan a las plazas libres de la misma convocatoria",
+   "Se acumulan a las del turno ordinario de promoción interna",
+   "Quedan desiertas sin acumularse a ningún otro turno"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 5.2 acumula las plazas desiertas al turno ordinario de promoción interna; la acumulación a las plazas libres es la regla de las convocatorias de personal temporal (art. 6.1).",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "arts. 5.2 y 6.1",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a5"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-013",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "La reserva de plazas para personas con discapacidad en las convocatorias para la cobertura de plazas por personal temporal es obligatoria cuando la convocatoria:",
+  "opciones": [
+   "Incluya fase de oposición y se convoquen 10 plazas o más en un mismo ámbito de participación",
+   "Se refiera a plazas de duración superior a seis meses, cualquiera que sea su número",
+   "Convoque 20 plazas o más en un mismo ámbito, aunque el sistema sea el concurso",
+   "Incluya fase de oposición y se convoquen 20 plazas o más en un mismo ámbito de participación"
+  ],
+  "correcta": 3,
+  "explicacion": "El art. 6.1 del Real Decreto 2271/2004 exige ambos requisitos: fase de oposición y 20 plazas o más en un mismo ámbito; las plazas del cupo que queden vacantes se acumulan a las libres.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 6.1",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a6"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-014",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "En las pruebas selectivas, la adaptación de tiempos y medios solicitada por un aspirante con discapacidad:",
+  "opciones": [
+   "Solo se otorga cuando la discapacidad guarde relación directa con la prueba a realizar",
+   "Solo puede concederse a quienes participen por el cupo de reserva de personas con discapacidad",
+   "Se otorga de forma automática si el grado de discapacidad es igual o superior al 65 por ciento",
+   "Se otorga de forma automática a todo aspirante que acredite un grado de discapacidad igual o superior al 33 por ciento"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 8.5 del Real Decreto 2271/2004 dispone que la adaptación no se otorga de forma automática, sino solo cuando la discapacidad guarde relación directa con la prueba; el art. 8.2 de la Orden PJC/804/2025 reitera ese criterio.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 8.5",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a8"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-015",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Una aspirante que no cuenta con reconocimiento oficial del grado de discapacidad, pero acredita formalmente su situación de necesidad de apoyo por un medio admitido en Derecho, puede solicitar en las pruebas selectivas del personal civil de la Administración del Estado:",
+  "opciones": [
+   "Solo adaptaciones de medios y otros ajustes razonables",
+   "Adaptaciones de medios y de tiempos en las mismas condiciones que quien tenga reconocido el 33 por ciento",
+   "Ninguna adaptación, porque se exige el reconocimiento oficial del grado de discapacidad",
+   "Solo adaptaciones de tiempos"
+  ],
+  "correcta": 0,
+  "explicacion": "El art. 4.2 de la Orden PJC/804/2025 permite a estas personas solicitar solo las adaptaciones de medios y otros ajustes razonables; las de tiempo se reservan a quienes tengan reconocido un grado igual o superior al 33 por ciento (art. 4.1 y anexo I).",
+  "cita": {
+   "norma": "Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos y la realización de otros ajustes razonables en los procesos selectivos para el acceso al empleo público de personas con discapacidad",
+   "articulo": "art. 4.2",
+   "boe_id": "BOE-A-2025-15426",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15426#a4"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-016",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Los criterios generales de adaptación de tiempos de la Orden PJC/804/2025 se han establecido tomando como referencia una prueba teórica tipo test de una duración de:",
+  "opciones": [
+   "Sesenta minutos, y para otras duraciones el tiempo se aplica proporcionalmente",
+   "Ciento veinte minutos, y para otras duraciones el tiempo se aplica proporcionalmente",
+   "Sesenta minutos, y no se aplican a pruebas de distinta duración",
+   "Noventa minutos, y para otras duraciones el tiempo se aplica proporcionalmente"
+  ],
+  "correcta": 0,
+  "explicacion": "El apartado 4 del anexo I toma como referencia una prueba tipo test de sesenta minutos y ordena aplicar proporcionalmente el tiempo cuando la naturaleza o la duración de la prueba sean distintas.",
+  "cita": {
+   "norma": "Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos y la realización de otros ajustes razonables en los procesos selectivos para el acceso al empleo público de personas con discapacidad",
+   "articulo": "anexo I",
+   "boe_id": "BOE-A-2025-15426",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15426#ai"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-017",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Quienes ingresen por una convocatoria ordinaria con plazas reservadas para personas con discapacidad pueden solicitar la alteración del orden de prelación para la elección de plazas por motivos de dependencia personal, dificultades de desplazamiento u otros análogos. ¿Quién decide y con qué alcance?",
+  "opciones": [
+   "El órgano convocante, que debe situar al solicitante en el primer lugar de la relación",
+   "El órgano de selección, que puede situar al solicitante en el primer lugar de la relación",
+   "El órgano convocante, limitándose a la mínima modificación del orden que resulte necesaria",
+   "La unidad de inclusión del personal con discapacidad del departamento, sin límite en la modificación"
+  ],
+  "correcta": 2,
+  "explicacion": "El art. 9 del Real Decreto 2271/2004 atribuye la decisión al órgano convocante, cuando esté debidamente justificada, y la limita a la mínima modificación del orden de prelación necesaria.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 9",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a9"
+  },
+  "tipo": "organo",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-018",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Cuando un empleado público con discapacidad solicita adaptaciones para participar en un curso de formación del sector público estatal, la Administración solo puede denegarlas:",
+  "opciones": [
+   "Cuando la petición no se haya formulado con un mes de antelación al inicio del curso",
+   "Cuando supongan una carga desproporcionada",
+   "Cuando el curso no esté destinado únicamente a personas con discapacidad",
+   "Cuando el grado de discapacidad sea inferior al 65 por ciento"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 11.2 del Real Decreto 2271/2004 exige formular la petición en la solicitud de participación y solo permite denegar la adaptación cuando suponga una carga desproporcionada.",
+  "cita": {
+   "norma": "Real Decreto 2271/2004, de 3 de diciembre, por el que se regula el acceso al empleo público y la provisión de puestos de trabajo de las personas con discapacidad",
+   "articulo": "art. 11.2",
+   "boe_id": "BOE-A-2004-21221",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21221#a11"
+  },
+  "tipo": "literal",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-019",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Las personas con discapacidad tienen derecho a portar y usar en las pruebas selectivas los productos de apoyo, órtesis y prótesis que utilicen habitualmente. Si la persona no cuenta con un informe oficial que acredite esa necesidad, el órgano de selección puede solicitarle la acreditación en un plazo:",
+  "opciones": [
+   "No inferior a quince días hábiles",
+   "No inferior a diez días hábiles",
+   "No inferior a cinco días hábiles",
+   "No superior a diez días naturales"
+  ],
+  "correcta": 1,
+  "explicacion": "El art. 6 de la Orden PJC/804/2025, que desarrolla el art. 113.4 del Real Decreto-ley 6/2023, permite al órgano de selección solicitar esa acreditación en un plazo no inferior a diez días hábiles.",
+  "cita": {
+   "norma": "Orden PJC/804/2025, de 23 de julio, por la que se establecen criterios generales para la adaptación de medios y tiempos y la realización de otros ajustes razonables en los procesos selectivos para el acceso al empleo público de personas con discapacidad",
+   "articulo": "art. 6",
+   "boe_id": "BOE-A-2025-15426",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-15426#a6"
+  },
+  "tipo": "plazo_cifra",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "T50-020",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Las unidades de inclusión del personal con discapacidad que se constituyen en cada departamento ministerial quedan adscritas:",
+  "opciones": [
+   "A la Secretaría de Estado de Función Pública",
+   "A la Dirección General de la Función Pública de cada departamento",
+   "A la Subsecretaría, a través de un órgano directivo dependiente",
+   "Al órgano de selección de cada proceso selectivo"
+  ],
+  "correcta": 2,
+  "explicacion": "La disposición adicional decimoquinta del Real Decreto-ley 6/2023 las integra en la estructura de cada ministerio, adscritas a la Subsecretaría a través de alguno de sus órganos directivos dependientes.",
+  "cita": {
+   "norma": "Real Decreto-ley 6/2023, de 19 de diciembre, por el que se aprueban medidas urgentes para la ejecución del Plan de Recuperación, Transformación y Resiliencia en materia de servicio público de justicia, función pública, régimen local y mecenazgo",
+   "articulo": "disposición adicional decimoquinta",
+   "boe_id": "BOE-A-2023-25758",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-25758#da-15"
+  },
+  "tipo": "organo",
+  "origen": "propia",
+  "estado": "piloto_sin_calibrar",
+  "fecha_verificacion": "2026-11-29"
+ }
+]
