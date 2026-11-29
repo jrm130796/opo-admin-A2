@@ -1,0 +1,6962 @@
+[
+ {
+  "id": "S01-001",
+  "bloque": "I",
+  "tema": 1,
+  "enunciado": "Pregunta sintética 1 del tema 1",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S01-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S01-002",
+  "bloque": "I",
+  "tema": 1,
+  "enunciado": "Pregunta sintética 2 del tema 1",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S01-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S01-003",
+  "bloque": "I",
+  "tema": 1,
+  "enunciado": "Pregunta sintética 3 del tema 1",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S01-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S01-004",
+  "bloque": "I",
+  "tema": 1,
+  "enunciado": "Pregunta sintética 4 del tema 1",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S01-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S01-005",
+  "bloque": "I",
+  "tema": 1,
+  "enunciado": "Pregunta sintética 5 del tema 1",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S01-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S02-001",
+  "bloque": "I",
+  "tema": 2,
+  "enunciado": "Pregunta sintética 1 del tema 2",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S02-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S02-002",
+  "bloque": "I",
+  "tema": 2,
+  "enunciado": "Pregunta sintética 2 del tema 2",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S02-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S02-003",
+  "bloque": "I",
+  "tema": 2,
+  "enunciado": "Pregunta sintética 3 del tema 2",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S02-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S02-004",
+  "bloque": "I",
+  "tema": 2,
+  "enunciado": "Pregunta sintética 4 del tema 2",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S02-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S02-005",
+  "bloque": "I",
+  "tema": 2,
+  "enunciado": "Pregunta sintética 5 del tema 2",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S02-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S03-001",
+  "bloque": "I",
+  "tema": 3,
+  "enunciado": "Pregunta sintética 1 del tema 3",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S03-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S03-002",
+  "bloque": "I",
+  "tema": 3,
+  "enunciado": "Pregunta sintética 2 del tema 3",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S03-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S03-003",
+  "bloque": "I",
+  "tema": 3,
+  "enunciado": "Pregunta sintética 3 del tema 3",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S03-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S03-004",
+  "bloque": "I",
+  "tema": 3,
+  "enunciado": "Pregunta sintética 4 del tema 3",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S03-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S03-005",
+  "bloque": "I",
+  "tema": 3,
+  "enunciado": "Pregunta sintética 5 del tema 3",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S03-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S04-001",
+  "bloque": "I",
+  "tema": 4,
+  "enunciado": "Pregunta sintética 1 del tema 4",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S04-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S04-002",
+  "bloque": "I",
+  "tema": 4,
+  "enunciado": "Pregunta sintética 2 del tema 4",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S04-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S04-003",
+  "bloque": "I",
+  "tema": 4,
+  "enunciado": "Pregunta sintética 3 del tema 4",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S04-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S04-004",
+  "bloque": "I",
+  "tema": 4,
+  "enunciado": "Pregunta sintética 4 del tema 4",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S04-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S04-005",
+  "bloque": "I",
+  "tema": 4,
+  "enunciado": "Pregunta sintética 5 del tema 4",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S04-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S05-001",
+  "bloque": "I",
+  "tema": 5,
+  "enunciado": "Pregunta sintética 1 del tema 5",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S05-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S05-002",
+  "bloque": "I",
+  "tema": 5,
+  "enunciado": "Pregunta sintética 2 del tema 5",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S05-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S05-003",
+  "bloque": "I",
+  "tema": 5,
+  "enunciado": "Pregunta sintética 3 del tema 5",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S05-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S05-004",
+  "bloque": "I",
+  "tema": 5,
+  "enunciado": "Pregunta sintética 4 del tema 5",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S05-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S05-005",
+  "bloque": "I",
+  "tema": 5,
+  "enunciado": "Pregunta sintética 5 del tema 5",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S05-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S06-001",
+  "bloque": "I",
+  "tema": 6,
+  "enunciado": "Pregunta sintética 1 del tema 6",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S06-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S06-002",
+  "bloque": "I",
+  "tema": 6,
+  "enunciado": "Pregunta sintética 2 del tema 6",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S06-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S06-003",
+  "bloque": "I",
+  "tema": 6,
+  "enunciado": "Pregunta sintética 3 del tema 6",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S06-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S06-004",
+  "bloque": "I",
+  "tema": 6,
+  "enunciado": "Pregunta sintética 4 del tema 6",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S06-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S06-005",
+  "bloque": "I",
+  "tema": 6,
+  "enunciado": "Pregunta sintética 5 del tema 6",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S06-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S07-001",
+  "bloque": "I",
+  "tema": 7,
+  "enunciado": "Pregunta sintética 1 del tema 7",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S07-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S07-002",
+  "bloque": "I",
+  "tema": 7,
+  "enunciado": "Pregunta sintética 2 del tema 7",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S07-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S07-003",
+  "bloque": "I",
+  "tema": 7,
+  "enunciado": "Pregunta sintética 3 del tema 7",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S07-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S07-004",
+  "bloque": "I",
+  "tema": 7,
+  "enunciado": "Pregunta sintética 4 del tema 7",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S07-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S07-005",
+  "bloque": "I",
+  "tema": 7,
+  "enunciado": "Pregunta sintética 5 del tema 7",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S07-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S08-001",
+  "bloque": "I",
+  "tema": 8,
+  "enunciado": "Pregunta sintética 1 del tema 8",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S08-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S08-002",
+  "bloque": "I",
+  "tema": 8,
+  "enunciado": "Pregunta sintética 2 del tema 8",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S08-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S08-003",
+  "bloque": "I",
+  "tema": 8,
+  "enunciado": "Pregunta sintética 3 del tema 8",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S08-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S08-004",
+  "bloque": "I",
+  "tema": 8,
+  "enunciado": "Pregunta sintética 4 del tema 8",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S08-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S08-005",
+  "bloque": "I",
+  "tema": 8,
+  "enunciado": "Pregunta sintética 5 del tema 8",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S08-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S09-001",
+  "bloque": "I",
+  "tema": 9,
+  "enunciado": "Pregunta sintética 1 del tema 9",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S09-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S09-002",
+  "bloque": "I",
+  "tema": 9,
+  "enunciado": "Pregunta sintética 2 del tema 9",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S09-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S09-003",
+  "bloque": "I",
+  "tema": 9,
+  "enunciado": "Pregunta sintética 3 del tema 9",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S09-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S09-004",
+  "bloque": "I",
+  "tema": 9,
+  "enunciado": "Pregunta sintética 4 del tema 9",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S09-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S09-005",
+  "bloque": "I",
+  "tema": 9,
+  "enunciado": "Pregunta sintética 5 del tema 9",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S09-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S10-001",
+  "bloque": "I",
+  "tema": 10,
+  "enunciado": "Pregunta sintética 1 del tema 10",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S10-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S10-002",
+  "bloque": "I",
+  "tema": 10,
+  "enunciado": "Pregunta sintética 2 del tema 10",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S10-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S10-003",
+  "bloque": "I",
+  "tema": 10,
+  "enunciado": "Pregunta sintética 3 del tema 10",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S10-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S10-004",
+  "bloque": "I",
+  "tema": 10,
+  "enunciado": "Pregunta sintética 4 del tema 10",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S10-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S10-005",
+  "bloque": "I",
+  "tema": 10,
+  "enunciado": "Pregunta sintética 5 del tema 10",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S10-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S11-001",
+  "bloque": "I",
+  "tema": 11,
+  "enunciado": "Pregunta sintética 1 del tema 11",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S11-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S11-002",
+  "bloque": "I",
+  "tema": 11,
+  "enunciado": "Pregunta sintética 2 del tema 11",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S11-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S11-003",
+  "bloque": "I",
+  "tema": 11,
+  "enunciado": "Pregunta sintética 3 del tema 11",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S11-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S11-004",
+  "bloque": "I",
+  "tema": 11,
+  "enunciado": "Pregunta sintética 4 del tema 11",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S11-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S11-005",
+  "bloque": "I",
+  "tema": 11,
+  "enunciado": "Pregunta sintética 5 del tema 11",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S11-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S12-001",
+  "bloque": "II",
+  "tema": 12,
+  "enunciado": "Pregunta sintética 1 del tema 12",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S12-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S12-002",
+  "bloque": "II",
+  "tema": 12,
+  "enunciado": "Pregunta sintética 2 del tema 12",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S12-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S12-003",
+  "bloque": "II",
+  "tema": 12,
+  "enunciado": "Pregunta sintética 3 del tema 12",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S12-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S12-004",
+  "bloque": "II",
+  "tema": 12,
+  "enunciado": "Pregunta sintética 4 del tema 12",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S12-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S12-005",
+  "bloque": "II",
+  "tema": 12,
+  "enunciado": "Pregunta sintética 5 del tema 12",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S12-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S13-001",
+  "bloque": "II",
+  "tema": 13,
+  "enunciado": "Pregunta sintética 1 del tema 13",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S13-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S13-002",
+  "bloque": "II",
+  "tema": 13,
+  "enunciado": "Pregunta sintética 2 del tema 13",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S13-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S13-003",
+  "bloque": "II",
+  "tema": 13,
+  "enunciado": "Pregunta sintética 3 del tema 13",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S13-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S13-004",
+  "bloque": "II",
+  "tema": 13,
+  "enunciado": "Pregunta sintética 4 del tema 13",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S13-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S13-005",
+  "bloque": "II",
+  "tema": 13,
+  "enunciado": "Pregunta sintética 5 del tema 13",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S13-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S14-001",
+  "bloque": "II",
+  "tema": 14,
+  "enunciado": "Pregunta sintética 1 del tema 14",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S14-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S14-002",
+  "bloque": "II",
+  "tema": 14,
+  "enunciado": "Pregunta sintética 2 del tema 14",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S14-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S14-003",
+  "bloque": "II",
+  "tema": 14,
+  "enunciado": "Pregunta sintética 3 del tema 14",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S14-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S14-004",
+  "bloque": "II",
+  "tema": 14,
+  "enunciado": "Pregunta sintética 4 del tema 14",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S14-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S14-005",
+  "bloque": "II",
+  "tema": 14,
+  "enunciado": "Pregunta sintética 5 del tema 14",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S14-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S15-001",
+  "bloque": "II",
+  "tema": 15,
+  "enunciado": "Pregunta sintética 1 del tema 15",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S15-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S15-002",
+  "bloque": "II",
+  "tema": 15,
+  "enunciado": "Pregunta sintética 2 del tema 15",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S15-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S15-003",
+  "bloque": "II",
+  "tema": 15,
+  "enunciado": "Pregunta sintética 3 del tema 15",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S15-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S15-004",
+  "bloque": "II",
+  "tema": 15,
+  "enunciado": "Pregunta sintética 4 del tema 15",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S15-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S15-005",
+  "bloque": "II",
+  "tema": 15,
+  "enunciado": "Pregunta sintética 5 del tema 15",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S15-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S16-001",
+  "bloque": "II",
+  "tema": 16,
+  "enunciado": "Pregunta sintética 1 del tema 16",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S16-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S16-002",
+  "bloque": "II",
+  "tema": 16,
+  "enunciado": "Pregunta sintética 2 del tema 16",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S16-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S16-003",
+  "bloque": "II",
+  "tema": 16,
+  "enunciado": "Pregunta sintética 3 del tema 16",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S16-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S16-004",
+  "bloque": "II",
+  "tema": 16,
+  "enunciado": "Pregunta sintética 4 del tema 16",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S16-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S16-005",
+  "bloque": "II",
+  "tema": 16,
+  "enunciado": "Pregunta sintética 5 del tema 16",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S16-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S17-001",
+  "bloque": "II",
+  "tema": 17,
+  "enunciado": "Pregunta sintética 1 del tema 17",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S17-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S17-002",
+  "bloque": "II",
+  "tema": 17,
+  "enunciado": "Pregunta sintética 2 del tema 17",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S17-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S17-003",
+  "bloque": "II",
+  "tema": 17,
+  "enunciado": "Pregunta sintética 3 del tema 17",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S17-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S17-004",
+  "bloque": "II",
+  "tema": 17,
+  "enunciado": "Pregunta sintética 4 del tema 17",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S17-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S17-005",
+  "bloque": "II",
+  "tema": 17,
+  "enunciado": "Pregunta sintética 5 del tema 17",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S17-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S18-001",
+  "bloque": "III",
+  "tema": 18,
+  "enunciado": "Pregunta sintética 1 del tema 18",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S18-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S18-002",
+  "bloque": "III",
+  "tema": 18,
+  "enunciado": "Pregunta sintética 2 del tema 18",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S18-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S18-003",
+  "bloque": "III",
+  "tema": 18,
+  "enunciado": "Pregunta sintética 3 del tema 18",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S18-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S18-004",
+  "bloque": "III",
+  "tema": 18,
+  "enunciado": "Pregunta sintética 4 del tema 18",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S18-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S18-005",
+  "bloque": "III",
+  "tema": 18,
+  "enunciado": "Pregunta sintética 5 del tema 18",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S18-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S19-001",
+  "bloque": "III",
+  "tema": 19,
+  "enunciado": "Pregunta sintética 1 del tema 19",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S19-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S19-002",
+  "bloque": "III",
+  "tema": 19,
+  "enunciado": "Pregunta sintética 2 del tema 19",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S19-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S19-003",
+  "bloque": "III",
+  "tema": 19,
+  "enunciado": "Pregunta sintética 3 del tema 19",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S19-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S19-004",
+  "bloque": "III",
+  "tema": 19,
+  "enunciado": "Pregunta sintética 4 del tema 19",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S19-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S19-005",
+  "bloque": "III",
+  "tema": 19,
+  "enunciado": "Pregunta sintética 5 del tema 19",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S19-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S20-001",
+  "bloque": "III",
+  "tema": 20,
+  "enunciado": "Pregunta sintética 1 del tema 20",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S20-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S20-002",
+  "bloque": "III",
+  "tema": 20,
+  "enunciado": "Pregunta sintética 2 del tema 20",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S20-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S20-003",
+  "bloque": "III",
+  "tema": 20,
+  "enunciado": "Pregunta sintética 3 del tema 20",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S20-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S20-004",
+  "bloque": "III",
+  "tema": 20,
+  "enunciado": "Pregunta sintética 4 del tema 20",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S20-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S20-005",
+  "bloque": "III",
+  "tema": 20,
+  "enunciado": "Pregunta sintética 5 del tema 20",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S20-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S21-001",
+  "bloque": "III",
+  "tema": 21,
+  "enunciado": "Pregunta sintética 1 del tema 21",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S21-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S21-002",
+  "bloque": "III",
+  "tema": 21,
+  "enunciado": "Pregunta sintética 2 del tema 21",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S21-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S21-003",
+  "bloque": "III",
+  "tema": 21,
+  "enunciado": "Pregunta sintética 3 del tema 21",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S21-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S21-004",
+  "bloque": "III",
+  "tema": 21,
+  "enunciado": "Pregunta sintética 4 del tema 21",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S21-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S21-005",
+  "bloque": "III",
+  "tema": 21,
+  "enunciado": "Pregunta sintética 5 del tema 21",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S21-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S22-001",
+  "bloque": "III",
+  "tema": 22,
+  "enunciado": "Pregunta sintética 1 del tema 22",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S22-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S22-002",
+  "bloque": "III",
+  "tema": 22,
+  "enunciado": "Pregunta sintética 2 del tema 22",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S22-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S22-003",
+  "bloque": "III",
+  "tema": 22,
+  "enunciado": "Pregunta sintética 3 del tema 22",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S22-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S22-004",
+  "bloque": "III",
+  "tema": 22,
+  "enunciado": "Pregunta sintética 4 del tema 22",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S22-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S22-005",
+  "bloque": "III",
+  "tema": 22,
+  "enunciado": "Pregunta sintética 5 del tema 22",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S22-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S23-001",
+  "bloque": "III",
+  "tema": 23,
+  "enunciado": "Pregunta sintética 1 del tema 23",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S23-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S23-002",
+  "bloque": "III",
+  "tema": 23,
+  "enunciado": "Pregunta sintética 2 del tema 23",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S23-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S23-003",
+  "bloque": "III",
+  "tema": 23,
+  "enunciado": "Pregunta sintética 3 del tema 23",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S23-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S23-004",
+  "bloque": "III",
+  "tema": 23,
+  "enunciado": "Pregunta sintética 4 del tema 23",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S23-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S23-005",
+  "bloque": "III",
+  "tema": 23,
+  "enunciado": "Pregunta sintética 5 del tema 23",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S23-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S24-001",
+  "bloque": "III",
+  "tema": 24,
+  "enunciado": "Pregunta sintética 1 del tema 24",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S24-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S24-002",
+  "bloque": "III",
+  "tema": 24,
+  "enunciado": "Pregunta sintética 2 del tema 24",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S24-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S24-003",
+  "bloque": "III",
+  "tema": 24,
+  "enunciado": "Pregunta sintética 3 del tema 24",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S24-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S24-004",
+  "bloque": "III",
+  "tema": 24,
+  "enunciado": "Pregunta sintética 4 del tema 24",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S24-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S24-005",
+  "bloque": "III",
+  "tema": 24,
+  "enunciado": "Pregunta sintética 5 del tema 24",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S24-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S25-001",
+  "bloque": "III",
+  "tema": 25,
+  "enunciado": "Pregunta sintética 1 del tema 25",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S25-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S25-002",
+  "bloque": "III",
+  "tema": 25,
+  "enunciado": "Pregunta sintética 2 del tema 25",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S25-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S25-003",
+  "bloque": "III",
+  "tema": 25,
+  "enunciado": "Pregunta sintética 3 del tema 25",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S25-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S25-004",
+  "bloque": "III",
+  "tema": 25,
+  "enunciado": "Pregunta sintética 4 del tema 25",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S25-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S25-005",
+  "bloque": "III",
+  "tema": 25,
+  "enunciado": "Pregunta sintética 5 del tema 25",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S25-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S26-001",
+  "bloque": "III",
+  "tema": 26,
+  "enunciado": "Pregunta sintética 1 del tema 26",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S26-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S26-002",
+  "bloque": "III",
+  "tema": 26,
+  "enunciado": "Pregunta sintética 2 del tema 26",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S26-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S26-003",
+  "bloque": "III",
+  "tema": 26,
+  "enunciado": "Pregunta sintética 3 del tema 26",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S26-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S26-004",
+  "bloque": "III",
+  "tema": 26,
+  "enunciado": "Pregunta sintética 4 del tema 26",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S26-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S26-005",
+  "bloque": "III",
+  "tema": 26,
+  "enunciado": "Pregunta sintética 5 del tema 26",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S26-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S27-001",
+  "bloque": "III",
+  "tema": 27,
+  "enunciado": "Pregunta sintética 1 del tema 27",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S27-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S27-002",
+  "bloque": "III",
+  "tema": 27,
+  "enunciado": "Pregunta sintética 2 del tema 27",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S27-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S27-003",
+  "bloque": "III",
+  "tema": 27,
+  "enunciado": "Pregunta sintética 3 del tema 27",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S27-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S27-004",
+  "bloque": "III",
+  "tema": 27,
+  "enunciado": "Pregunta sintética 4 del tema 27",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S27-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S27-005",
+  "bloque": "III",
+  "tema": 27,
+  "enunciado": "Pregunta sintética 5 del tema 27",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S27-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S28-001",
+  "bloque": "IV",
+  "tema": 28,
+  "enunciado": "Pregunta sintética 1 del tema 28",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S28-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S28-002",
+  "bloque": "IV",
+  "tema": 28,
+  "enunciado": "Pregunta sintética 2 del tema 28",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S28-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S28-003",
+  "bloque": "IV",
+  "tema": 28,
+  "enunciado": "Pregunta sintética 3 del tema 28",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S28-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S28-004",
+  "bloque": "IV",
+  "tema": 28,
+  "enunciado": "Pregunta sintética 4 del tema 28",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S28-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S28-005",
+  "bloque": "IV",
+  "tema": 28,
+  "enunciado": "Pregunta sintética 5 del tema 28",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S28-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S29-001",
+  "bloque": "IV",
+  "tema": 29,
+  "enunciado": "Pregunta sintética 1 del tema 29",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S29-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S29-002",
+  "bloque": "IV",
+  "tema": 29,
+  "enunciado": "Pregunta sintética 2 del tema 29",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S29-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S29-003",
+  "bloque": "IV",
+  "tema": 29,
+  "enunciado": "Pregunta sintética 3 del tema 29",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S29-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S29-004",
+  "bloque": "IV",
+  "tema": 29,
+  "enunciado": "Pregunta sintética 4 del tema 29",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S29-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S29-005",
+  "bloque": "IV",
+  "tema": 29,
+  "enunciado": "Pregunta sintética 5 del tema 29",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S29-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S30-001",
+  "bloque": "IV",
+  "tema": 30,
+  "enunciado": "Pregunta sintética 1 del tema 30",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S30-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S30-002",
+  "bloque": "IV",
+  "tema": 30,
+  "enunciado": "Pregunta sintética 2 del tema 30",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S30-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S30-003",
+  "bloque": "IV",
+  "tema": 30,
+  "enunciado": "Pregunta sintética 3 del tema 30",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S30-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S30-004",
+  "bloque": "IV",
+  "tema": 30,
+  "enunciado": "Pregunta sintética 4 del tema 30",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S30-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S30-005",
+  "bloque": "IV",
+  "tema": 30,
+  "enunciado": "Pregunta sintética 5 del tema 30",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S30-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S31-001",
+  "bloque": "IV",
+  "tema": 31,
+  "enunciado": "Pregunta sintética 1 del tema 31",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S31-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S31-002",
+  "bloque": "IV",
+  "tema": 31,
+  "enunciado": "Pregunta sintética 2 del tema 31",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S31-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S31-003",
+  "bloque": "IV",
+  "tema": 31,
+  "enunciado": "Pregunta sintética 3 del tema 31",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S31-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S31-004",
+  "bloque": "IV",
+  "tema": 31,
+  "enunciado": "Pregunta sintética 4 del tema 31",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S31-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S31-005",
+  "bloque": "IV",
+  "tema": 31,
+  "enunciado": "Pregunta sintética 5 del tema 31",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S31-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S32-001",
+  "bloque": "IV",
+  "tema": 32,
+  "enunciado": "Pregunta sintética 1 del tema 32",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S32-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S32-002",
+  "bloque": "IV",
+  "tema": 32,
+  "enunciado": "Pregunta sintética 2 del tema 32",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S32-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S32-003",
+  "bloque": "IV",
+  "tema": 32,
+  "enunciado": "Pregunta sintética 3 del tema 32",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S32-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S32-004",
+  "bloque": "IV",
+  "tema": 32,
+  "enunciado": "Pregunta sintética 4 del tema 32",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S32-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S32-005",
+  "bloque": "IV",
+  "tema": 32,
+  "enunciado": "Pregunta sintética 5 del tema 32",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S32-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S33-001",
+  "bloque": "IV",
+  "tema": 33,
+  "enunciado": "Pregunta sintética 1 del tema 33",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S33-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S33-002",
+  "bloque": "IV",
+  "tema": 33,
+  "enunciado": "Pregunta sintética 2 del tema 33",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S33-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S33-003",
+  "bloque": "IV",
+  "tema": 33,
+  "enunciado": "Pregunta sintética 3 del tema 33",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S33-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S33-004",
+  "bloque": "IV",
+  "tema": 33,
+  "enunciado": "Pregunta sintética 4 del tema 33",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S33-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S33-005",
+  "bloque": "IV",
+  "tema": 33,
+  "enunciado": "Pregunta sintética 5 del tema 33",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S33-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S34-001",
+  "bloque": "IV",
+  "tema": 34,
+  "enunciado": "Pregunta sintética 1 del tema 34",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S34-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S34-002",
+  "bloque": "IV",
+  "tema": 34,
+  "enunciado": "Pregunta sintética 2 del tema 34",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S34-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S34-003",
+  "bloque": "IV",
+  "tema": 34,
+  "enunciado": "Pregunta sintética 3 del tema 34",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S34-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S34-004",
+  "bloque": "IV",
+  "tema": 34,
+  "enunciado": "Pregunta sintética 4 del tema 34",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S34-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S34-005",
+  "bloque": "IV",
+  "tema": 34,
+  "enunciado": "Pregunta sintética 5 del tema 34",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S34-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S35-001",
+  "bloque": "IV",
+  "tema": 35,
+  "enunciado": "Pregunta sintética 1 del tema 35",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S35-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S35-002",
+  "bloque": "IV",
+  "tema": 35,
+  "enunciado": "Pregunta sintética 2 del tema 35",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S35-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S35-003",
+  "bloque": "IV",
+  "tema": 35,
+  "enunciado": "Pregunta sintética 3 del tema 35",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S35-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S35-004",
+  "bloque": "IV",
+  "tema": 35,
+  "enunciado": "Pregunta sintética 4 del tema 35",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S35-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S35-005",
+  "bloque": "IV",
+  "tema": 35,
+  "enunciado": "Pregunta sintética 5 del tema 35",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S35-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S36-001",
+  "bloque": "IV",
+  "tema": 36,
+  "enunciado": "Pregunta sintética 1 del tema 36",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S36-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S36-002",
+  "bloque": "IV",
+  "tema": 36,
+  "enunciado": "Pregunta sintética 2 del tema 36",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S36-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S36-003",
+  "bloque": "IV",
+  "tema": 36,
+  "enunciado": "Pregunta sintética 3 del tema 36",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S36-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S36-004",
+  "bloque": "IV",
+  "tema": 36,
+  "enunciado": "Pregunta sintética 4 del tema 36",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S36-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S36-005",
+  "bloque": "IV",
+  "tema": 36,
+  "enunciado": "Pregunta sintética 5 del tema 36",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S36-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S37-001",
+  "bloque": "IV",
+  "tema": 37,
+  "enunciado": "Pregunta sintética 1 del tema 37",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S37-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S37-002",
+  "bloque": "IV",
+  "tema": 37,
+  "enunciado": "Pregunta sintética 2 del tema 37",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S37-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S37-003",
+  "bloque": "IV",
+  "tema": 37,
+  "enunciado": "Pregunta sintética 3 del tema 37",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S37-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S37-004",
+  "bloque": "IV",
+  "tema": 37,
+  "enunciado": "Pregunta sintética 4 del tema 37",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S37-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S37-005",
+  "bloque": "IV",
+  "tema": 37,
+  "enunciado": "Pregunta sintética 5 del tema 37",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S37-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S38-001",
+  "bloque": "IV",
+  "tema": 38,
+  "enunciado": "Pregunta sintética 1 del tema 38",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S38-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S38-002",
+  "bloque": "IV",
+  "tema": 38,
+  "enunciado": "Pregunta sintética 2 del tema 38",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S38-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S38-003",
+  "bloque": "IV",
+  "tema": 38,
+  "enunciado": "Pregunta sintética 3 del tema 38",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S38-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S38-004",
+  "bloque": "IV",
+  "tema": 38,
+  "enunciado": "Pregunta sintética 4 del tema 38",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S38-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S38-005",
+  "bloque": "IV",
+  "tema": 38,
+  "enunciado": "Pregunta sintética 5 del tema 38",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S38-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S39-001",
+  "bloque": "IV",
+  "tema": 39,
+  "enunciado": "Pregunta sintética 1 del tema 39",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S39-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S39-002",
+  "bloque": "IV",
+  "tema": 39,
+  "enunciado": "Pregunta sintética 2 del tema 39",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S39-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S39-003",
+  "bloque": "IV",
+  "tema": 39,
+  "enunciado": "Pregunta sintética 3 del tema 39",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S39-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S39-004",
+  "bloque": "IV",
+  "tema": 39,
+  "enunciado": "Pregunta sintética 4 del tema 39",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S39-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S39-005",
+  "bloque": "IV",
+  "tema": 39,
+  "enunciado": "Pregunta sintética 5 del tema 39",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S39-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S40-001",
+  "bloque": "IV",
+  "tema": 40,
+  "enunciado": "Pregunta sintética 1 del tema 40",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S40-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S40-002",
+  "bloque": "IV",
+  "tema": 40,
+  "enunciado": "Pregunta sintética 2 del tema 40",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S40-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S40-003",
+  "bloque": "IV",
+  "tema": 40,
+  "enunciado": "Pregunta sintética 3 del tema 40",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S40-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S40-004",
+  "bloque": "IV",
+  "tema": 40,
+  "enunciado": "Pregunta sintética 4 del tema 40",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S40-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S40-005",
+  "bloque": "IV",
+  "tema": 40,
+  "enunciado": "Pregunta sintética 5 del tema 40",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S40-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S41-001",
+  "bloque": "V",
+  "tema": 41,
+  "enunciado": "Pregunta sintética 1 del tema 41",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S41-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S41-002",
+  "bloque": "V",
+  "tema": 41,
+  "enunciado": "Pregunta sintética 2 del tema 41",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S41-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S41-003",
+  "bloque": "V",
+  "tema": 41,
+  "enunciado": "Pregunta sintética 3 del tema 41",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S41-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S41-004",
+  "bloque": "V",
+  "tema": 41,
+  "enunciado": "Pregunta sintética 4 del tema 41",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S41-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S41-005",
+  "bloque": "V",
+  "tema": 41,
+  "enunciado": "Pregunta sintética 5 del tema 41",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S41-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S42-001",
+  "bloque": "V",
+  "tema": 42,
+  "enunciado": "Pregunta sintética 1 del tema 42",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S42-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S42-002",
+  "bloque": "V",
+  "tema": 42,
+  "enunciado": "Pregunta sintética 2 del tema 42",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S42-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S42-003",
+  "bloque": "V",
+  "tema": 42,
+  "enunciado": "Pregunta sintética 3 del tema 42",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S42-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S42-004",
+  "bloque": "V",
+  "tema": 42,
+  "enunciado": "Pregunta sintética 4 del tema 42",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S42-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S42-005",
+  "bloque": "V",
+  "tema": 42,
+  "enunciado": "Pregunta sintética 5 del tema 42",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S42-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S43-001",
+  "bloque": "V",
+  "tema": 43,
+  "enunciado": "Pregunta sintética 1 del tema 43",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S43-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S43-002",
+  "bloque": "V",
+  "tema": 43,
+  "enunciado": "Pregunta sintética 2 del tema 43",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S43-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S43-003",
+  "bloque": "V",
+  "tema": 43,
+  "enunciado": "Pregunta sintética 3 del tema 43",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S43-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S43-004",
+  "bloque": "V",
+  "tema": 43,
+  "enunciado": "Pregunta sintética 4 del tema 43",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S43-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S43-005",
+  "bloque": "V",
+  "tema": 43,
+  "enunciado": "Pregunta sintética 5 del tema 43",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S43-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S44-001",
+  "bloque": "V",
+  "tema": 44,
+  "enunciado": "Pregunta sintética 1 del tema 44",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S44-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S44-002",
+  "bloque": "V",
+  "tema": 44,
+  "enunciado": "Pregunta sintética 2 del tema 44",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S44-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S44-003",
+  "bloque": "V",
+  "tema": 44,
+  "enunciado": "Pregunta sintética 3 del tema 44",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S44-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S44-004",
+  "bloque": "V",
+  "tema": 44,
+  "enunciado": "Pregunta sintética 4 del tema 44",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S44-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S44-005",
+  "bloque": "V",
+  "tema": 44,
+  "enunciado": "Pregunta sintética 5 del tema 44",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S44-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S45-001",
+  "bloque": "V",
+  "tema": 45,
+  "enunciado": "Pregunta sintética 1 del tema 45",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S45-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S45-002",
+  "bloque": "V",
+  "tema": 45,
+  "enunciado": "Pregunta sintética 2 del tema 45",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S45-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S45-003",
+  "bloque": "V",
+  "tema": 45,
+  "enunciado": "Pregunta sintética 3 del tema 45",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S45-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S45-004",
+  "bloque": "V",
+  "tema": 45,
+  "enunciado": "Pregunta sintética 4 del tema 45",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S45-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S45-005",
+  "bloque": "V",
+  "tema": 45,
+  "enunciado": "Pregunta sintética 5 del tema 45",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S45-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S46-001",
+  "bloque": "V",
+  "tema": 46,
+  "enunciado": "Pregunta sintética 1 del tema 46",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S46-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S46-002",
+  "bloque": "V",
+  "tema": 46,
+  "enunciado": "Pregunta sintética 2 del tema 46",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S46-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S46-003",
+  "bloque": "V",
+  "tema": 46,
+  "enunciado": "Pregunta sintética 3 del tema 46",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S46-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S46-004",
+  "bloque": "V",
+  "tema": 46,
+  "enunciado": "Pregunta sintética 4 del tema 46",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S46-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S46-005",
+  "bloque": "V",
+  "tema": 46,
+  "enunciado": "Pregunta sintética 5 del tema 46",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S46-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S47-001",
+  "bloque": "V",
+  "tema": 47,
+  "enunciado": "Pregunta sintética 1 del tema 47",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S47-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S47-002",
+  "bloque": "V",
+  "tema": 47,
+  "enunciado": "Pregunta sintética 2 del tema 47",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S47-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S47-003",
+  "bloque": "V",
+  "tema": 47,
+  "enunciado": "Pregunta sintética 3 del tema 47",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S47-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S47-004",
+  "bloque": "V",
+  "tema": 47,
+  "enunciado": "Pregunta sintética 4 del tema 47",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S47-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S47-005",
+  "bloque": "V",
+  "tema": 47,
+  "enunciado": "Pregunta sintética 5 del tema 47",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S47-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S48-001",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Pregunta sintética 1 del tema 48",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S48-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S48-002",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Pregunta sintética 2 del tema 48",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S48-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S48-003",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Pregunta sintética 3 del tema 48",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S48-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S48-004",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Pregunta sintética 4 del tema 48",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S48-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S48-005",
+  "bloque": "V",
+  "tema": 48,
+  "enunciado": "Pregunta sintética 5 del tema 48",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S48-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S49-001",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Pregunta sintética 1 del tema 49",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S49-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S49-002",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Pregunta sintética 2 del tema 49",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S49-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S49-003",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Pregunta sintética 3 del tema 49",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S49-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S49-004",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Pregunta sintética 4 del tema 49",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S49-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S49-005",
+  "bloque": "V",
+  "tema": 49,
+  "enunciado": "Pregunta sintética 5 del tema 49",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S49-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S50-001",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Pregunta sintética 1 del tema 50",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S50-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S50-002",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Pregunta sintética 2 del tema 50",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S50-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S50-003",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Pregunta sintética 3 del tema 50",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S50-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S50-004",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Pregunta sintética 4 del tema 50",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S50-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S50-005",
+  "bloque": "V",
+  "tema": 50,
+  "enunciado": "Pregunta sintética 5 del tema 50",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S50-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S51-001",
+  "bloque": "VI",
+  "tema": 51,
+  "enunciado": "Pregunta sintética 1 del tema 51",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S51-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S51-002",
+  "bloque": "VI",
+  "tema": 51,
+  "enunciado": "Pregunta sintética 2 del tema 51",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S51-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S51-003",
+  "bloque": "VI",
+  "tema": 51,
+  "enunciado": "Pregunta sintética 3 del tema 51",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S51-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S51-004",
+  "bloque": "VI",
+  "tema": 51,
+  "enunciado": "Pregunta sintética 4 del tema 51",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S51-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S51-005",
+  "bloque": "VI",
+  "tema": 51,
+  "enunciado": "Pregunta sintética 5 del tema 51",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S51-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S52-001",
+  "bloque": "VI",
+  "tema": 52,
+  "enunciado": "Pregunta sintética 1 del tema 52",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S52-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S52-002",
+  "bloque": "VI",
+  "tema": 52,
+  "enunciado": "Pregunta sintética 2 del tema 52",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S52-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S52-003",
+  "bloque": "VI",
+  "tema": 52,
+  "enunciado": "Pregunta sintética 3 del tema 52",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S52-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S52-004",
+  "bloque": "VI",
+  "tema": 52,
+  "enunciado": "Pregunta sintética 4 del tema 52",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S52-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S52-005",
+  "bloque": "VI",
+  "tema": 52,
+  "enunciado": "Pregunta sintética 5 del tema 52",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S52-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S53-001",
+  "bloque": "VI",
+  "tema": 53,
+  "enunciado": "Pregunta sintética 1 del tema 53",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S53-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S53-002",
+  "bloque": "VI",
+  "tema": 53,
+  "enunciado": "Pregunta sintética 2 del tema 53",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S53-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S53-003",
+  "bloque": "VI",
+  "tema": 53,
+  "enunciado": "Pregunta sintética 3 del tema 53",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S53-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S53-004",
+  "bloque": "VI",
+  "tema": 53,
+  "enunciado": "Pregunta sintética 4 del tema 53",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S53-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S53-005",
+  "bloque": "VI",
+  "tema": 53,
+  "enunciado": "Pregunta sintética 5 del tema 53",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S53-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S54-001",
+  "bloque": "VI",
+  "tema": 54,
+  "enunciado": "Pregunta sintética 1 del tema 54",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S54-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S54-002",
+  "bloque": "VI",
+  "tema": 54,
+  "enunciado": "Pregunta sintética 2 del tema 54",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S54-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S54-003",
+  "bloque": "VI",
+  "tema": 54,
+  "enunciado": "Pregunta sintética 3 del tema 54",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S54-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S54-004",
+  "bloque": "VI",
+  "tema": 54,
+  "enunciado": "Pregunta sintética 4 del tema 54",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S54-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S54-005",
+  "bloque": "VI",
+  "tema": 54,
+  "enunciado": "Pregunta sintética 5 del tema 54",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S54-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S55-001",
+  "bloque": "VI",
+  "tema": 55,
+  "enunciado": "Pregunta sintética 1 del tema 55",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S55-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S55-002",
+  "bloque": "VI",
+  "tema": 55,
+  "enunciado": "Pregunta sintética 2 del tema 55",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S55-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S55-003",
+  "bloque": "VI",
+  "tema": 55,
+  "enunciado": "Pregunta sintética 3 del tema 55",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S55-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S55-004",
+  "bloque": "VI",
+  "tema": 55,
+  "enunciado": "Pregunta sintética 4 del tema 55",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S55-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S55-005",
+  "bloque": "VI",
+  "tema": 55,
+  "enunciado": "Pregunta sintética 5 del tema 55",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S55-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S56-001",
+  "bloque": "VI",
+  "tema": 56,
+  "enunciado": "Pregunta sintética 1 del tema 56",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S56-001"
+  },
+  "tipo": "concepto",
+  "origen": "oficial",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S56-002",
+  "bloque": "VI",
+  "tema": 56,
+  "enunciado": "Pregunta sintética 2 del tema 56",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S56-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S56-003",
+  "bloque": "VI",
+  "tema": 56,
+  "enunciado": "Pregunta sintética 3 del tema 56",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S56-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S56-004",
+  "bloque": "VI",
+  "tema": 56,
+  "enunciado": "Pregunta sintética 4 del tema 56",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S56-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S56-005",
+  "bloque": "VI",
+  "tema": 56,
+  "enunciado": "Pregunta sintética 5 del tema 56",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S56-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S57-001",
+  "bloque": "VI",
+  "tema": 57,
+  "enunciado": "Pregunta sintética 1 del tema 57",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S57-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S57-002",
+  "bloque": "VI",
+  "tema": 57,
+  "enunciado": "Pregunta sintética 2 del tema 57",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S57-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S57-003",
+  "bloque": "VI",
+  "tema": 57,
+  "enunciado": "Pregunta sintética 3 del tema 57",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S57-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S57-004",
+  "bloque": "VI",
+  "tema": 57,
+  "enunciado": "Pregunta sintética 4 del tema 57",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S57-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S57-005",
+  "bloque": "VI",
+  "tema": 57,
+  "enunciado": "Pregunta sintética 5 del tema 57",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S57-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S58-001",
+  "bloque": "VI",
+  "tema": 58,
+  "enunciado": "Pregunta sintética 1 del tema 58",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 1",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S58-001"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S58-002",
+  "bloque": "VI",
+  "tema": 58,
+  "enunciado": "Pregunta sintética 2 del tema 58",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 0,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 2",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S58-002"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S58-003",
+  "bloque": "VI",
+  "tema": 58,
+  "enunciado": "Pregunta sintética 3 del tema 58",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 1,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 3",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S58-003"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "revisada",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S58-004",
+  "bloque": "VI",
+  "tema": 58,
+  "enunciado": "Pregunta sintética 4 del tema 58",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 2,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 4",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S58-004"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ },
+ {
+  "id": "S58-005",
+  "bloque": "VI",
+  "tema": 58,
+  "enunciado": "Pregunta sintética 5 del tema 58",
+  "opciones": [
+   "Opción sintética A",
+   "Opción sintética B",
+   "Opción sintética C",
+   "Opción sintética D"
+  ],
+  "correcta": 3,
+  "explicacion": "Explicación sintética.",
+  "cita": {
+   "norma": "Norma sintética",
+   "articulo": "art. 5",
+   "boe_id": "SINTETICO",
+   "url": "https://example.org/sintetico/S58-005"
+  },
+  "tipo": "concepto",
+  "origen": "propia",
+  "estado": "prueba",
+  "fecha_verificacion": "2026-11-29"
+ }
+]
