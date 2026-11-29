@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T1-001",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Cuántas disposiciones transitorias contiene la Constitución Española?",
+    "opciones": [
+      "Cuatro",
+      "Seis",
+      "Nueve",
+      "Diez"
+    ],
+    "correcta": 2,
+    "explicacion": "La Constitución tiene cuatro disposiciones adicionales, nueve transitorias (de la primera a la novena), una derogatoria y una final.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "disposición transitoria novena",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#novena"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-002",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "El Título de la Constitución dedicado al Tribunal Constitucional es el:",
+    "opciones": [
+      "Título IX",
+      "Título VI",
+      "Título VIII",
+      "Título X"
+    ],
+    "correcta": 0,
+    "explicacion": "El Título IX («Del Tribunal Constitucional») comprende los arts. 159 a 165; el VI regula el Poder Judicial, el VIII la organización territorial y el X la reforma constitucional.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "Título IX (arts. 159 a 165)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#tix"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-003",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Cuál de los siguientes NO figura entre los valores superiores del ordenamiento jurídico que propugna el artículo 1.1 de la Constitución?",
+    "opciones": [
+      "La seguridad jurídica",
+      "La justicia",
+      "El pluralismo político",
+      "La igualdad"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1.1 enumera la libertad, la justicia, la igualdad y el pluralismo político; la seguridad jurídica es un principio que garantiza el art. 9.3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 1.1 (en relación con el art. 9.3)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-004",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Según la Constitución, la forma política del Estado español es:",
+    "opciones": [
+      "El Estado social y democrático de Derecho",
+      "La Monarquía constitucional",
+      "La Monarquía parlamentaria",
+      "El Estado de las Autonomías"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1.3 dispone que la forma política del Estado español es la Monarquía parlamentaria; el art. 1.1 se refiere a cómo se constituye España (Estado social y democrático de Derecho).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 1.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-005",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Respecto del castellano, la Constitución establece que todos los españoles tienen:",
+    "opciones": [
+      "El derecho a conocerlo y el deber de usarlo en sus relaciones con las Administraciones públicas",
+      "El derecho a conocerlo y a usarlo, salvo en las Comunidades Autónomas con lengua cooficial",
+      "El deber de conocerlo y el derecho a usarlo",
+      "El deber de conocerlo y de usarlo en todo caso"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.1 dice que el castellano es la lengua española oficial del Estado y que todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 3.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-006",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Las banderas y enseñas propias que reconozcan los Estatutos de Autonomía se utilizarán:",
+    "opciones": [
+      "En sustitución de la bandera de España en los edificios públicos de la Comunidad Autónoma",
+      "Junto a la bandera de España en sus edificios públicos y en sus actos oficiales",
+      "Solo en los actos oficiales de la Comunidad Autónoma, nunca en los edificios públicos",
+      "Junto a la bandera de España, con carácter general, salvo que el Estatuto disponga otra cosa"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.2 dispone que estas banderas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales, sin prever excepción estatutaria.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 4.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-007",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "La Constitución califica como «instrumento fundamental para la participación política» a:",
+    "opciones": [
+      "Los partidos políticos",
+      "Los sindicatos de trabajadores",
+      "Las organizaciones profesionales",
+      "Las asociaciones empresariales"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dice el art. 6 de los partidos políticos; el art. 7 atribuye a sindicatos y asociaciones empresariales la defensa de sus intereses económicos y sociales, y el art. 52 regula las organizaciones profesionales.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 6",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-008",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Cuál de las siguientes NO es una misión que el artículo 8.1 de la Constitución atribuye a las Fuerzas Armadas?",
+    "opciones": [
+      "Defender el ordenamiento constitucional",
+      "Defender la integridad territorial de España",
+      "Garantizar la soberanía e independencia de España",
+      "Garantizar la seguridad ciudadana"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 8.1 encomienda a las Fuerzas Armadas garantizar la soberanía e independencia de España y defender su integridad territorial y el ordenamiento constitucional; garantizar la seguridad ciudadana es misión de las Fuerzas y Cuerpos de seguridad (art. 104.1).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 8.1 (en relación con el art. 104.1)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-009",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "La Constitución garantiza la irretroactividad de:",
+    "opciones": [
+      "Todas las disposiciones de carácter general, salvo que en ellas se disponga lo contrario",
+      "Las disposiciones sancionadoras, salvo que una ley orgánica disponga expresamente lo contrario",
+      "Las leyes y reglamentos que afecten a derechos individuales, favorables o no",
+      "Las disposiciones sancionadoras no favorables o restrictivas de derechos individuales"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 9.3 garantiza la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 9.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-010",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Cuál de los siguientes artículos de la Constitución NO ha sido modificado por ninguna de las reformas constitucionales aprobadas hasta la fecha?",
+    "opciones": [
+      "El artículo 13",
+      "El artículo 49",
+      "El artículo 69",
+      "El artículo 168"
+    ],
+    "correcta": 3,
+    "explicacion": "El texto consolidado recoge reformas de los arts. 13.2 (1992), 135 (2011), 49 (2024) y 69.3 (2026); el art. 168 conserva su redacción original.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "arts. 13, 49, 69 y 135 (notas de reforma)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-011",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Según su disposición final, la Constitución entró en vigor:",
+    "opciones": [
+      "El día siguiente al de su publicación en el Boletín Oficial del Estado",
+      "A los veinte días de su completa publicación en el Boletín Oficial del Estado",
+      "El día de su ratificación por el pueblo español en referéndum",
+      "El mismo día de la publicación de su texto oficial en el Boletín Oficial del Estado"
+    ],
+    "correcta": 3,
+    "explicacion": "La disposición final establece que la Constitución entrará en vigor el mismo día de la publicación de su texto oficial en el BOE.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "disposición final",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#df"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-012",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "La disposición derogatoria de la Constitución considera definitivamente derogada la Ley de 25 de octubre de 1839 en lo que pudiera afectar a:",
+    "opciones": [
+      "La Comunidad Foral de Navarra",
+      "Las provincias de Álava, Guipúzcoa, Vizcaya y Navarra",
+      "Las provincias de Álava, Guipúzcoa y Vizcaya",
+      "Todos los territorios forales, con carácter general"
+    ],
+    "correcta": 2,
+    "explicacion": "El apartado 2 de la disposición derogatoria se refiere a la Ley de 25 de octubre de 1839 en lo que pudiera afectar a las provincias de Álava, Guipúzcoa y Vizcaya.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "disposición derogatoria, apartado 2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#dd"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-013",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "La actualización general del régimen foral de los territorios con derechos históricos se llevará a cabo, en su caso:",
+    "opciones": [
+      "Mediante ley orgánica aprobada por las Cortes Generales",
+      "Mediante convenio entre el Estado y los territorios forales, ratificado por las Cortes Generales",
+      "En el marco de la Constitución, mediante una ley de armonización",
+      "En el marco de la Constitución y de los Estatutos de Autonomía"
+    ],
+    "correcta": 3,
+    "explicacion": "La disposición adicional primera ampara los derechos históricos de los territorios forales y dispone que su actualización general se hará en el marco de la Constitución y de los Estatutos de Autonomía.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "disposición adicional primera",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#primera"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-014",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Quién NO puede ejercer la iniciativa de reforma constitucional?",
+    "opciones": [
+      "Los ciudadanos, mediante iniciativa popular respaldada por 500.000 firmas",
+      "El Senado",
+      "Las Asambleas de las Comunidades Autónomas, solicitando al Gobierno un proyecto o remitiendo una proposición a la Mesa del Congreso",
+      "El Gobierno"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 166 remite solo a los apartados 1 y 2 del art. 87 (Gobierno, Congreso, Senado y Asambleas autonómicas); la iniciativa popular está en el art. 87.3, que no se cita.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 166 (en relación con el art. 87)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-015",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Si en la tramitación de un proyecto de reforma constitucional por el procedimiento del artículo 167 no hubiera acuerdo entre las Cámaras:",
+    "opciones": [
+      "Decidirá el Congreso de los Diputados por mayoría absoluta, tras un nuevo debate en el Pleno",
+      "El proyecto se someterá directamente a referéndum de ratificación",
+      "Se intentará obtenerlo mediante una Comisión paritaria de Diputados y Senadores",
+      "Se procederá a la disolución inmediata de las Cortes Generales"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 167.1 prevé, a falta de acuerdo, una Comisión paritaria de Diputados y Senadores; la decisión del Congreso por mayoría absoluta es la regla del art. 74.2 y la disolución, propia del art. 168.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 167.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-016",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Si no se logra aprobar una reforma por la vía de la Comisión paritaria, el Congreso podrá aprobarla por mayoría de dos tercios siempre que el texto hubiera obtenido en el Senado el voto favorable de:",
+    "opciones": [
+      "La mayoría de tres quintos",
+      "La mayoría absoluta",
+      "La mayoría simple",
+      "La mayoría de dos tercios"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 167.2.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 167.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-017",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "Una reforma aprobada por el procedimiento del artículo 167 se someterá a referéndum para su ratificación cuando así lo soliciten:",
+    "opciones": [
+      "Una décima parte de los miembros del Congreso, dentro de los treinta días siguientes a su aprobación",
+      "Una décima parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a su aprobación",
+      "Una quinta parte de los miembros de cualquiera de las Cámaras, dentro de los quince días siguientes a su aprobación",
+      "Una décima parte de los miembros de cada una de las Cámaras, en todo caso antes de su sanción"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 167.3 exige la solicitud de una décima parte de los miembros de cualquiera de las Cámaras dentro de los quince días siguientes a la aprobación.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 167.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-018",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "¿Cuál de las siguientes reformas parciales de la Constitución debería tramitarse por el procedimiento del artículo 168?",
+    "opciones": [
+      "La que modificara el artículo 69, sobre la composición del Senado",
+      "La que modificara el artículo 20, sobre la libertad de expresión e información",
+      "La que modificara el artículo 135, sobre estabilidad presupuestaria",
+      "La que modificara el artículo 31, sobre el sistema tributario"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 168 se aplica a la revisión total o a la parcial que afecte al Título preliminar, a la Sección 1.ª del Capítulo II del Título I (arts. 15 a 29) o al Título II; el art. 31 está en la Sección 2.ª y los arts. 69 y 135 en los Títulos III y VII.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 168.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-019",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "En el procedimiento agravado de reforma del artículo 168, una vez aprobada la reforma por las Cortes Generales, el referéndum de ratificación:",
+    "opciones": [
+      "Solo se celebra si lo solicita una décima parte de los miembros de cualquiera de las Cámaras",
+      "Se celebra siempre, sin necesidad de solicitud",
+      "Solo se celebra si lo solicita el Gobierno",
+      "Se celebra salvo que las nuevas Cámaras hayan aprobado el texto por unanimidad"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 168.3 dispone sin condiciones que la reforma «será sometida a referéndum para su ratificación»; la solicitud de una décima parte es propia del art. 167.3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 168.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T1-020",
+    "bloque": "I",
+    "tema": 1,
+    "enunciado": "No podrá iniciarse la reforma constitucional:",
+    "opciones": [
+      "En tiempo de guerra o de vigencia de los estados de alarma, de excepción o de sitio",
+      "En tiempo de guerra o de vigencia de los estados de excepción o de sitio, pero sí durante el estado de alarma",
+      "Mientras esté en trámite una moción de censura",
+      "Durante el primer año de cada legislatura"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 169 lo prohíbe en tiempo de guerra o de vigencia de alguno de los estados del art. 116, entre los que está el de alarma.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 169",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-001",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "¿Cuál de los siguientes derechos puede ser objeto de recurso de amparo ante el Tribunal Constitucional?",
+    "opciones": [
+      "El derecho al trabajo",
+      "La objeción de conciencia",
+      "El derecho a contraer matrimonio",
+      "El derecho a la protección de la salud"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 53.2 extiende el amparo al art. 14, a la Sección 1.ª del Capítulo II y a la objeción de conciencia del art. 30; los arts. 32 y 35 están en la Sección 2.ª y el 43 en el Capítulo III.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 53.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-002",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Los principios rectores de la política social y económica reconocidos en el Capítulo III del Título I:",
+    "opciones": [
+      "Pueden ser alegados directamente ante la Jurisdicción ordinaria por un procedimiento preferente y sumario",
+      "Solo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen",
+      "Pueden ser alegados ante los tribunales ordinarios y, agotada la vía judicial, en amparo ante el Tribunal Constitucional",
+      "No pueden ser alegados en ningún caso ante los tribunales, pues solo vinculan al legislador"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 53.3 dispone que informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos, y que solo podrán alegarse ante la Jurisdicción ordinaria según las leyes que los desarrollen.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 53.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-003",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "El ejercicio de los derechos y libertades reconocidos en el Capítulo II del Título I podrá regularse:",
+    "opciones": [
+      "Por ley o, en caso de extraordinaria y urgente necesidad, por decreto-ley",
+      "Por ley o por reglamento, siempre que se respete su contenido esencial",
+      "Solo por ley, que en todo caso deberá respetar su contenido esencial",
+      "Solo por ley orgánica aprobada por mayoría de tres quintos del Congreso"
+    ],
+    "correcta": 2,
+    "explicacion": "Lo establece el art. 53.1; el art. 86.1 impide que los decretos-leyes afecten a los derechos del Título I, y las leyes orgánicas exigen mayoría absoluta, no de tres quintos (art. 81.2).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 53.1 (en relación con los arts. 81 y 86)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-004",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "¿Cuál de los siguientes derechos puede suspenderse con la declaración del estado de excepción?",
+    "opciones": [
+      "Las garantías del detenido de información y asistencia de abogado (art. 17.3)",
+      "La tutela judicial efectiva (art. 24)",
+      "La libertad ideológica y religiosa (art. 16)",
+      "La inviolabilidad del domicilio (art. 18.2)"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 55.1 incluye el art. 18.2; el art. 17.3 solo puede suspenderse en el estado de sitio, y los arts. 16 y 24 no figuran en la lista.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 55.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-005",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "¿Cuál de los siguientes derechos NO figura entre los que pueden suspenderse con la declaración del estado de excepción o de sitio?",
+    "opciones": [
+      "El derecho de asociación (art. 22)",
+      "El derecho de reunión (art. 21)",
+      "El derecho de huelga (art. 28.2)",
+      "La libertad de residencia y circulación (art. 19)"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 55.1 permite suspender, entre otros, los arts. 19, 21 y 28.2, pero no el derecho de asociación del art. 22.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 55.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-006",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "En relación con las investigaciones sobre la actuación de bandas armadas o elementos terroristas, una ley orgánica puede prever la suspensión individual, con intervención judicial y control parlamentario, de:",
+    "opciones": [
+      "El plazo máximo de la detención preventiva (art. 17.2)",
+      "La asistencia de abogado al detenido (art. 17.3)",
+      "La libertad de circulación (art. 19)",
+      "El derecho a comunicar y recibir información veraz (art. 20.1.d)"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 55.2 solo permite suspender individualmente los arts. 17.2 y 18.2 y 3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 55.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-007",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "El plazo de quince días del estado de alarma declarado por el Gobierno:",
+    "opciones": [
+      "Solo puede prorrogarse con autorización expresa del Congreso de los Diputados",
+      "Puede prorrogarse por el Gobierno, dando cuenta al Congreso de los Diputados",
+      "Solo puede prorrogarse con autorización de ambas Cámaras",
+      "No puede prorrogarse en ningún caso; para ello sería preciso declarar el estado de excepción"
+    ],
+    "correcta": 0,
+    "explicacion": "Los arts. 116.2 de la Constitución y 6.2 de la LO 4/1981 exigen la autorización expresa del Congreso, que puede fijar el alcance y las condiciones de la prórroga.",
+    "cita": {
+      "norma": "Ley Orgánica 4/1981, de 1 de junio, de los estados de alarma, excepción y sitio",
+      "articulo": "art. 6.2 (en relación con el art. 116.2 CE)",
+      "boe_id": "BOE-A-1981-12774",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#asexto"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-008",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "La duración del estado de excepción:",
+    "opciones": [
+      "No puede exceder de quince días, prorrogables solo con autorización expresa del Congreso de los Diputados",
+      "No puede exceder de treinta días y no es prorrogable",
+      "No puede exceder de treinta días, prorrogables por otro plazo igual con los mismos requisitos",
+      "La fija libremente el Congreso de los Diputados en la declaración"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 116.3 limita su duración a treinta días, prorrogables por otro plazo igual.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 116.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-009",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "El estado de sitio será declarado:",
+    "opciones": [
+      "Por el Gobierno, mediante decreto acordado en Consejo de Ministros, previa autorización del Congreso",
+      "Por la mayoría absoluta del Congreso de los Diputados, a propuesta exclusiva del Gobierno",
+      "Por las Cortes Generales en sesión conjunta, a propuesta del Gobierno",
+      "Por el Rey, a propuesta del Gobierno y previa autorización del Congreso"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo dispone el art. 116.4; la declaración del Gobierno previa autorización del Congreso es la del estado de excepción (art. 116.3).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 116.4",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-010",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Cuando los supuestos que permiten declarar el estado de alarma afecten exclusivamente a todo o parte del territorio de una Comunidad Autónoma, podrá solicitar al Gobierno su declaración:",
+    "opciones": [
+      "La Asamblea legislativa de la Comunidad Autónoma, por mayoría absoluta",
+      "El Delegado del Gobierno en la Comunidad Autónoma",
+      "El Consejo de Gobierno de la Comunidad Autónoma",
+      "El Presidente de la Comunidad Autónoma"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 5 de la LO 4/1981 atribuye esta facultad al Presidente de la Comunidad Autónoma.",
+    "cita": {
+      "norma": "Ley Orgánica 4/1981, de 1 de junio, de los estados de alarma, excepción y sitio",
+      "articulo": "art. 5",
+      "boe_id": "BOE-A-1981-12774",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#aquinto"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-011",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "¿Cuál de las siguientes circunstancias NO es, por sí sola, un supuesto para declarar el estado de alarma?",
+    "opciones": [
+      "Las crisis sanitarias, como epidemias y situaciones de contaminación graves",
+      "Las situaciones de desabastecimiento de productos de primera necesidad",
+      "Una grave alteración del normal funcionamiento de las instituciones democráticas",
+      "Las catástrofes, calamidades o desgracias públicas, como terremotos, inundaciones o incendios forestales"
+    ],
+    "correcta": 2,
+    "explicacion": "Los tres últimos están en el art. 4 de la LO 4/1981; la grave alteración del funcionamiento de las instituciones democráticas es supuesto del estado de excepción (art. 13.1).",
+    "cita": {
+      "norma": "Ley Orgánica 4/1981, de 1 de junio, de los estados de alarma, excepción y sitio",
+      "articulo": "art. 4 (en relación con el art. 13.1)",
+      "boe_id": "BOE-A-1981-12774",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#acuao"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-012",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Durante el estado de excepción, la detención que acuerde la Autoridad gubernativa:",
+    "opciones": [
+      "No podrá exceder de setenta y dos horas y habrá de comunicarse al juez de inmediato",
+      "No podrá exceder de diez días y habrá de comunicarse al juez en el plazo de setenta y dos horas",
+      "No podrá exceder de treinta días, la duración máxima del estado de excepción",
+      "No podrá exceder de diez días y habrá de comunicarse al juez competente en el plazo de veinticuatro horas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 16 de la LO 4/1981 fija un máximo de diez días y la comunicación al juez en veinticuatro horas; las setenta y dos horas son el límite ordinario del art. 17.2 de la Constitución.",
+    "cita": {
+      "norma": "Ley Orgánica 4/1981, de 1 de junio, de los estados de alarma, excepción y sitio",
+      "articulo": "art. 16",
+      "boe_id": "BOE-A-1981-12774",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#adieciseis"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-013",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Según la Constitución, la detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de:",
+    "opciones": [
+      "Setenta y dos horas",
+      "Veinticuatro horas",
+      "Cuarenta y ocho horas",
+      "Cinco días"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo establece el art. 17.2 de la Constitución.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 17.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-014",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Según la Constitución, los extranjeros pueden ser titulares del derecho de sufragio:",
+    "opciones": [
+      "Solo activo en las elecciones municipales, atendiendo a criterios de reciprocidad",
+      "Activo y pasivo en las elecciones municipales y autonómicas, siempre que sean ciudadanos de la Unión Europea residentes en España",
+      "Activo en todas las elecciones, si tienen residencia legal en España",
+      "Activo y pasivo en las elecciones municipales, atendiendo a criterios de reciprocidad, si así lo establece un tratado o una ley"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 13.2, reformado en 1992, reserva los derechos del art. 23 a los españoles, salvo el sufragio activo y pasivo en las elecciones municipales que pueda establecerse por tratado o ley atendiendo a la reciprocidad.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 13.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-015",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "El Defensor del Pueblo es elegido por las Cortes Generales para un periodo de:",
+    "opciones": [
+      "Cuatro años",
+      "Seis años",
+      "Cinco años",
+      "Nueve años"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.1 de la LO 3/1981 fija un periodo de cinco años.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 2.1",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-016",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Si no se alcanzan las mayorías iniciales para elegir al Defensor del Pueblo, en las propuestas sucesivas la designación quedará hecha cuando el candidato obtenga:",
+    "opciones": [
+      "La mayoría absoluta del Congreso y del Senado",
+      "Los tres quintos del Congreso y, después, la mayoría simple del Senado",
+      "Los tres quintos del Congreso y, después, la mayoría absoluta del Senado",
+      "La mayoría absoluta del Congreso y, después, los tres quintos del Senado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.5 de la LO 3/1981 permite, en las propuestas sucesivas, completar la designación con la mayoría absoluta del Senado una vez obtenidos los tres quintos del Congreso.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 2.5",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#asegundo"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-017",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Las quejas ante el Defensor del Pueblo deben presentarse en el plazo máximo de:",
+    "opciones": [
+      "Un año desde que se produjeron los hechos",
+      "Seis meses desde que el interesado tuviera conocimiento de los hechos",
+      "Tres meses desde la notificación del acto administrativo",
+      "Un año desde que el interesado tuviera conocimiento de los hechos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 15.1 de la LO 3/1981 fija el plazo de un año contado desde que el interesado tuviera conocimiento de los hechos.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 15.1",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#aquince"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-018",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "¿Quién NO puede presentar quejas ante el Defensor del Pueblo?",
+    "opciones": [
+      "Un menor de edad",
+      "Una autoridad administrativa, en asuntos de su competencia",
+      "Una persona internada en un centro penitenciario",
+      "Un extranjero que no resida en España"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 10.1 de la LO 3/1981 impide que la nacionalidad, la residencia, la minoría de edad o el internamiento sean un obstáculo; el art. 10.3 excluye a las autoridades administrativas en asuntos de su competencia.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 10",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiez"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-019",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Si sobre el asunto de una queja está pendiente una resolución judicial, el Defensor del Pueblo:",
+    "opciones": [
+      "No entrará en su examen individual, aunque podrá investigar los problemas generales planteados",
+      "Deberá remitir la queja al Ministerio Fiscal para que investigue su realidad",
+      "Podrá examinarla si la Administración afectada no se opone expresamente",
+      "La rechazará mediante decisión susceptible de recurso ante la Comisión Mixta Congreso-Senado"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 17.2 de la LO 3/1981 lo dispone así; la remisión al Ministerio Fiscal es para las quejas sobre el funcionamiento de la Administración de Justicia (art. 13), y sus decisiones de rechazo no admiten recurso (art. 17.3).",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 17.2",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#adiecisiete"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T2-020",
+    "bloque": "I",
+    "tema": 2,
+    "enunciado": "Las autoridades y funcionarios a los que el Defensor del Pueblo dirija advertencias, recomendaciones, recordatorios de deberes legales o sugerencias deben responder por escrito en un plazo no superior a:",
+    "opciones": [
+      "Quince días",
+      "Un mes",
+      "Diez días",
+      "Tres meses"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 30.1 de la LO 3/1981 fija el plazo de un mes; los quince días son el plazo del informe inicial del art. 18.1.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1981, de 6 de abril, del Defensor del Pueblo",
+      "articulo": "art. 30.1",
+      "boe_id": "BOE-A-1981-10325",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1981-10325#atreinta"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-001",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "De los doce miembros del Tribunal Constitucional:",
+    "opciones": [
+      "Cuatro se nombran a propuesta del Senado, por mayoría absoluta de sus miembros",
+      "Cuatro se nombran a propuesta del Senado, por mayoría de tres quintos de sus miembros",
+      "Dos se nombran a propuesta del Congreso, por mayoría de tres quintos de sus miembros",
+      "Cuatro se nombran a propuesta del Gobierno"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 159.1 atribuye cuatro propuestas al Congreso y cuatro al Senado, ambas por tres quintos, dos al Gobierno y dos al Consejo General del Poder Judicial.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 159.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-002",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Los miembros del Tribunal Constitucional deben ser juristas de reconocida competencia con:",
+    "opciones": [
+      "Más de quince años de ejercicio profesional",
+      "Más de diez años de ejercicio profesional",
+      "Más de doce años de ejercicio profesional",
+      "Más de veinte años de ejercicio profesional"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo exigen el art. 159.2 de la Constitución y el art. 18 de la LOTC.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 159.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-003",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Los Magistrados del Tribunal Constitucional son designados por un periodo de:",
+    "opciones": [
+      "Nueve años, renovándose el Tribunal por terceras partes cada tres",
+      "Nueve años, renovándose el Tribunal por mitades cada cuatro años y medio",
+      "Doce años, renovándose el Tribunal por terceras partes cada cuatro",
+      "Seis años, renovándose el Tribunal por mitades cada tres"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo establecen el art. 159.3 de la Constitución y el art. 16.3 de la LOTC.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 159.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-004",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El Presidente del Tribunal Constitucional es nombrado por el Rey, a propuesta del Pleno del Tribunal, por un periodo de:",
+    "opciones": [
+      "Tres años, y podrá ser reelegido por una sola vez",
+      "Tres años, sin posibilidad de reelección",
+      "Nueve años, coincidente con su mandato como Magistrado",
+      "Tres años, y podrá ser reelegido mientras dure su mandato como Magistrado"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 160 de la Constitución fija los tres años y el art. 9.3 de la LOTC permite la reelección por una sola vez.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 9.3 (en relación con el art. 160 CE)",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#anoveno"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-005",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Cuando el Gobierno impugna ante el Tribunal Constitucional una disposición o resolución de una Comunidad Autónoma invocando el artículo 161.2 de la Constitución, la suspensión que se produce debe ser ratificada o levantada por el Tribunal en un plazo no superior a:",
+    "opciones": [
+      "Tres meses",
+      "Seis meses",
+      "Cinco meses",
+      "Dos meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo disponen el art. 161.2 de la Constitución y el art. 77 de la LOTC.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 161.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-006",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "La Sala Segunda del Tribunal Constitucional está presidida por:",
+    "opciones": [
+      "El Vicepresidente del Tribunal",
+      "El Presidente del Tribunal",
+      "El Magistrado más antiguo de la Sala",
+      "El Magistrado de mayor edad de la Sala"
+    ],
+    "correcta": 0,
+    "explicacion": "Los arts. 7.3 y 9.4 de la LOTC atribuyen la presidencia de la Sala Segunda al Vicepresidente; el Presidente del Tribunal preside la Sala Primera.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 7.3",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aseptimo"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-007",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Las Secciones del Tribunal Constitucional se componen:",
+    "opciones": [
+      "De seis Magistrados nombrados por el Pleno",
+      "Del respectivo Presidente, o quien le sustituya, y dos Magistrados",
+      "Del respectivo Presidente, o quien le sustituya, y tres Magistrados",
+      "De dos Magistrados designados por turno"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 8.1 de la LOTC compone las Secciones con el respectivo Presidente o quien le sustituya y dos Magistrados; las Salas son las que tienen seis (art. 7.1).",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 8.1",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aoctavo"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-008",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Un Magistrado del Tribunal Constitucional puede ser propuesto al Rey para otro periodo inmediato:",
+    "opciones": [
+      "En ningún caso",
+      "Una sola vez, sea cual sea el tiempo que haya ocupado el cargo",
+      "Solo si hubiera ocupado el cargo por un plazo no superior a tres años",
+      "Solo si lo propone el mismo órgano que lo propuso la primera vez"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 16.4 de la LOTC prohíbe la propuesta para otro periodo inmediato, salvo que hubiera ocupado el cargo por un plazo no superior a tres años.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 16.4",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adieciseis"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-009",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Si en quien es propuesto como Magistrado del Tribunal Constitucional concurre una causa de incompatibilidad, se entenderá que no acepta el cargo si no cesa en la actividad incompatible en el plazo de:",
+    "opciones": [
+      "Diez días siguientes a su nombramiento",
+      "Un mes siguiente a la propuesta",
+      "Diez días siguientes a la propuesta",
+      "Quince días siguientes a su toma de posesión"
+    ],
+    "correcta": 2,
+    "explicacion": "Lo dispone el art. 19.2 de la LOTC; el plazo de diez días desde el nombramiento es el que el art. 7.2 de la LO 3/1981 fija para el Defensor del Pueblo.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 19.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiecinueve"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-010",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El cese de un Magistrado del Tribunal Constitucional por violar la reserva propia de su función:",
+    "opciones": [
+      "Lo decreta el Presidente del Tribunal",
+      "Lo decide el Tribunal en Pleno por mayoría simple",
+      "Lo decide el órgano que propuso su nombramiento, por la misma mayoría exigida para la propuesta",
+      "Lo decide el Tribunal en Pleno por mayoría de tres cuartas partes de sus miembros"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 23.2 de la LOTC reserva al Presidente la renuncia, la expiración del plazo y el fallecimiento; el Pleno decide por mayoría simple la incapacidad y la incompatibilidad y por tres cuartos los demás casos.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 23.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#aveintitres"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-011",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "¿Cuál de los siguientes asuntos NO corresponde, con carácter general, al Tribunal Constitucional en Pleno?",
+    "opciones": [
+      "Los conflictos entre los órganos constitucionales del Estado",
+      "La recusación de los Magistrados del Tribunal",
+      "La constitucionalidad de los tratados internacionales",
+      "Los recursos de amparo"
+    ],
+    "correcta": 3,
+    "explicacion": "Los otros tres figuran en el art. 10.1 de la LOTC como asuntos del Pleno; los recursos de amparo corresponden a las Salas y, en su caso, a las Secciones (art. 48).",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 10.1 (en relación con el art. 48)",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#adiez"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-012",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "¿Quién NO está legitimado para interponer el recurso de inconstitucionalidad?",
+    "opciones": [
+      "El Defensor del Pueblo",
+      "El Ministerio Fiscal",
+      "Cincuenta Senadores",
+      "El Presidente del Gobierno"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 162.1.a) de la Constitución no incluye al Ministerio Fiscal, que solo está legitimado para el recurso de amparo (art. 162.1.b).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 162.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-013",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El plazo para interponer el recurso de inconstitucionalidad puede ampliarse a nueve meses, si se reúne la Comisión Bilateral de Cooperación y se cumplen los demás requisitos legales, cuando el recurso lo interpongan:",
+    "opciones": [
+      "Cualquiera de los legitimados para interponer el recurso de inconstitucionalidad",
+      "Cincuenta Diputados o cincuenta Senadores",
+      "El Presidente del Gobierno o las Asambleas legislativas de las Comunidades Autónomas",
+      "El Presidente del Gobierno o los órganos colegiados ejecutivos de las Comunidades Autónomas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 33.2 de la LOTC limita el plazo de nueve meses al Presidente del Gobierno y a los órganos colegiados ejecutivos autonómicos; para los demás rige el de tres meses (art. 33.1 y 3).",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 33.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaytres"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-014",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "La admisión de un recurso de inconstitucionalidad:",
+    "opciones": [
+      "Suspende en todo caso la aplicación de la ley impugnada hasta que el Tribunal dicte sentencia o levante la suspensión",
+      "No suspende la vigencia ni la aplicación de la ley, salvo si el Gobierno impugna una ley autonómica invocando el art. 161.2 CE",
+      "Suspende la vigencia de la ley si lo solicitan los recurrentes y el Tribunal lo acuerda por auto motivado, oídas las partes",
+      "No suspende en ningún caso la vigencia ni la aplicación de la ley impugnada"
+    ],
+    "correcta": 1,
+    "explicacion": "Lo dispone el art. 30 de la LOTC, en relación con el art. 161.2 de la Constitución.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 30",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreinta"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-015",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El órgano judicial que considere que una norma con rango de ley aplicable al caso puede ser inconstitucional:",
+    "opciones": [
+      "Puede plantear la cuestión en cualquier momento del proceso, sin necesidad de oír antes a las partes ni al Ministerio Fiscal",
+      "Debe plantear la cuestión en el momento de admitir la demanda",
+      "Solo puede plantear la cuestión cuando la sentencia sea firme",
+      "Solo puede plantear la cuestión una vez concluso el procedimiento y dentro del plazo para dictar sentencia"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 35.2 de la LOTC fija ese momento y exige oír antes a las partes y al Ministerio Fiscal durante diez días.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 35.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#atreintaycinco"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-016",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El recurso de amparo frente a violaciones de derechos con origen inmediato y directo en un acto u omisión de un órgano judicial debe interponerse en el plazo de:",
+    "opciones": [
+      "Veinte días desde la notificación de la resolución recaída en el proceso judicial",
+      "Tres meses desde que la resolución sea firme",
+      "Dos meses desde la notificación de la resolución recaída en el proceso judicial",
+      "Treinta días desde la notificación de la resolución recaída en el proceso judicial"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 44.2 de la LOTC fija treinta días; los veinte días del art. 43.2 se aplican a las violaciones del Gobierno y la Administración, y los tres meses del art. 42, a los actos parlamentarios.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 44.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaycuatro"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-017",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Las decisiones o actos sin valor de ley de una Asamblea legislativa autonómica que violen derechos susceptibles de amparo pueden recurrirse en amparo:",
+    "opciones": [
+      "Dentro de los veinte días siguientes a la notificación, una vez agotada la vía judicial",
+      "Dentro de los tres meses desde que, según las normas internas de la Asamblea, sean firmes",
+      "Dentro de los treinta días siguientes a su publicación",
+      "Dentro de los dos meses siguientes a su adopción, previo requerimiento a la Mesa"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo dispone el art. 42 de la LOTC para las decisiones sin valor de ley de las Cortes, las Asambleas autonómicas y sus órganos.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 42",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acuarentaydos"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-018",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "En el trámite de admisión del recurso de amparo, si la propuesta de admitir obtiene la mayoría pero no la unanimidad de la Sección:",
+    "opciones": [
+      "El recurso queda admitido por mayoría",
+      "El recurso queda inadmitido por falta de unanimidad",
+      "La Sección traslada la decisión a la Sala respectiva",
+      "La decisión se eleva al Pleno del Tribunal"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 50.1 de la LOTC exige la unanimidad de la Sección para admitir y el art. 50.2 manda trasladar la decisión a la Sala cuando solo hay mayoría.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 50.2",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#acincuenta"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-019",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "Pueden requerir al Tribunal Constitucional para que se pronuncie sobre la contradicción entre la Constitución y un tratado internacional cuyo texto esté definitivamente fijado, pero al que aún no se haya prestado el consentimiento del Estado:",
+    "opciones": [
+      "El Gobierno o cualquiera de las Cámaras",
+      "Cincuenta Diputados o cincuenta Senadores",
+      "El Presidente del Gobierno, el Defensor del Pueblo, cincuenta Diputados o cincuenta Senadores",
+      "Solo el Gobierno, previo dictamen del Consejo de Estado"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo establecen el art. 95.2 de la Constitución y el art. 78.1 de la LOTC; la declaración del Tribunal es vinculante.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 78.1",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentayocho"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T3-020",
+    "bloque": "I",
+    "tema": 3,
+    "enunciado": "El recurso previo de inconstitucionalidad contra un Proyecto de Estatuto de Autonomía o una Propuesta de reforma debe interponerse en el plazo de:",
+    "opciones": [
+      "Tres meses desde la publicación del texto aprobado en el Boletín Oficial del Estado",
+      "Un mes desde la aprobación del texto por las Cortes Generales",
+      "Tres días desde la publicación del texto aprobado en el Boletín Oficial de las Cortes Generales",
+      "Diez días desde la publicación del texto aprobado en el Boletín Oficial de las Cortes Generales"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 79.4 de la LOTC fija tres días desde la publicación en el BOCG; la interposición suspende automáticamente los trámites siguientes y el Tribunal debe resolver en seis meses.",
+    "cita": {
+      "norma": "Ley Orgánica 2/1979, de 3 de octubre, del Tribunal Constitucional",
+      "articulo": "art. 79.4",
+      "boe_id": "BOE-A-1979-23709",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#asetentaynueve"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-001",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Según la Constitución, corresponde al Rey:",
+    "opciones": [
+      "Dirigir la política exterior del Estado",
+      "Ejercer la potestad reglamentaria de acuerdo con la Constitución y las leyes del Estado",
+      "Asumir la más alta representación del Estado español en las relaciones internacionales",
+      "Ejercer la iniciativa legislativa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 56.1 atribuye al Rey la más alta representación del Estado en las relaciones internacionales; dirigir la política exterior y la potestad reglamentaria corresponden al Gobierno (art. 97), y la iniciativa legislativa no figura entre sus funciones (art. 87).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 56.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-002",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "¿Cuál de los siguientes actos del Rey NO necesita refrendo?",
+    "opciones": [
+      "El nombramiento del Presidente del Gobierno",
+      "La sanción de las leyes",
+      "La disolución de las Cámaras cuando ningún candidato obtiene la confianza en dos meses",
+      "El nombramiento y relevo de los miembros civiles y militares de su Casa"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 56.3 exceptúa del refrendo lo previsto en el art. 65.2 (nombramiento y relevo libres de los miembros de su Casa); el nombramiento del Presidente del Gobierno y la disolución del art. 99.5 los refrenda el Presidente del Congreso.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 56.3 (en relación con el art. 65.2)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-003",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "El nombramiento del Presidente del Gobierno por el Rey es refrendado por:",
+    "opciones": [
+      "El Presidente del Gobierno saliente",
+      "El Presidente del Congreso de los Diputados",
+      "El propio Presidente del Gobierno nombrado",
+      "El Presidente del Senado"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 64.1 atribuye al Presidente del Congreso el refrendo de la propuesta y el nombramiento del Presidente del Gobierno y de la disolución del art. 99.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 64.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-004",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "De los actos del Rey serán responsables:",
+    "opciones": [
+      "El Gobierno, solidariamente, en todo caso",
+      "Las personas que los refrenden",
+      "El Rey ante las Cortes Generales, salvo en los actos refrendados",
+      "El Presidente del Gobierno, con carácter general, aunque los refrende un Ministro"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 64.2 dispone que de los actos del Rey responden quienes los refrenden; la persona del Rey es inviolable y no está sujeta a responsabilidad (art. 56.3).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 64.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-005",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "En el orden de sucesión a la Corona, dentro de la misma línea se prefiere:",
+    "opciones": [
+      "La persona de más edad a la de menos, sea cual sea el grado",
+      "El varón a la mujer, sea cual sea el grado",
+      "El grado más próximo al más remoto",
+      "La línea posterior a la anterior, si así lo acuerdan las Cortes Generales"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 57.1 dispone que se prefiere siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer, y en el mismo sexo, la persona de más edad.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 57.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-006",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "El Príncipe heredero tiene la dignidad de Príncipe de Asturias:",
+    "opciones": [
+      "Desde que alcanza la mayoría de edad y presta juramento ante las Cortes Generales",
+      "Desde que es proclamado por las Cortes Generales",
+      "Desde su nacimiento o desde que se produzca el hecho que origine el llamamiento",
+      "Desde que el Rey le confiere el título por real decreto refrendado por el Presidente del Gobierno"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo establece el art. 57.2; el juramento al alcanzar la mayoría de edad lo regula el art. 61.2, pero no condiciona la dignidad.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 57.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-007",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Extinguidas todas las líneas llamadas en Derecho, proveerán a la sucesión en la Corona:",
+    "opciones": [
+      "Las Cortes Generales, en la forma que más convenga a los intereses de España",
+      "El Congreso de los Diputados, por mayoría absoluta",
+      "El pueblo español, mediante referéndum convocado al efecto",
+      "El Gobierno, mediante un proyecto de ley orgánica que deberá aprobarse por mayoría absoluta"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo dispone el art. 57.3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 57.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-008",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Quienes, teniendo derecho a la sucesión en el trono, contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales:",
+    "opciones": [
+      "Quedarán excluidos de la sucesión, pero no sus descendientes",
+      "Perderán la preferencia en su línea, pasando al último lugar del mismo grado",
+      "Quedarán excluidos de la sucesión salvo que las Cortes Generales lo dispensen por ley orgánica",
+      "Quedarán excluidos de la sucesión por sí y sus descendientes"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 57.4 los excluye de la sucesión por sí y sus descendientes.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 57.4",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-009",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Las abdicaciones y renuncias y cualquier duda de hecho o de derecho en el orden de sucesión a la Corona se resolverán:",
+    "opciones": [
+      "Por una ley orgánica",
+      "Por las Cortes Generales en sesión conjunta, mediante acuerdo por mayoría de cada Cámara",
+      "Por una ley ordinaria aprobada por las Cortes Generales",
+      "Por real decreto del Rey, refrendado por el Presidente del Gobierno"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 57.5 exige una ley orgánica.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 57.5",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-010",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Cuando el Rey fuere menor de edad, ejercerá la Regencia:",
+    "opciones": [
+      "La persona que hubiese designado en su testamento el Rey difunto, siempre que sea mayor de edad y española de nacimiento",
+      "Quien nombren las Cortes Generales, que podrá ser una, tres o cinco personas",
+      "El Príncipe heredero, si fuere mayor de edad",
+      "El padre o la madre del Rey y, en su defecto, el pariente mayor de edad más próximo a suceder en la Corona"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la regla del art. 59.1; el nombramiento testamentario es el del tutor (art. 60.1), las Cortes solo nombran la Regencia si no hay persona a quien corresponda (art. 59.3) y el Príncipe heredero la ejerce en caso de inhabilitación (art. 59.2).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 59.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-011",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Si el Rey se inhabilitare para el ejercicio de su autoridad y las Cortes Generales lo reconocieran, entrará a ejercer inmediatamente la Regencia:",
+    "opciones": [
+      "El consorte del Rey",
+      "La persona o personas que nombren las Cortes Generales",
+      "El Príncipe heredero, si fuere mayor de edad",
+      "El pariente mayor de edad más próximo a suceder, con carácter general"
+    ],
+    "correcta": 2,
+    "explicacion": "Lo dispone el art. 59.2; si el Príncipe heredero fuere menor se sigue el orden del art. 59.1. El consorte no asume funciones constitucionales salvo lo dispuesto para la Regencia (art. 58).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 59.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-012",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Si no hubiere ninguna persona a quien corresponda la Regencia, será nombrada por las Cortes Generales y se compondrá de:",
+    "opciones": [
+      "Una o tres personas",
+      "Una, tres o cinco personas",
+      "Tres o cinco personas",
+      "Una persona, en todo caso"
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 59.3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 59.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-013",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "¿Qué requisito exige la Constitución al tutor del Rey menor nombrado en el testamento del Rey difunto que no exige para ejercer la Regencia?",
+    "opciones": [
+      "Ser mayor de edad",
+      "Ser español de nacimiento",
+      "Ser español",
+      "Ser pariente del Rey difunto"
+    ],
+    "correcta": 1,
+    "explicacion": "Para la Regencia basta ser español y mayor de edad (art. 59.4); al tutor testamentario el art. 60.1 le exige ser mayor de edad y español de nacimiento.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 60.1 (en relación con el art. 59.4)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a60"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-014",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "El decreto de disolución anticipada de las Cortes Generales que el Rey dicta a propuesta del Presidente del Gobierno, previa deliberación del Consejo de Ministros, es refrendado por:",
+    "opciones": [
+      "El Presidente del Congreso de los Diputados",
+      "Los Presidentes del Congreso y del Senado, conjuntamente",
+      "El Ministro de Justicia",
+      "El Presidente del Gobierno"
+    ],
+    "correcta": 3,
+    "explicacion": "Rige la regla general del art. 64.1 (refrendo del Presidente del Gobierno); el Presidente del Congreso solo refrenda la disolución del art. 99.5, no la del art. 115.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 64.1 (en relación con el art. 115)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-015",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "El Príncipe heredero presta juramento de desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las Comunidades Autónomas, así como el de fidelidad al Rey:",
+    "opciones": [
+      "Al alcanzar la mayoría de edad",
+      "Al ser proclamado Rey ante las Cortes Generales",
+      "Al obtener la dignidad de Príncipe de Asturias",
+      "Al hacerse cargo, en su caso, de la Regencia, y no antes"
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dispone el art. 61.2; el art. 61.1 se refiere al juramento del Rey al ser proclamado.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 61.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-016",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "¿Cuál de las siguientes funciones corresponde al Rey según el artículo 62 de la Constitución?",
+    "opciones": [
+      "Ejercer el derecho de gracia, incluida la concesión de indultos generales, con arreglo a la ley",
+      "Convocar a referéndum en los casos previstos en la Constitución",
+      "Presidir con carácter ordinario las sesiones del Consejo de Ministros",
+      "Nombrar y separar a los miembros del Gobierno, a propuesta del Congreso de los Diputados"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 62.c) atribuye al Rey convocar a referéndum; la ley no puede autorizar indultos generales (62.i), solo preside el Consejo de Ministros cuando lo estima oportuno y a petición del Presidente del Gobierno (62.g), y nombra a los miembros del Gobierno a propuesta de su Presidente (62.e).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 62",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-017",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "El Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+    "opciones": [
+      "Quince días",
+      "Ocho días",
+      "Treinta días",
+      "Un mes"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 91 fija el plazo de quince días y añade que las promulgará y ordenará su inmediata publicación.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 91",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-018",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Al Rey corresponde declarar la guerra y hacer la paz:",
+    "opciones": [
+      "Previa autorización del Congreso de los Diputados por mayoría absoluta",
+      "A propuesta del Gobierno, dando cuenta inmediata a las Cortes Generales",
+      "Previa autorización de las Cortes Generales",
+      "Previo acuerdo del Consejo de Seguridad Nacional"
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo establece el art. 63.3.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 63.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-019",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "Respecto de la cantidad que recibe de los Presupuestos del Estado para el sostenimiento de su Familia y Casa, el Rey:",
+    "opciones": [
+      "La recibe como cantidad global, cuya distribución aprueba el Consejo de Ministros",
+      "La recibe desglosada por partidas que fijan las Cortes Generales",
+      "La distribuye libremente, pero con sujeción al control del Tribunal de Cuentas",
+      "La recibe como cantidad global y la distribuye libremente"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 65.1 dispone que el Rey recibe una cantidad global y la distribuye libremente.",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 65.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T4-020",
+    "bloque": "I",
+    "tema": 4,
+    "enunciado": "La Reina consorte o el consorte de la Reina:",
+    "opciones": [
+      "No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia",
+      "No podrán asumir en ningún caso funciones constitucionales",
+      "Podrán asumir las funciones que el Rey les delegue, con el refrendo del Presidente del Gobierno",
+      "Ejercerán la tutela del Rey menor, en todo caso"
+    ],
+    "correcta": 0,
+    "explicacion": "Lo dispone el art. 58; el padre o la madre del Rey menor pueden ser Regentes (art. 59.1) y tutores mientras permanezcan viudos (art. 60.1).",
+    "cita": {
+      "norma": "Constitución Española, de 27 de diciembre de 1978",
+      "articulo": "art. 58",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a58"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

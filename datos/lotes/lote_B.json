@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "T5-001",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Según la Constitución, el Congreso de los Diputados se compone de:",
+    "opciones": [
+      "Un mínimo de 350 y un máximo de 400 Diputados.",
+      "Un mínimo de 300 y un máximo de 400 Diputados.",
+      "Un mínimo de 300 y un máximo de 350 Diputados.",
+      "350 Diputados, número fijado por la propia Constitución."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 68.1 CE fija una horquilla de 300 a 400 Diputados; la cifra concreta la establece la ley.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 68.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-002",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Celebradas las elecciones generales, el Congreso electo deberá ser convocado:",
+    "opciones": [
+      "Dentro de los veinticinco días siguientes a la celebración de las elecciones.",
+      "Entre los treinta y los sesenta días desde la terminación del mandato anterior.",
+      "Dentro de los quince días siguientes a la proclamación de los electos.",
+      "Dentro de los treinta días siguientes a la celebración de las elecciones."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 68.6 CE sitúa las elecciones entre los 30 y 60 días desde la terminación del mandato y exige convocar el Congreso electo dentro de los 25 días siguientes a su celebración.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 68.6",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-003",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "La designación de los Senadores que corresponden a las Comunidades Autónomas corresponde:",
+    "opciones": [
+      "A la Asamblea legislativa o, en su defecto, al órgano colegiado superior de la Comunidad Autónoma, de acuerdo con lo que establezcan los Estatutos.",
+      "Al Consejo de Gobierno de la Comunidad Autónoma, a propuesta de su Presidente y de acuerdo con lo que establezcan los Estatutos.",
+      "A los electores de la Comunidad Autónoma, por sufragio universal directo en una circunscripción autonómica única.",
+      "Al Presidente de la Comunidad Autónoma, oída la Asamblea legislativa, de acuerdo con lo que establezcan los Estatutos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 69.5 CE atribuye la designación a la Asamblea legislativa o, en su defecto, al órgano colegiado superior de la Comunidad, según los Estatutos, que asegurarán la representación proporcional.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 69.5",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-004",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Las poblaciones de Ceuta y Melilla están representadas en las Cortes Generales, cada una de ellas, por:",
+    "opciones": [
+      "Dos Diputados y dos Senadores.",
+      "Un Diputado y un Senador.",
+      "Un Diputado y dos Senadores.",
+      "Dos Diputados y un Senador."
+    ],
+    "correcta": 2,
+    "explicacion": "Ceuta y Melilla eligen cada una un Diputado (art. 68.2 CE) y dos Senadores (art. 69.4 CE).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 68.2 y 69.4",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-005",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Durante el período de su mandato, los Diputados y Senadores:",
+    "opciones": [
+      "Solo podrán ser detenidos en caso de flagrante delito y no podrán ser inculpados ni procesados sin la previa autorización de la Cámara respectiva.",
+      "No podrán ser detenidos ni procesados sin autorización previa de la Sala de lo Penal del Tribunal Supremo, salvo en caso de flagrante delito.",
+      "Solo podrán ser inculpados o procesados con la autorización previa de ambas Cámaras reunidas en sesión conjunta.",
+      "Gozan de inviolabilidad por todas sus opiniones, aunque no se hayan manifestado en el ejercicio de sus funciones."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 71.2 CE regula la inmunidad: detención solo en flagrante delito y autorización previa de la Cámara respectiva para inculpar o procesar; la inviolabilidad (71.1) se limita a las opiniones manifestadas en el ejercicio de sus funciones.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 71.1 y 71.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-006",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "En las causas contra Diputados y Senadores será competente:",
+    "opciones": [
+      "La Sala de lo Penal de la Audiencia Nacional.",
+      "La Sala de lo Civil y Penal del Tribunal Superior de Justicia de la Comunidad Autónoma por la que hayan sido elegidos.",
+      "La Sala de lo Penal del Tribunal Supremo.",
+      "El Tribunal Constitucional, previa autorización de la Cámara respectiva."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 71.3 CE atribuye a la Sala de lo Penal del Tribunal Supremo las causas contra Diputados y Senadores.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 71.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-007",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Las sesiones conjuntas de las Cámaras:",
+    "opciones": [
+      "Serán presididas por el Presidente del Senado y se regirán por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara.",
+      "Serán presididas por el Presidente del Congreso y se regirán por un Reglamento de las Cortes Generales aprobado por mayoría de tres quintos de cada Cámara.",
+      "Serán presididas alternativamente por los Presidentes de ambas Cámaras y se regirán por el Reglamento del Congreso.",
+      "Serán presididas por el Presidente del Congreso y se regirán por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 72.2 CE dispone que las sesiones conjuntas las preside el Presidente del Congreso y se rigen por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 72.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-008",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "¿Quién de los siguientes NO puede pedir que las Cámaras se reúnan en sesiones extraordinarias?",
+    "opciones": [
+      "El Gobierno.",
+      "Una quinta parte de los miembros del Congreso de los Diputados.",
+      "La Diputación Permanente.",
+      "La mayoría absoluta de los miembros de cualquiera de las Cámaras."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 73.2 CE solo legitima al Gobierno, a la Diputación Permanente y a la mayoría absoluta de los miembros de cualquiera de las Cámaras.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 73.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-009",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Respecto de las Diputaciones Permanentes, señale la respuesta correcta:",
+    "opciones": [
+      "Existen en cada Cámara, están compuestas por un mínimo de veintiún miembros y las preside el Presidente de la Cámara respectiva.",
+      "Existen en cada Cámara, están compuestas por un máximo de veintiún miembros y las preside el Presidente de la Cámara respectiva.",
+      "Solo existe en el Congreso de los Diputados, con un mínimo de veintiún miembros, presidida por su Presidente.",
+      "Existen en cada Cámara, con un mínimo de veintiún miembros, presididas por un Vicepresidente elegido por la propia Diputación."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 78.1 y 2 CE prevé una Diputación Permanente en cada Cámara, de al menos veintiún miembros en proporción a los grupos, presidida por el Presidente de la Cámara.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 78.1 y 78.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-010",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "El Gobierno aprueba un Real Decreto-ley estando disuelto el Congreso de los Diputados. Su convalidación o derogación corresponde a:",
+    "opciones": [
+      "La Diputación Permanente del Senado, por ser la única Cámara que no ha sido disuelta.",
+      "El Congreso electo, una vez constituido, aunque hayan transcurrido más de treinta días desde la promulgación.",
+      "La Diputación Permanente del Congreso de los Diputados.",
+      "El Gobierno en funciones, que dará cuenta de ella a las nuevas Cortes."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 78.2 CE atribuye a las Diputaciones Permanentes, con las Cámaras disueltas, las facultades del art. 86, que encomienda la convalidación de los Decretos-leyes al Congreso.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 78.2 y 86.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-011",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Para que las Cámaras adopten acuerdos válidos, la Constitución exige:",
+    "opciones": [
+      "Que estén reunidas reglamentariamente con asistencia de un tercio de sus miembros y que el acuerdo se apruebe por mayoría de los presentes.",
+      "Que estén reunidas reglamentariamente con asistencia de la mayoría de sus miembros y que el acuerdo se apruebe siempre por mayoría absoluta de sus miembros de derecho, cualquiera que sea la materia.",
+      "Que estén reunidas reglamentariamente con asistencia de la mayoría de sus miembros y que el acuerdo lo apruebe la mayoría de los presentes, sin perjuicio de mayorías especiales.",
+      "Que estén reunidas con cualquier número de miembros y que el acuerdo se apruebe por mayoría de votos emitidos, salvo en las leyes orgánicas."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 79.1 y 2 CE exige reunión reglamentaria con asistencia de la mayoría de los miembros y aprobación por mayoría de los presentes, sin perjuicio de las mayorías especiales de la Constitución, las leyes orgánicas y los Reglamentos.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 79.1 y 79.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-012",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Señale la afirmación correcta sobre el funcionamiento de las Cámaras:",
+    "opciones": [
+      "El voto de Senadores y Diputados es personal, aunque puede delegarse en otro miembro del mismo grupo parlamentario.",
+      "Las sesiones plenarias son secretas, salvo que la Cámara acuerde su publicidad por mayoría simple.",
+      "Las sesiones plenarias solo pueden declararse secretas por acuerdo de ambas Cámaras, adoptado por mayoría de tres quintos de cada una de ellas.",
+      "Las sesiones plenarias son públicas, salvo acuerdo en contrario de cada Cámara, adoptado por mayoría absoluta o con arreglo al Reglamento."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 80 CE establece la publicidad de las sesiones plenarias salvo acuerdo en contrario por mayoría absoluta o con arreglo al Reglamento; el art. 79.3 declara el voto personal e indelegable.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 79.3 y 80",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a80"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-013",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Las conclusiones de las Comisiones de investigación nombradas por las Cámaras:",
+    "opciones": [
+      "Vincularán a los Tribunales en cuanto a los hechos que declaren probados.",
+      "No serán vinculantes para los Tribunales, sin perjuicio de que su resultado se comunique al Ministerio Fiscal.",
+      "No serán vinculantes para los Tribunales y se remitirán en todo caso a la Sala de lo Penal del Tribunal Supremo.",
+      "Solo pueden adoptarse por el Congreso de los Diputados, ya que el Senado carece de esta facultad."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 76.1 CE permite al Congreso, al Senado o a ambos conjuntamente nombrar Comisiones de investigación, cuyas conclusiones no vinculan a los Tribunales, sin perjuicio de su comunicación al Ministerio Fiscal.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 76.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-014",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "En relación con las leyes orgánicas, es correcto afirmar que:",
+    "opciones": [
+      "Su aprobación exige mayoría absoluta del Congreso y del Senado en una votación final sobre el conjunto del proyecto.",
+      "Su aprobación exige mayoría absoluta del Congreso, salvo que el Pleno haya delegado su aprobación en una Comisión Legislativa Permanente.",
+      "Exigen mayoría absoluta del Congreso en votación final sobre el conjunto y no cabe delegar su aprobación en Comisiones.",
+      "Su aprobación exige mayoría de tres quintos del Congreso en una votación final sobre el conjunto del proyecto."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 81.2 CE exige mayoría absoluta del Congreso en votación final sobre el conjunto, y el art. 75.3 excluye las leyes orgánicas de la delegación en Comisiones.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 81.2 y 75.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-015",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "¿Cuál de los siguientes puede ser aprobado por una Comisión Legislativa Permanente en la que el Pleno haya delegado la aprobación?",
+    "opciones": [
+      "Una ley de bases que delegue en el Gobierno la formación de un texto articulado.",
+      "El proyecto de Ley de Presupuestos Generales del Estado.",
+      "Una ley ordinaria que autorice al Gobierno a refundir varios textos legales en uno solo.",
+      "Un proyecto de reforma constitucional."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 75.3 CE excluye de la delegación la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos; la autorización para refundir se otorga por ley ordinaria (art. 82.2), no excluida.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 75.3 y 82.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-016",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "¿En cuál de las siguientes materias procede la iniciativa legislativa popular?",
+    "opciones": [
+      "En materias tributarias.",
+      "En lo relativo a la prerrogativa de gracia, salvo los indultos generales.",
+      "En materias de carácter internacional.",
+      "En la defensa de los consumidores y usuarios."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 87.3 CE excluye la iniciativa popular en materias propias de ley orgánica, tributarias, de carácter internacional y en la prerrogativa de gracia; la defensa de consumidores no está excluida.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 87.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-017",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Cuando la Asamblea de una Comunidad Autónoma remite a la Mesa del Congreso una proposición de ley, delega ante dicha Cámara para su defensa:",
+    "opciones": [
+      "Un máximo de tres miembros de la Asamblea.",
+      "Un máximo de cinco miembros de la Asamblea.",
+      "A su Presidente o al miembro de la Asamblea en quien este delegue.",
+      "Un máximo de tres miembros, que han de ser Senadores designados por la Comunidad."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 87.2 CE permite a las Asambleas autonómicas remitir proposiciones de ley a la Mesa del Congreso delegando un máximo de tres miembros de la Asamblea para su defensa.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 87.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-018",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "En los proyectos de ley declarados urgentes por el Gobierno o por el Congreso de los Diputados, el plazo de que dispone el Senado para vetar o enmendar:",
+    "opciones": [
+      "Se reduce a veinte días hábiles.",
+      "Se reduce a veinte días naturales.",
+      "Se reduce a un mes.",
+      "Se mantiene en dos meses, aunque el Congreso debe pronunciarse sobre el veto en veinte días."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 90.3 CE reduce el plazo ordinario de dos meses a veinte días naturales en los proyectos declarados urgentes.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 90.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-019",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "Si el Senado opone su veto a un proyecto de ley, el proyecto no podrá someterse al Rey para su sanción sin que el Congreso:",
+    "opciones": [
+      "Ratifique el texto inicial por mayoría de tres quintos o, transcurridos dos meses desde la interposición del veto, por mayoría absoluta.",
+      "Ratifique el texto inicial por mayoría absoluta, en todo caso, sin que el transcurso del tiempo altere la mayoría exigida.",
+      "Ratifique el texto inicial por mayoría absoluta o, transcurridos dos meses desde la interposición del veto, por mayoría simple.",
+      "Ratifique el texto inicial por mayoría simple de inmediato, si el proyecto hubiera sido declarado urgente."
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 90.2 CE, el veto (aprobado por mayoría absoluta del Senado) se levanta si el Congreso ratifica por mayoría absoluta o, pasados dos meses desde su interposición, por mayoría simple.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 90.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T5-020",
+    "bloque": "I",
+    "tema": 5,
+    "enunciado": "¿En cuál de las siguientes decisiones de las Cortes Generales el procedimiento se inicia por el Senado?",
+    "opciones": [
+      "La autorización de los acuerdos de cooperación entre Comunidades Autónomas.",
+      "La autorización previa de los tratados del artículo 94.1 de la Constitución.",
+      "La autorización de la propuesta del Presidente del Gobierno para convocar un referéndum consultivo.",
+      "La convalidación de los Decretos-leyes."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 74.2 CE dispone que en las decisiones de los arts. 94.1, 145.2 y 158.2 el procedimiento se inicia por el Congreso en el primer caso y por el Senado en los otros dos; los acuerdos de cooperación entre CCAA son el supuesto del art. 145.2.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 74.2 y 145.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a74"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-001",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Según la Ley del Gobierno, el Gobierno se compone de:",
+    "opciones": [
+      "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, los Ministros y los Secretarios de Estado.",
+      "El Presidente, el Vicepresidente o Vicepresidentes, en su caso, y los Ministros.",
+      "El Presidente, los Vicepresidentes, los Ministros y los Subsecretarios.",
+      "El Presidente, los Vicepresidentes y los Ministros, así como los Secretarios de Estado cuando asistan al Consejo de Ministros."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 1.2 de la Ley 50/1997 dispone que el Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros; los Secretarios de Estado son órganos superiores de la AGE (art. 7).",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 1.2",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-002",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Si en la votación de investidura el candidato no obtiene la mayoría absoluta del Congreso, la misma propuesta se someterá a nueva votación:",
+    "opciones": [
+      "Veinticuatro horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple.",
+      "Cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría absoluta de los presentes.",
+      "Dos meses después de la primera votación, si ningún otro candidato hubiera obtenido la confianza.",
+      "Cuarenta y ocho horas después de la anterior, y la confianza se entenderá otorgada si obtuviere la mayoría simple."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 99.3 CE prevé una segunda votación cuarenta y ocho horas después, en la que basta la mayoría simple.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 99.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-003",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Si transcurridos dos meses desde la primera votación de investidura ningún candidato hubiera obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo de:",
+    "opciones": [
+      "El Presidente del Gobierno en funciones.",
+      "El Presidente del Congreso.",
+      "El Presidente del Senado.",
+      "El Ministro de la Presidencia, como Secretario del Consejo de Ministros."
+    ],
+    "correcta": 1,
+    "explicacion": "Los arts. 99.5 y 64.1 CE atribuyen el refrendo de esta disolución al Presidente del Congreso.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 99.5 y 64.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-004",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "En relación con la disolución de las Cámaras a propuesta del Presidente del Gobierno, señale la respuesta correcta:",
+    "opciones": [
+      "La propuesta requiere la autorización previa del Congreso de los Diputados por mayoría absoluta.",
+      "El Presidente del Gobierno en funciones puede proponerla, previa deliberación del Consejo de Ministros.",
+      "No podrá presentarse cuando esté en trámite una moción de censura.",
+      "Puede presentarse aunque esté en trámite una moción de censura, siempre que no haya transcurrido un año desde la anterior disolución."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 115.2 CE prohíbe la propuesta de disolución con una moción de censura en trámite; además, el art. 21.4.a) de la Ley 50/1997 la veda al Presidente en funciones.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 115.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-005",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Según la Ley 50/1997, ¿cuál de las siguientes facultades tiene expresamente vedada el Gobierno en funciones?",
+    "opciones": [
+      "Adoptar medidas distintas del despacho ordinario de los asuntos públicos en casos de urgencia debidamente acreditados.",
+      "Despachar los asuntos públicos ordinarios.",
+      "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.",
+      "Facilitar el traspaso de poderes al nuevo Gobierno."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 21.5.a) de la Ley 50/1997 impide al Gobierno en funciones aprobar el Proyecto de Ley de Presupuestos; el art. 21.3 le permite el despacho ordinario y, por urgencia acreditada, otras medidas.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 21.3 y 21.5",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-006",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Las delegaciones legislativas otorgadas por las Cortes Generales, durante el tiempo en que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales:",
+    "opciones": [
+      "Podrán ejercerse previa autorización de la Diputación Permanente del Congreso.",
+      "Se extinguen, por lo que las nuevas Cortes deberán otorgarlas de nuevo.",
+      "Podrán ejercerse solo en casos de urgencia debidamente acreditados.",
+      "Quedarán en suspenso."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 21.6 de la Ley 50/1997 dispone que las delegaciones legislativas quedan en suspenso mientras el Gobierno esté en funciones por la celebración de elecciones generales.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 21.6",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a21"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-007",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "La moción de censura:",
+    "opciones": [
+      "Deberá ser propuesta al menos por la décima parte de los Diputados y no podrá ser votada hasta que transcurran cinco días desde su presentación.",
+      "Deberá ser propuesta al menos por la décima parte de los Diputados y no podrá ser votada hasta que transcurran dos días desde su presentación.",
+      "Deberá ser propuesta al menos por la quinta parte de los Diputados y no podrá ser votada hasta que transcurran cinco días desde su presentación.",
+      "Podrá ser propuesta por cualquier grupo parlamentario y se votará transcurridos cinco días, sin que quepan mociones alternativas."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 113.2 y 3 CE exige la firma de la décima parte de los Diputados, un candidato, y un plazo de cinco días antes de la votación, con mociones alternativas en los dos primeros.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 113.2 y 113.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-008",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Si una moción de censura no fuere aprobada por el Congreso:",
+    "opciones": [
+      "Ningún Diputado podrá presentar otra durante el mismo período de sesiones.",
+      "Sus signatarios no podrán presentar otra durante el mismo período de sesiones.",
+      "Sus signatarios no podrán presentar otra hasta que transcurra un año.",
+      "El Gobierno se entenderá reforzado y no cabrá plantear la cuestión de confianza durante el mismo período de sesiones."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 113.4 CE limita solo a los signatarios de la moción rechazada, durante el mismo período de sesiones.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 113.4",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-009",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "La cuestión de confianza:",
+    "opciones": [
+      "La plantea el Presidente del Gobierno ante el Congreso, sin necesidad de deliberación del Consejo de Ministros, y se entiende otorgada por mayoría simple.",
+      "La plantea el Presidente del Gobierno ante el Congreso, previo acuerdo del Consejo de Ministros, y requiere la mayoría absoluta de los Diputados.",
+      "La plantea el Presidente del Gobierno ante las Cortes Generales en sesión conjunta, previa deliberación del Consejo de Ministros.",
+      "La plantea el Presidente del Gobierno ante el Congreso, previa deliberación del Consejo de Ministros, y se entiende otorgada por mayoría simple de los Diputados."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 112 CE exige deliberación previa del Consejo de Ministros y considera otorgada la confianza con la mayoría simple de los Diputados.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 112",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-010",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Si el Congreso niega su confianza al Gobierno:",
+    "opciones": [
+      "El Rey disolverá las Cortes Generales y convocará elecciones, con el refrendo del Presidente del Congreso.",
+      "El Gobierno presentará su dimisión al Rey y se procederá a la designación de Presidente del Gobierno según el procedimiento de investidura del artículo 99.",
+      "El Gobierno presentará su dimisión y el candidato propuesto por el grupo mayoritario se entenderá investido de la confianza de la Cámara.",
+      "El Presidente del Gobierno, previa deliberación del Consejo de Ministros, podrá proponer al Rey la disolución del Congreso dentro de los quince días siguientes."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 114.1 CE remite al procedimiento del art. 99; solo en la moción de censura (114.2) el candidato incluido se entiende investido.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 114.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a114"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-011",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "La acusación contra el Presidente o los demás miembros del Gobierno por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones:",
+    "opciones": [
+      "Solo podrá ser planteada por iniciativa de la décima parte de los miembros del Congreso, con la aprobación de la mayoría absoluta del mismo.",
+      "Solo podrá ser planteada por iniciativa de la cuarta parte de los miembros de cualquiera de las Cámaras, con la aprobación de la mayoría absoluta de ambas.",
+      "Solo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso, con la aprobación de la mayoría de tres quintos del mismo.",
+      "Solo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso, con la aprobación de la mayoría absoluta del mismo."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 102.2 CE exige la iniciativa de la cuarta parte de los miembros del Congreso y la aprobación por su mayoría absoluta; la causa corresponde a la Sala de lo Penal del Tribunal Supremo (102.1).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 102.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-012",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Quienes hayan desempeñado el cargo de Presidente del Gobierno:",
+    "opciones": [
+      "Adquieren la condición de Consejeros permanentes de Estado, inamovibles en su cargo.",
+      "Adquieren la condición de Consejeros natos de Estado con carácter vitalicio.",
+      "Pueden ser nombrados Consejeros electivos de Estado por un período de cuatro años.",
+      "Adquieren la condición de Consejeros natos de Estado por un período de ocho años, salvo que ocupen otro cargo público."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 8.1 de la LO 3/1980 atribuye a los ex Presidentes del Gobierno la condición de Consejeros natos con carácter vitalicio; pueden manifestar en cualquier momento su voluntad de incorporarse.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado",
+      "articulo": "art. 8.1",
+      "boe_id": "BOE-A-1980-8648",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aoctavo"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-013",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Según la Ley 50/1997, ¿cuál de las siguientes atribuciones corresponde al Consejo de Ministros y no al Presidente del Gobierno?",
+    "opciones": [
+      "Crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales.",
+      "Resolver los conflictos de atribuciones que puedan surgir entre los diferentes Ministerios.",
+      "Crear, modificar y suprimir, por Real Decreto, los Departamentos Ministeriales.",
+      "Interponer el recurso de inconstitucionalidad."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 5.1.i) atribuye al Consejo de Ministros los órganos directivos; las demás opciones son del Presidente según el art. 2.2, letras j), l) e i).",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "arts. 2.2 y 5.1.i)",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a5"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-014",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Según la Ley del Gobierno, corresponde al Consejo de Ministros:",
+    "opciones": [
+      "Declarar los estados de alarma, de excepción y de sitio, dando cuenta al Congreso de los Diputados.",
+      "Declarar los estados de alarma y de excepción y proponer al Congreso de los Diputados la declaración del estado de sitio.",
+      "Declarar el estado de alarma y proponer al Congreso de los Diputados la declaración de los estados de excepción y de sitio.",
+      "Declarar el estado de alarma por un plazo máximo de treinta días, prorrogable por el propio Consejo de Ministros."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 5.1.f) de la Ley 50/1997, en línea con el art. 116 CE, atribuye al Consejo de Ministros declarar la alarma y la excepción (esta con autorización previa del Congreso) y proponer el estado de sitio, que declara el Congreso.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 5.1.f)",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a5"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-015",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "La duración del estado de excepción, según la Constitución:",
+    "opciones": [
+      "No podrá exceder de quince días, prorrogables con autorización del Congreso de los Diputados.",
+      "No podrá exceder de treinta días, prorrogables por plazos sucesivos de quince días.",
+      "No podrá exceder de treinta días, prorrogables por otro plazo igual, con los mismos requisitos.",
+      "La determinará libremente el Congreso de los Diputados, a propuesta exclusiva del Gobierno."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 116.3 CE limita el estado de excepción a treinta días, prorrogables por otro plazo igual; los quince días son del estado de alarma (116.2) y la fijación por el Congreso, del de sitio (116.4).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 116.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-016",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Respecto de la Comisión General de Secretarios de Estado y Subsecretarios, señale la respuesta correcta:",
+    "opciones": [
+      "Puede resolver, por delegación del Consejo de Ministros, los asuntos que afecten a varios Ministerios.",
+      "Está presidida por el Presidente del Gobierno y su secretaría corresponde al Ministro de la Presidencia.",
+      "Sus deliberaciones son secretas, igual que las del Consejo de Ministros.",
+      "En ningún caso podrá adoptar decisiones o acuerdos por delegación del Gobierno."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 8.4 de la Ley 50/1997 declara reservadas (no secretas) sus deliberaciones y le prohíbe adoptar acuerdos por delegación del Gobierno; la preside un Vicepresidente o, en su defecto, el Ministro de la Presidencia (8.2).",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 8.4",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a8"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-017",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Según la Ley 50/1997, son delegables:",
+    "opciones": [
+      "Las competencias atribuidas directamente por la Constitución, cuando así lo acuerde el Consejo de Ministros.",
+      "A propuesta del Presidente del Gobierno, las funciones administrativas del Consejo de Ministros en las Comisiones Delegadas del Gobierno.",
+      "Las competencias del Consejo de Ministros relativas al nombramiento y separación de los altos cargos, en favor del Ministro competente.",
+      "Las competencias propias del Presidente del Gobierno en favor de los Secretarios de Estado adscritos a la Presidencia."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 20.2 permite delegar las funciones administrativas del Consejo de Ministros en las Comisiones Delegadas; el 20.3 excluye las competencias constitucionales y los nombramientos de altos cargos, y el Presidente solo delega en Vicepresidentes y Ministros (20.1.a).",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 20",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a20"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-018",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "En el nombramiento de las personas titulares de las Vicepresidencias y los Ministerios, la Ley del Gobierno dispone que:",
+    "opciones": [
+      "Cada uno de los sexos deberá suponer, en su conjunto, como mínimo el cuarenta por ciento.",
+      "Se procurará, sin carácter obligatorio, una composición equilibrada entre mujeres y hombres.",
+      "Se garantizará que cada uno de los sexos suponga como mínimo un tercio en su conjunto.",
+      "Se garantizará la paridad exacta entre mujeres y hombres, salvo cuando el número de carteras sea impar."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 12.2 bis de la Ley 50/1997, añadido por la LO 2/2024, exige que cada sexo suponga como mínimo el cuarenta por ciento.",
+    "cita": {
+      "norma": "Ley 50/1997, de 27 de noviembre, del Gobierno",
+      "articulo": "art. 12.2 bis",
+      "boe_id": "BOE-A-1997-25336",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336#a12"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-019",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "¿En cuál de los siguientes asuntos debe ser consultado el Consejo de Estado en Pleno?",
+    "opciones": [
+      "Proyectos de Decretos legislativos.",
+      "Recursos administrativos de revisión.",
+      "Reglamentos que se dicten en ejecución de las leyes, así como sus modificaciones.",
+      "Revisión de oficio de actos administrativos en los supuestos previstos por las leyes."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 21.3 de la LO 3/1980 reserva al Pleno los proyectos de Decretos legislativos; las demás opciones corresponden a la Comisión Permanente (art. 22, apartados tres, nueve y diez).",
+    "cita": {
+      "norma": "Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado",
+      "articulo": "arts. 21.3 y 22",
+      "boe_id": "BOE-A-1980-8648",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#aveintiuno"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T6-020",
+    "bloque": "I",
+    "tema": 6,
+    "enunciado": "Cuando, siendo preceptiva la consulta al Consejo de Estado, el Ministro consultante disienta de su parecer:",
+    "opciones": [
+      "Podrá resolver por sí mismo, utilizando la fórmula «oído el Consejo de Estado».",
+      "Deberá remitir el asunto al Pleno del Consejo para un nuevo dictamen, que será vinculante.",
+      "Deberá ajustarse al dictamen, pues los dictámenes preceptivos son vinculantes.",
+      "Corresponderá en todo caso al Consejo de Ministros resolver el asunto."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 2.2 de la LO 3/1980 atribuye en todo caso al Consejo de Ministros la resolución si el Ministro disiente de un dictamen preceptivo; los dictámenes no son vinculantes salvo que la ley disponga lo contrario.",
+    "cita": {
+      "norma": "Ley Orgánica 3/1980, de 22 de abril, del Consejo de Estado",
+      "articulo": "art. 2.2",
+      "boe_id": "BOE-A-1980-8648",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-8648#asegundo"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-001",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la Constitución, los Jueces y Magistrados integrantes del poder judicial son:",
+    "opciones": [
+      "Independientes, inamovibles y responsables, y están sometidos a la ley y a las instrucciones generales del Consejo General del Poder Judicial.",
+      "Independientes y responsables, y solo inamovibles una vez alcanzada la categoría de Magistrado.",
+      "Independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.",
+      "Independientes, inamovibles y sometidos únicamente al imperio de la ley, sin responsabilidad por sus resoluciones."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 117.1 CE los define como independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 117.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-002",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "La Constitución dispone que la ley regulará el ejercicio de la jurisdicción militar:",
+    "opciones": [
+      "En el ámbito estrictamente castrense, sin excepción alguna.",
+      "En el ámbito estrictamente castrense y en los supuestos de estado de sitio.",
+      "En el ámbito castrense y en los supuestos de estados de excepción y de sitio.",
+      "En el ámbito castrense y en los delitos cometidos por militares, aunque no estén de servicio."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 117.5 CE limita la jurisdicción militar al ámbito estrictamente castrense y a los supuestos de estado de sitio.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 117.5",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-003",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la Ley Orgánica del Poder Judicial, los órganos de la jurisdicción militar:",
+    "opciones": [
+      "Constituyen una jurisdicción especial ajena al Poder Judicial del Estado, dependiente orgánica y funcionalmente del Ministerio de Defensa.",
+      "Son tribunales de excepción admitidos por la Constitución en el ámbito castrense.",
+      "Se integran en el Poder Judicial solo durante la vigencia del estado de sitio.",
+      "Son integrantes del Poder Judicial del Estado y basan su organización y funcionamiento en el principio de unidad jurisdiccional."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 3.2 LOPJ integra la jurisdicción militar en el Poder Judicial del Estado bajo el principio de unidad jurisdiccional; el art. 117.6 CE prohíbe los Tribunales de excepción.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 3.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#atercero"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-004",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Además de juzgar y hacer ejecutar lo juzgado, los Juzgados y Tribunales:",
+    "opciones": [
+      "Solo ejercerán las funciones que expresamente les sean atribuidas por ley en garantía de cualquier derecho.",
+      "Podrán ejercer las funciones gubernativas que les encomiende el Consejo General del Poder Judicial.",
+      "Ejercerán las funciones que les atribuya el Gobierno mediante real decreto en garantía de cualquier derecho.",
+      "No podrán ejercer ninguna otra función, sin excepción."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 117.4 CE (y el art. 2.2 LOPJ) solo admite, además de la potestad jurisdiccional, las funciones atribuidas expresamente por ley en garantía de cualquier derecho.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 117.4",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-005",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la LOPJ, ¿qué orden jurisdiccional conoce, además de las materias que le son propias, de todas aquellas que no estén atribuidas a otro orden jurisdiccional?",
+    "opciones": [
+      "El contencioso-administrativo.",
+      "El social.",
+      "El civil.",
+      "El penal."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 9.2 LOPJ atribuye al orden civil las materias que no estén atribuidas a otro orden jurisdiccional.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 9.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#anoveno"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-006",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "En una reclamación de responsabilidad patrimonial contra una Administración pública en la que a la producción del daño hayan concurrido sujetos privados, la LOPJ dispone que:",
+    "opciones": [
+      "El demandante deducirá su pretensión frente a la Administración ante el orden contencioso-administrativo y frente a los sujetos privados ante el orden civil.",
+      "El demandante deducirá también frente a los sujetos privados su pretensión ante el orden contencioso-administrativo.",
+      "Toda la reclamación corresponderá al orden civil, por la concurrencia de particulares.",
+      "La reclamación corresponderá al orden contencioso-administrativo, salvo que la actividad de la Administración se rija por el Derecho privado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 9.4 LOPJ atribuye al orden contencioso-administrativo la responsabilidad patrimonial cualquiera que sea la naturaleza de la actividad, y obliga a demandar también a los sujetos privados concurrentes ante ese orden.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 9.4",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#anoveno"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-007",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la LOPJ, la jurisdicción:",
+    "opciones": [
+      "Es improrrogable, y los órganos judiciales apreciarán de oficio la falta de jurisdicción con audiencia de las partes y del Ministerio Fiscal.",
+      "Es prorrogable por sumisión expresa o tácita de las partes, salvo en el orden penal, en el que la falta de jurisdicción se aprecia de oficio.",
+      "Es improrrogable, pero su falta solo puede apreciarse a instancia de parte.",
+      "Es improrrogable, y la falta de jurisdicción se aprecia de oficio sin audiencia de las partes, salvo en el orden penal."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 9.6 LOPJ declara la jurisdicción improrrogable y exige apreciar de oficio su falta, con audiencia de las partes y del Ministerio Fiscal, indicando el orden competente.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 9.6",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#anoveno"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-008",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "¿Cuál de los siguientes NO figura en la relación de Tribunales a los que la LOPJ atribuye el ejercicio de la potestad jurisdiccional?",
+    "opciones": [
+      "El Tribunal Central de Instancia.",
+      "Los jueces y juezas de paz.",
+      "Las Audiencias Provinciales.",
+      "Los Juzgados de Primera Instancia e Instrucción."
+    ],
+    "correcta": 3,
+    "explicacion": "Tras la reforma de la LO 1/2025, el art. 26 LOPJ enumera jueces de paz, Tribunales de Instancia, Audiencias Provinciales, TSJ, Tribunal Central de Instancia, Audiencia Nacional y Tribunal Supremo; los Juzgados de Primera Instancia e Instrucción ya no figuran.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 26",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aveintiseis"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-009",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la LOPJ, el partido judicial es:",
+    "opciones": [
+      "La unidad territorial integrada por uno o más municipios limítrofes, aunque pertenezcan a distintas provincias de una misma Comunidad Autónoma.",
+      "La unidad territorial integrada por uno o más municipios limítrofes, pertenecientes a una misma provincia.",
+      "La unidad territorial que coincide necesariamente con la comarca natural.",
+      "La unidad territorial integrada por varios municipios, que en ningún caso puede coincidir con la provincia."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 32 LOPJ define el partido como uno o más municipios limítrofes de una misma provincia y admite que coincida con la demarcación provincial.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 32.1 y 32.3",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#atreintaydos"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-010",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "La planta de los tribunales se establecerá por ley y será revisada:",
+    "opciones": [
+      "Al menos cada cinco años, previo informe del Consejo General del Poder Judicial.",
+      "Al menos cada cinco años, previo dictamen vinculante del Consejo General del Poder Judicial.",
+      "Al menos cada diez años, previo informe de las Comunidades Autónomas con competencias en materia de Justicia.",
+      "Al menos cada cuatro años, previo informe del Ministerio de Justicia."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 29.1 LOPJ, en la redacción de la LO 1/2025, exige revisar la planta al menos cada cinco años, previo informe del CGPJ; las CCAA con competencias pueden instar la revisión (29.2).",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 29",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aveintinueve"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-011",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Cuando el Consejo General del Poder Judicial se encuentre en funciones por no haberse producido su renovación en plazo, podrá:",
+    "opciones": [
+      "Proponer el nombramiento de los dos Magistrados del Tribunal Constitucional que le corresponden.",
+      "Proponer el nombramiento de Magistrados del Tribunal Supremo.",
+      "Elegir un nuevo Presidente del Tribunal Supremo y del Consejo General del Poder Judicial.",
+      "Acordar, a través de su Presidencia, el cese del Secretario General del Consejo."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 570 bis.1 LOPJ permite al Consejo en funciones proponer a los dos Magistrados del TC, pero no los nombramientos discrecionales; el art. 570.2 impide elegir nuevo Presidente y el 598 bis veda el cese del Secretario General.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 570 bis",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aq"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-012",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "¿Cuál de las siguientes Salas NO forma parte de la Audiencia Nacional?",
+    "opciones": [
+      "La Sala de Apelación.",
+      "La Sala de lo Social.",
+      "La Sala de lo Civil.",
+      "La Sala de lo Contencioso-Administrativo."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 64.1 LOPJ integra la Audiencia Nacional con las Salas de Apelación, de lo Penal, de lo Contencioso-Administrativo y de lo Social.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 64.1",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#asesentaycuatro"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-013",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "El Presidente del Tribunal Superior de Justicia:",
+    "opciones": [
+      "Lo es también de su Sala de lo Contencioso-Administrativo y tiene la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo.",
+      "Lo es también de su Sala de lo Civil y Penal y tiene la consideración de Magistrado del Tribunal Supremo con carácter vitalicio.",
+      "Lo es también de su Sala de lo Social y tiene la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo.",
+      "Lo es también de su Sala de lo Civil y Penal y tiene la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 72.2 LOPJ dispone que el Presidente del TSJ preside también su Sala de lo Civil y Penal y tiene la consideración de Magistrado del Tribunal Supremo mientras desempeñe el cargo.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 72.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#asetentaydos"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-014",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la Constitución, en relación con la organización judicial en el territorio de las Comunidades Autónomas:",
+    "opciones": [
+      "El Tribunal Superior de Justicia culmina la organización judicial en la Comunidad, por lo que contra sus resoluciones no cabe recurso ante el Tribunal Supremo.",
+      "Sin perjuicio de la jurisdicción del Tribunal Supremo, las sucesivas instancias se agotarán ante órganos radicados en la Comunidad en que esté el órgano competente en primera instancia.",
+      "Los Estatutos de Autonomía pueden atribuir al Tribunal Superior de Justicia la condición de órgano jurisdiccional superior en todos los órdenes dentro del territorio de la Comunidad.",
+      "Las Comunidades Autónomas pueden crear, mediante sus Estatutos, órganos jurisdiccionales propios no integrados en el Poder Judicial del Estado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 152.1 CE dispone que el TSJ culmina la organización judicial en la Comunidad sin perjuicio de la jurisdicción del Tribunal Supremo, que el art. 123.1 configura como órgano superior en todos los órdenes.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 152.1 y 123.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-015",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Las Audiencias Provinciales:",
+    "opciones": [
+      "Tienen su sede en el municipio más poblado de la provincia y extienden su jurisdicción a toda ella.",
+      "Tienen su sede en la capital de la provincia y no pueden tener Secciones fuera de ella.",
+      "Tienen su sede en la capital de la provincia y pueden crearse Secciones fuera de ella, con uno o varios partidos judiciales adscritos.",
+      "Tienen su sede en la capital de la Comunidad Autónoma y extienden su jurisdicción a todas las provincias que la integran, mediante Secciones."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 80.1 y 2 LOPJ fija la sede en la capital de la provincia y permite crear Secciones fuera de ella con uno o varios partidos adscritos.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 80.1 y 80.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aochenta"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-016",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la redacción vigente de la LOPJ, en cada partido judicial habrá:",
+    "opciones": [
+      "Un Tribunal de Instancia, con sede en su capital, de la que tomará su nombre.",
+      "Un Juzgado de Primera Instancia e Instrucción, con sede en la capital del partido.",
+      "Un Tribunal de Instancia, con sede en la capital de la provincia.",
+      "Una Sección desplazada de la Audiencia Provincial."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 84.1 LOPJ, en la redacción de la LO 1/2025, establece un Tribunal de Instancia en cada partido judicial, con sede en su capital.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 84.1",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aochentaycuatro"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-017",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Los Jueces de Paz y sus sustitutos:",
+    "opciones": [
+      "Son nombrados por el Consejo General del Poder Judicial por un período de cinco años, a propuesta del Ayuntamiento.",
+      "Son elegidos directamente por los vecinos del municipio por un período de cuatro años.",
+      "Son nombrados por el Alcalde por un período de cuatro años, oídos la Sala de Gobierno del Tribunal Superior de Justicia y el Ministerio Fiscal.",
+      "Son nombrados por cuatro años por la Sala de Gobierno del Tribunal Superior de Justicia, entre las personas elegidas por el Pleno del Ayuntamiento por mayoría absoluta."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 101.1 y 2 LOPJ: nombramiento por la Sala de Gobierno del TSJ por cuatro años, a favor de las personas elegidas por el Pleno del Ayuntamiento por mayoría absoluta.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 101.1 y 101.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#acientouno"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-018",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Según la LOPJ, cada una de las Cámaras elige por mayoría de tres quintos de sus miembros a:",
+    "opciones": [
+      "Cuatro Vocales entre juristas de reconocida competencia, mientras que los doce Vocales de origen judicial son elegidos por los propios Jueces y Magistrados.",
+      "Diez Vocales: seis entre juristas de reconocida competencia y cuatro del turno judicial.",
+      "Diez Vocales: cuatro entre juristas de reconocida competencia con más de quince años de ejercicio y seis del turno judicial.",
+      "Diez Vocales: cinco entre juristas de reconocida competencia y cinco del turno judicial."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 567.2 LOPJ atribuye a cada Cámara diez Vocales (cuatro juristas y seis del turno judicial) por tres quintos; el art. 122.3 CE fija en veinte los Vocales, doce de ellos Jueces y Magistrados.",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 567.2",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aquinientossesentaysiete"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-019",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "El Presidente del Tribunal Supremo y del Consejo General del Poder Judicial:",
+    "opciones": [
+      "Es elegido por el Pleno del Consejo por mayoría absoluta y puede ser reelegido sin limitación.",
+      "Es elegido por el Pleno del Consejo por mayoría de tres quintos y puede ser reelegido y nombrado, por una sola vez, para un nuevo mandato.",
+      "Es elegido por el Congreso de los Diputados por mayoría de tres quintos entre Magistrados del Tribunal Supremo.",
+      "Es elegido por el Pleno del Consejo por mayoría de tres quintos para un mandato de nueve años, sin posibilidad de reelección."
+    ],
+    "correcta": 1,
+    "explicacion": "Los arts. 586.3 y 587 LOPJ exigen tres quintos del Pleno, hacen coincidir su mandato con el del Consejo y permiten una sola reelección; lo nombra el Rey (art. 123.2 CE y 586.4 LOPJ).",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "arts. 586 y 587",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aquinientosochentayseis"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T7-020",
+    "bloque": "I",
+    "tema": 7,
+    "enunciado": "Para la válida constitución del Pleno del Consejo General del Poder Judicial en la sesión en que deba elegirse al Presidente del Tribunal Supremo y del Consejo, es necesaria la presencia de al menos:",
+    "opciones": [
+      "Doce de sus miembros.",
+      "Tres quintos de sus miembros.",
+      "La mitad más uno de sus miembros.",
+      "Diez Vocales y el Presidente."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 600.3 LOPJ exige al menos doce miembros en esa sesión; en los demás casos bastan diez Vocales y el Presidente (600.4).",
+    "cita": {
+      "norma": "Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial",
+      "articulo": "art. 600.3 y 600.4",
+      "boe_id": "BOE-A-1985-12666",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-12666#aseiscientos"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

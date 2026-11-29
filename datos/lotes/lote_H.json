@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "T45-001",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "¿Cuál de las siguientes situaciones administrativas NO figura en la relación de situaciones de los funcionarios de carrera del artículo 85.1 del texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": [
+      "Servicio en otras Administraciones Públicas.",
+      "Suspensión de funciones.",
+      "Expectativa de destino.",
+      "Servicios especiales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 85.1 TREBEP enumera servicio activo, servicios especiales, servicio en otras Administraciones Públicas, excedencia y suspensión de funciones. Otras situaciones solo pueden regularlas las leyes de función pública de desarrollo (art. 85.2).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 85.1",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a85"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-002",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Conforme al Estatuto Básico del Empleado Público, los funcionarios de carrera autorizados para realizar una misión por periodo determinado en organismos internacionales, gobiernos o entidades públicas extranjeras serán declarados en servicios especiales cuando la misión sea superior a:",
+    "opciones": [
+      "Seis meses.",
+      "Tres meses.",
+      "Un año.",
+      "Dos años."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 87.1.b) TREBEP exige que la misión por periodo determinado sea superior a seis meses.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 87.1.b)",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a87"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-003",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "¿En cuál de los siguientes supuestos procede declarar al funcionario de carrera en la situación de servicios especiales?",
+    "opciones": [
+      "Cuando acceda a la condición de miembro de una asamblea legislativa autonómica sin percibir retribuciones periódicas por la realización de la función.",
+      "Cuando obtenga, mediante un procedimiento de provisión de puestos, destino en una Administración Pública distinta.",
+      "Cuando pase a prestar servicios como personal laboral fijo en una entidad del sector público, salvo que obtenga la compatibilidad.",
+      "Cuando sea designado personal eventual para un puesto con funciones expresamente calificadas de confianza o asesoramiento político y no opte por permanecer en servicio activo."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 87.1.i) TREBEP incluye al personal eventual que no opte por el servicio activo. La letra e) exige que el parlamentario autonómico perciba retribuciones periódicas, y el destino en otra Administración da lugar a servicio en otras Administraciones Públicas (art. 88.1).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 87.1.i)",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a87"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-004",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Respecto de los funcionarios en situación de servicios especiales, señale la afirmación correcta:",
+    "opciones": [
+      "Perciben las retribuciones que les corresponden como funcionarios de carrera y, además, las del cargo, con el límite de las de Director General.",
+      "Perciben las retribuciones del puesto o cargo que desempeñan, sin perjuicio del derecho a percibir los trienios que tengan reconocidos.",
+      "Perciben las retribuciones del puesto o cargo que desempeñan, pero el tiempo de permanencia no se les computa a efectos de trienios.",
+      "Perciben únicamente las retribuciones básicas de su cuerpo de origen, salvo que el cargo no esté retribuido."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el art. 87.2 TREBEP perciben las retribuciones del puesto o cargo y no las de funcionario, sin perjuicio de los trienios reconocidos. El tiempo se computa a efectos de ascensos, trienios, promoción interna y Seguridad Social.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 87.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a87"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-005",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Los funcionarios de carrera que se encuentran en la situación de servicio en otras Administraciones Públicas por haber obtenido un puesto mediante los sistemas de provisión previstos en el Estatuto:",
+    "opciones": [
+      "Se rigen por la legislación de la Administración de origen, salvo en materia retributiva, en la que se aplica la de la Administración de destino.",
+      "Se rigen por la legislación de la Administración en la que estén destinados de forma efectiva y conservan su condición de funcionario de la Administración de origen.",
+      "Pierden su condición de funcionario de la Administración de origen al integrarse como personal propio de la de destino.",
+      "Conservan su condición de funcionario de origen, pero el tiempo de servicio en la Administración de destino no se les computa como servicio activo en su cuerpo o escala."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 88.3 TREBEP dispone que se rigen por la legislación de la Administración de destino, conservan su condición de funcionario de origen y el derecho a participar en sus convocatorias, y que el tiempo se les computa como servicio activo en su cuerpo o escala de origen.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 88.3",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a88"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-006",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Para obtener la excedencia voluntaria por interés particular, el Estatuto Básico del Empleado Público exige haber prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de:",
+    "opciones": [
+      "Tres años inmediatamente anteriores, en todo caso.",
+      "Cinco años, continuados o no, dentro de los diez últimos años, sin que las leyes de desarrollo puedan reducir ese periodo.",
+      "Dos años inmediatamente anteriores, salvo que las leyes de función pública de desarrollo establezcan una duración mayor.",
+      "Cinco años inmediatamente anteriores, sin perjuicio de que las leyes de función pública de desarrollo puedan establecer una duración menor."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 89.2 TREBEP fija un mínimo de cinco años de servicios efectivos inmediatamente anteriores y permite a las leyes de desarrollo establecer una duración menor.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 89.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-007",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Sobre la excedencia voluntaria por interés particular de los funcionarios de carrera, ¿cuál de las siguientes afirmaciones es correcta?",
+    "opciones": [
+      "No podrá declararse cuando al funcionario se le instruya expediente disciplinario.",
+      "Se concede siempre que se cumpla el periodo mínimo de servicios, sin que pueda subordinarse a las necesidades del servicio.",
+      "No devenga retribuciones, pero el tiempo de permanencia computa a efectos de trienios.",
+      "Solo puede declararse a solicitud del funcionario y nunca de oficio."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 89.2 TREBEP la subordina a las necesidades del servicio, impide declararla si se instruye expediente disciplinario y prevé su declaración de oficio si no se pide el reingreso en plazo. El tiempo no computa a efectos de ascensos, trienios ni Seguridad Social.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 89.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-008",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "En la excedencia por cuidado de familiares, el Estatuto Básico establece que el puesto de trabajo desempeñado se reservará, al menos, durante:",
+    "opciones": [
+      "Un año.",
+      "Seis meses.",
+      "Dos años.",
+      "Dieciocho meses."
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 89.4 TREBEP, el puesto se reserva al menos durante dos años. Después, la reserva es de un puesto en la misma localidad y de igual retribución.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 89.4",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-009",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Los funcionarios de carrera tienen derecho a un periodo de excedencia para atender al cuidado de un familiar a su cargo que no pueda valerse por sí mismo y no desempeñe actividad retribuida. ¿Cuál es su duración máxima y hasta qué grado de parentesco alcanza?",
+    "opciones": [
+      "No superior a dos años; familiar hasta el segundo grado inclusive de consanguinidad o afinidad.",
+      "No superior a tres años; familiar hasta el tercer grado inclusive de consanguinidad o afinidad.",
+      "No superior a un año, prorrogable por otro; familiar hasta el primer grado de consanguinidad.",
+      "No superior a tres años; familiar hasta el segundo grado inclusive de consanguinidad o afinidad."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 89.4, segundo párrafo, TREBEP fija una duración no superior a tres años para familiares hasta el segundo grado inclusive de consanguinidad o afinidad.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 89.4",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-010",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "La funcionaria víctima de violencia de género o de violencia sexual que pase a la situación de excedencia por esa causa tendrá derecho a percibir las retribuciones íntegras durante:",
+    "opciones": [
+      "Los seis primeros meses.",
+      "Los dos primeros meses.",
+      "Los tres primeros meses.",
+      "Todo el periodo de reserva del puesto, con un máximo de dieciocho meses."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 89.5 TREBEP reconoce las retribuciones íntegras durante los dos primeros meses. La reserva del puesto dura los seis primeros meses, prorrogables por periodos de tres meses hasta un máximo de dieciocho.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 89.5",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-011",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "En relación con la suspensión firme de funciones, señale la respuesta correcta:",
+    "opciones": [
+      "La impuesta por sanción disciplinaria no podrá exceder de seis meses, y la suspensión determina la pérdida del puesto cuando exceda de tres meses.",
+      "La impuesta por sanción disciplinaria no podrá exceder de tres años, y la suspensión determina en todo caso la pérdida del puesto de trabajo.",
+      "La impuesta por sanción disciplinaria no podrá exceder de seis años, y la suspensión determina la pérdida del puesto de trabajo cuando exceda de seis meses.",
+      "La impuesta por sanción disciplinaria no podrá exceder de seis años, y la suspensión solo determina la pérdida del puesto cuando exceda de un año."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 90.1 TREBEP vincula la pérdida del puesto a una suspensión superior a seis meses, y el art. 90.2 limita a seis años la suspensión firme por sanción disciplinaria (en el mismo sentido, art. 96.1.c).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "arts. 90.1 y 90.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a90"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-012",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Durante la suspensión provisional acordada como medida cautelar en un expediente disciplinario, el funcionario tiene derecho a percibir:",
+    "opciones": [
+      "Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo.",
+      "La totalidad de sus retribuciones, hasta que la suspensión se eleve a firme.",
+      "Las retribuciones básicas y complementarias, excluido el complemento de productividad.",
+      "Ninguna retribución, sin perjuicio de su abono posterior si la suspensión no se declara firme."
+    ],
+    "correcta": 0,
+    "explicacion": "La suspensión provisional del art. 90.4 TREBEP se rige por el art. 98.3, que reconoce las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo. Su duración no puede exceder de seis meses, salvo paralización imputable al interesado.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 98.3",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a98"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-013",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Cuando, por razón de interés público, el Consejo de Ministros determine mediante real decreto un supuesto de compatibilidad para un segundo puesto o actividad en el sector público, esa actividad:",
+    "opciones": [
+      "Solo podrá prestarse en régimen laboral, a tiempo parcial y con duración determinada.",
+      "Podrá prestarse en régimen funcionarial o laboral, siempre a tiempo parcial.",
+      "Solo podrá prestarse en régimen laboral a tiempo completo, salvo que el real decreto disponga otra cosa.",
+      "Podrá prestarse sin necesidad de autorización previa de compatibilidad, al venir habilitada por el propio real decreto."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 3.1 de la Ley 53/1984 dispone que, en ese supuesto, la actividad solo puede prestarse en régimen laboral, a tiempo parcial y con duración determinada. Además, siempre es indispensable la previa y expresa autorización de compatibilidad.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 3.1",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#atercero"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-014",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Según la Ley de Incompatibilidades, el desempeño de un puesto de trabajo en el sector público por quien percibe una pensión de jubilación por un régimen público y obligatorio de Seguridad Social determina, con carácter general, que:",
+    "opciones": [
+      "La pensión sea compatible siempre que la suma de ambas percepciones no supere la remuneración de Director General.",
+      "La pensión se extinga definitivamente, sin posibilidad de rehabilitarla al cesar en el puesto.",
+      "La percepción de la pensión quede en suspenso por el tiempo que dure el desempeño del puesto, sin que ello afecte a sus actualizaciones.",
+      "La pensión sea compatible con cualquier puesto a tiempo parcial, sea cual sea el régimen jurídico del puesto."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.2 de la Ley 53/1984 declara la incompatibilidad y deja en suspenso la pensión, sin afectar a sus actualizaciones. La única excepción es la jubilación parcial con un puesto a tiempo parcial en el ámbito laboral. El límite de la remuneración de Director General (art. 7) se refiere a dos actividades públicas.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 3.2",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#atercero"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-015",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Para autorizar la compatibilidad de dos actividades públicas, la cantidad total percibida por ambas no puede superar la remuneración prevista en los Presupuestos para el cargo de Director General ni la correspondiente al puesto principal incrementada, para los funcionarios del grupo A o personal de nivel equivalente, en un:",
+    "opciones": [
+      "35 por 100.",
+      "30 por 100.",
+      "40 por 100.",
+      "50 por 100."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 7.1 de la Ley 53/1984 fija el incremento en el 30 % para el grupo A, y en el 35 %, 40 %, 45 % y 50 % para los grupos B, C, D y E. Superar estos límites exige un acuerdo expreso del Gobierno u órgano equivalente.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 7.1",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#aseptimo"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-016",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "El personal incluido en el ámbito de la Ley 53/1984 que, en representación del sector público, pertenezca a consejos de administración u órganos de gobierno de entidades o empresas públicas o privadas:",
+    "opciones": [
+      "No podrá pertenecer a más de tres, salvo autorización excepcional del Consejo de Ministros.",
+      "Podrá percibir, además de las dietas por asistencia, la retribución que fije el órgano de gobierno, salvo que supere la de su puesto principal.",
+      "No podrá pertenecer a más de uno, salvo que se trate de entidades integradas en el mismo grupo público.",
+      "No podrá pertenecer a más de dos, salvo autorización excepcional para supuestos concretos mediante acuerdo del Gobierno, órgano competente de la comunidad autónoma o Pleno de la Corporación Local."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 8 de la Ley 53/1984 limita a dos los consejos, salvo autorización excepcional. Solo permite percibir dietas o indemnizaciones por asistencia, y lo devengado por otro concepto se ingresa en la Tesorería pública.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 8",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#aoctavo"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-017",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Quien accede a un nuevo puesto del sector público incompatible con el que venía desempeñando y no ejerce la opción dentro del plazo de toma de posesión:",
+    "opciones": [
+      "Se entiende que opta por el puesto que venía desempeñando y decae su derecho al nuevo.",
+      "Se entiende que opta por el nuevo puesto y pasa a la situación de excedencia voluntaria en el que venía desempeñando.",
+      "Pasa a la situación de suspensión de funciones en ambos puestos hasta que formule la opción.",
+      "Se entiende que opta por el nuevo puesto y pasa a la situación de servicios especiales en el que venía desempeñando."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el art. 10 de la Ley 53/1984, a falta de opción se entiende que se opta por el nuevo puesto, con pase a excedencia voluntaria en el anterior. Si los puestos admiten compatibilidad, esta se debe instar en los diez primeros días del plazo de toma de posesión.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 10",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#adiez"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-018",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "En todo caso, el personal comprendido en la Ley de Incompatibilidades no podrá desempeñar actividades privadas en los asuntos en que esté interviniendo, tenga que intervenir por razón del puesto público o haya intervenido en:",
+    "opciones": [
+      "Los dos últimos años.",
+      "El último año.",
+      "Los tres últimos años.",
+      "Los cinco últimos años."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 12.1.a) de la Ley 53/1984 extiende la prohibición a los asuntos en que se haya intervenido en los dos últimos años.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 12.1.a)",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#adoce"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-019",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Sobre el reconocimiento de compatibilidad para el ejercicio de actividades privadas, señale la afirmación correcta:",
+    "opciones": [
+      "La resolución motivada debe dictarse en el plazo de tres meses.",
+      "El reconocimiento puede modificar la jornada de trabajo y el horario del interesado cuando así se motive.",
+      "El reconocimiento se mantiene en caso de cambio de puesto, siempre que el nuevo esté en el mismo Departamento.",
+      "Los reconocimientos de compatibilidad quedan automáticamente sin efecto en caso de cambio de puesto en el sector público."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 14 de la Ley 53/1984 exige resolución motivada en el plazo de dos meses e impide que el reconocimiento modifique la jornada y el horario. Además, el reconocimiento queda automáticamente sin efecto si se cambia de puesto en el sector público.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 14",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#acatorce"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T45-020",
+    "bloque": "V",
+    "tema": 45,
+    "enunciado": "Por excepción, puede reconocerse compatibilidad para actividades privadas al personal cuyo puesto comporte la percepción de complemento específico o concepto equiparable, siempre que su cuantía no supere:",
+    "opciones": [
+      "El 30 por 100 de sus retribuciones íntegras anuales, incluidos los trienios.",
+      "El 35 por 100 de su retribución básica, excluidos los conceptos que tengan su origen en la antigüedad.",
+      "El 30 por 100 de su retribución básica, excluidos los conceptos que tengan su origen en la antigüedad.",
+      "El 50 por 100 de su complemento de destino."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 16.4 de la Ley 53/1984 permite esa excepción si el complemento específico no supera el 30 % de la retribución básica, excluida la antigüedad, sin perjuicio de los límites de los arts. 1.3, 11, 12 y 13.",
+    "cita": {
+      "norma": "Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas",
+      "articulo": "art. 16.4",
+      "boe_id": "BOE-A-1985-151",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-151#adieciseis"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-001",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Según el Estatuto Básico del Empleado Público, las retribuciones básicas de los funcionarios de carrera retribuyen:",
+    "opciones": [
+      "Las características de los puestos de trabajo y la carrera profesional.",
+      "El desempeño, rendimiento o resultados alcanzados por el funcionario.",
+      "La adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo de clasificación profesional, y su antigüedad en el mismo.",
+      "El nivel del puesto de trabajo que se desempeñe y la antigüedad en dicho puesto."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 22.2 TREBEP define las retribuciones básicas por la adscripción del cuerpo o escala a un Subgrupo o Grupo y por la antigüedad en él. Las características del puesto, la carrera y el desempeño son propias de las complementarias (art. 22.3).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 22.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-002",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Las retribuciones básicas, que se fijan en la Ley de Presupuestos Generales del Estado, están integradas única y exclusivamente por:",
+    "opciones": [
+      "El sueldo, los trienios y el complemento de destino.",
+      "El sueldo, los trienios y la totalidad de las pagas extraordinarias.",
+      "El sueldo y el complemento de carrera.",
+      "El sueldo y los trienios."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 23 TREBEP limita las retribuciones básicas al sueldo y los trienios. De las pagas extraordinarias, solo sus componentes de sueldo y trienios son retribución básica (art. 22.2).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 23",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a23"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-003",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "De acuerdo con el Estatuto Básico, los trienios consisten en:",
+    "opciones": [
+      "Un porcentaje del sueldo, idéntico para todos los funcionarios, por cada tres años de servicio.",
+      "Una cantidad igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que este no tenga Subgrupo, por cada tres años de servicio.",
+      "Una cantidad que varía según el nivel del puesto desempeñado, por cada tres años de servicio.",
+      "Una cantidad igual para cada Subgrupo por cada tres años de servicio en un mismo puesto de trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 23.b) TREBEP define el trienio como una cantidad igual para cada Subgrupo o Grupo por cada tres años de servicio, sin vincularla al nivel ni a la permanencia en un mismo puesto.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 23.b)",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a23"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-004",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "En la Administración General del Estado, si un funcionario pasa a prestar servicios en un cuerpo de distinto grupo de clasificación antes de completar un trienio:",
+    "opciones": [
+      "Sus trienios anteriores pasan a abonarse con el valor correspondiente al nuevo grupo.",
+      "Sigue percibiendo los trienios devengados en el grupo anterior, pero pierde la fracción de tiempo no completada.",
+      "Sigue percibiendo los trienios devengados en el grupo anterior, y la fracción de tiempo transcurrido se considera tiempo de servicios prestados en el nuevo grupo.",
+      "Pierde los trienios devengados en el grupo anterior, salvo que el cambio se produzca por promoción interna."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 23.2.b) de la Ley 30/1984 sigue en vigor en la AGE en tanto no se oponga al TREBEP (disposición final cuarta.2 TREBEP). Conserva los trienios de los grupos anteriores y computa la fracción en el nuevo grupo.",
+    "cita": {
+      "norma": "Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública",
+      "articulo": "art. 23.2.b)",
+      "boe_id": "BOE-A-1984-17387",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-005",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Las pagas extraordinarias de los funcionarios son dos al año, cada una por el importe de una mensualidad de retribuciones básicas y de la totalidad de las complementarias, salvo las que retribuyen:",
+    "opciones": [
+      "El grado de interés, iniciativa o esfuerzo y el rendimiento o resultados obtenidos, y los servicios extraordinarios prestados fuera de la jornada normal.",
+      "La progresión alcanzada en la carrera administrativa y la especial dificultad técnica del puesto.",
+      "Únicamente los servicios extraordinarios prestados fuera de la jornada normal de trabajo.",
+      "La especial dedicación e incompatibilidad del puesto y los servicios extraordinarios prestados fuera de la jornada."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 22.4 TREBEP excluye de las pagas extraordinarias las complementarias de las letras c) y d) del art. 24: el interés, la iniciativa o el esfuerzo y el rendimiento, y los servicios extraordinarios fuera de la jornada.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 22.4",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-006",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "¿Cuál de los siguientes factores NO es de los que retribuye el complemento específico según la Ley 30/1984, de aplicación en la Administración General del Estado?",
+    "opciones": [
+      "El especial rendimiento y la actividad extraordinaria.",
+      "La peligrosidad o penosidad.",
+      "La incompatibilidad.",
+      "La especial dificultad técnica."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 23.3.b) de la Ley 30/1984 vincula el complemento específico a la dificultad técnica, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad. El especial rendimiento y la actividad extraordinaria corresponden al complemento de productividad (art. 23.3.c).",
+    "cita": {
+      "norma": "Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública",
+      "articulo": "art. 23.3.b)",
+      "boe_id": "BOE-A-1984-17387",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-007",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "En relación con el complemento de productividad en la Administración General del Estado, señale la afirmación correcta:",
+    "opciones": [
+      "Su cuantía individual se fija directamente para cada funcionario en la Ley de Presupuestos Generales del Estado.",
+      "Las cantidades individuales tienen carácter reservado y solo se comunican al interesado, salvo que este autorice su difusión.",
+      "Las cantidades que perciba cada funcionario por este concepto serán de conocimiento público de los demás funcionarios del Departamento u Organismo y de los representantes sindicales.",
+      "Su cuantía global no puede exceder de un porcentaje del complemento específico de cada órgano que fija la comisión de seguimiento del Departamento."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 23.3.c) de la Ley 30/1984, vigente en la AGE por la disposición final cuarta.2 TREBEP, exige la publicidad de las cuantías individuales. La Ley de Presupuestos fija el límite global sobre los costes de personal, y el responsable de cada programa fija la cuantía individual.",
+    "cita": {
+      "norma": "Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública",
+      "articulo": "art. 23.3.c)",
+      "boe_id": "BOE-A-1984-17387",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-008",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Las gratificaciones por servicios extraordinarios prestados fuera de la jornada normal:",
+    "opciones": [
+      "Podrán ser fijas en su cuantía, siempre que no sean periódicas en su devengo.",
+      "En ningún caso podrán ser fijas en su cuantía y periódicas en su devengo.",
+      "Se incluyen en el importe de las pagas extraordinarias.",
+      "Retribuyen el especial rendimiento y el interés o iniciativa con que el funcionario desempeña su trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 23.3.d) de la Ley 30/1984 prohíbe que sean fijas en su cuantía y periódicas en su devengo. Además, el art. 22.4 TREBEP las excluye de las pagas extraordinarias, por remisión al art. 24.d).",
+    "cita": {
+      "norma": "Ley 30/1984, de 2 de agosto, de medidas para la reforma de la Función Pública",
+      "articulo": "art. 23.3.d)",
+      "boe_id": "BOE-A-1984-17387",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-17387#aveintitres"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-009",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Según el Estatuto Básico del Empleado Público, la cuantía y estructura de las retribuciones complementarias de los funcionarios se establecerán por:",
+    "opciones": [
+      "La Ley de Presupuestos Generales del Estado, con carácter uniforme para todas las Administraciones Públicas.",
+      "Los reglamentos de cada Administración, previa negociación en la Mesa General de Negociación.",
+      "El Gobierno de la Nación mediante real decreto, con carácter básico.",
+      "Las correspondientes leyes de cada Administración Pública."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 24 TREBEP remite a las leyes de cada Administración Pública. En cambio, las retribuciones básicas se fijan en la Ley de Presupuestos Generales del Estado (art. 23).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 24",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a24"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-010",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "De acuerdo con el Estatuto Básico, ¿qué debe reflejarse para cada ejercicio presupuestario en la correspondiente ley de presupuestos?",
+    "opciones": [
+      "Las cuantías individuales de las retribuciones complementarias de cada funcionario y las tablas salariales de cada convenio colectivo.",
+      "Las cuantías de las retribuciones básicas, el incremento de las cuantías globales de las retribuciones complementarias de los funcionarios y el incremento de la masa salarial del personal laboral.",
+      "Únicamente las cuantías de las retribuciones básicas de los funcionarios, sin referencia al personal laboral.",
+      "Las cuantías de las retribuciones básicas y complementarias de los funcionarios, salvo el incremento de la masa salarial del personal laboral, que se fija en convenio."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 21.1 TREBEP incluye las básicas, el incremento global de las complementarias y el incremento de la masa salarial del personal laboral. El art. 21.2 prohíbe incrementos que superen los límites fijados en la Ley de Presupuestos Generales del Estado.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 21.1",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a21"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-011",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Según el Estatuto Básico, los funcionarios interinos perciben las retribuciones básicas, las pagas extraordinarias, las complementarias de los apartados b), c) y d) del artículo 24 y, en cuanto a la progresión en la carrera:",
+    "opciones": [
+      "Las correspondientes a la categoría de entrada en el cuerpo o escala en el que se les nombre.",
+      "Las que correspondan a la categoría que habría alcanzado un funcionario de carrera con igual tiempo de servicios.",
+      "Ninguna retribución por este concepto, salvo que lo prevea la ley de función pública de cada Administración.",
+      "Las del nivel máximo del intervalo correspondiente a su Subgrupo."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 25.1 TREBEP les reconoce las complementarias de las letras b), c) y d) del art. 24 y las correspondientes a la categoría de entrada en el cuerpo o escala.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 25.1",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a25"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-012",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Las retribuciones de los funcionarios en prácticas las determinan las Administraciones Públicas y deben corresponderse, como mínimo, con:",
+    "opciones": [
+      "Las retribuciones básicas y complementarias del primer puesto de trabajo que vayan a ocupar.",
+      "El sueldo y las pagas extraordinarias del Subgrupo inmediatamente inferior al de ingreso.",
+      "El 80 por 100 del sueldo del Subgrupo o Grupo en que aspiren a ingresar.",
+      "El sueldo del Subgrupo o Grupo, en el supuesto de que este no tenga Subgrupo, en que aspiren a ingresar."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 26 TREBEP fija como mínimo el sueldo del Subgrupo o Grupo en que se aspira a ingresar.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 26",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a26"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-013",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Las cantidades que las Administraciones Públicas destinen a financiar aportaciones a planes de pensiones de empleo o a contratos de seguro colectivos que incluyan la cobertura de la contingencia de jubilación:",
+    "opciones": [
+      "Tienen la consideración de indemnización por razón del servicio.",
+      "Pueden alcanzar el porcentaje de la masa salarial que fije cada convenio colectivo o acuerdo de la Mesa General.",
+      "Tienen a todos los efectos la consideración de retribución diferida.",
+      "Tienen la consideración de retribución complementaria vinculada al desempeño."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 29 TREBEP las califica de retribución diferida y las limita al porcentaje de la masa salarial que fijen las Leyes de Presupuestos Generales del Estado.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 29",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a29"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-014",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "En materia de deducción de retribuciones, el Estatuto Básico del Empleado Público establece que:",
+    "opciones": [
+      "La deducción proporcional de haberes por la parte de jornada no realizada tiene carácter sancionador y excluye la sanción disciplinaria.",
+      "La deducción por huelga alcanza a las retribuciones del tiempo no trabajado y reduce proporcionalmente las prestaciones sociales.",
+      "La deducción de haberes por el tiempo en que se haya ejercido el derecho de huelga no tiene carácter de sanción ni afecta al régimen respectivo de las prestaciones sociales.",
+      "La parte de jornada no realizada solo da lugar a deducción de haberes cuando así se acuerde en un expediente disciplinario."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 30.1 TREBEP prevé una deducción proporcional sin carácter sancionador, sin perjuicio de la sanción disciplinaria que proceda. El art. 30.2 dispone que la deducción por huelga no es sanción ni afecta a las prestaciones sociales.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 30",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a30"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-015",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "¿Pueden los funcionarios percibir participación en multas impuestas como contraprestación de algún servicio?",
+    "opciones": [
+      "No, aun cuando estuviesen normativamente atribuidas a los servicios.",
+      "Sí, cuando una norma con rango de ley las atribuya a los servicios.",
+      "Sí, como complemento de productividad, dentro de los límites de la Ley de Presupuestos.",
+      "Solo en concepto de premio, con el máximo que fije la Ley de Presupuestos Generales del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 22.5 TREBEP prohíbe percibir participación en tributos, en otros ingresos o en multas, aun cuando estuviesen normativamente atribuidas a los servicios.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 22.5",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-016",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "¿Cuál de los siguientes supuestos NO da origen a indemnización o compensación conforme al Real Decreto 462/2002, de 24 de mayo?",
+    "opciones": [
+      "Las comisiones de servicio con derecho a indemnización.",
+      "Los traslados de residencia.",
+      "La participación en tribunales de oposiciones y concursos.",
+      "La prestación de servicios extraordinarios fuera de la jornada normal de trabajo."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.1 del RD 462/2002 enumera las comisiones de servicio, los desplazamientos dentro del término municipal, los traslados de residencia y las asistencias. Los servicios extraordinarios fuera de la jornada se retribuyen con gratificaciones, que son retribución complementaria.",
+    "cita": {
+      "norma": "Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio",
+      "articulo": "art. 1.1",
+      "boe_id": "BOE-A-2002-10337",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a1"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-017",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "En relación con las comisiones de servicio con derecho a indemnización, señale la afirmación correcta:",
+    "opciones": [
+      "Son comisiones de servicio los cometidos desempeñados dentro del término municipal de la residencia oficial, siempre que duren más de cinco horas.",
+      "El desplazamiento habitual desde el lugar en que se esté autorizado a residir hasta el centro de trabajo no puede considerarse comisión de servicio, aunque estén en términos municipales distintos.",
+      "La residencia oficial es, en todo caso, el municipio en que el empleado esté empadronado.",
+      "Dan lugar a indemnización las comisiones realizadas a iniciativa propia, salvo renuncia expresa del interesado."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 3.1 del RD 462/2002 sitúa la comisión fuera del término municipal de la residencia oficial, que es el de la oficina del puesto habitual, y excluye el desplazamiento habitual. El art. 3.3 excluye las comisiones a iniciativa propia, salvo las obligadas por la función de alto cargo.",
+    "cita": {
+      "norma": "Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio",
+      "articulo": "art. 3",
+      "boe_id": "BOE-A-2002-10337",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-018",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "Salvo casos excepcionales, toda comisión de servicio con derecho a indemnización no durará más de:",
+    "opciones": [
+      "Tres meses en territorio nacional y seis meses en el extranjero.",
+      "Un mes en territorio nacional y tres meses en el extranjero.",
+      "Un mes en territorio nacional y dos meses en el extranjero.",
+      "Quince días en territorio nacional y un mes en el extranjero."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 5.1 del RD 462/2002 fija esos límites. Las comisiones que excepcionalmente los superen tienen la consideración de residencia eventual (art. 6.1).",
+    "cita": {
+      "norma": "Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio",
+      "articulo": "art. 5.1",
+      "boe_id": "BOE-A-2002-10337",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a5"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-019",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "La duración de una comisión con la consideración de residencia eventual no podrá exceder de:",
+    "opciones": [
+      "Seis meses, prorrogables por otros seis.",
+      "Dos años, sin posibilidad de prórroga.",
+      "Un año, prorrogable por periodos anuales mientras subsista la necesidad del servicio.",
+      "Un año, salvo prórroga por el tiempo estrictamente indispensable, que en ningún caso podrá exceder de un año."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 6.2 del RD 462/2002 limita la residencia eventual a un año, prorrogable por la autoridad que designó la comisión por un máximo de otro año. Si se prevé de inicio más de un año, debe crearse el puesto (art. 6.3).",
+    "cita": {
+      "norma": "Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio",
+      "articulo": "art. 6.2",
+      "boe_id": "BOE-A-2002-10337",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a6"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T46-020",
+    "bloque": "V",
+    "tema": 46,
+    "enunciado": "En una comisión de servicio de duración igual o inferior a un día natural, el comisionado percibirá, con carácter general:",
+    "opciones": [
+      "El 50 por 100 del importe de la dieta por manutención si la comisión dura al menos cinco horas, se inicia antes de las catorce horas y finaliza después de las dieciséis horas.",
+      "El 100 por 100 de la dieta por manutención, siempre que la comisión dure al menos cinco horas.",
+      "El 50 por 100 de la dieta por manutención y los gastos de alojamiento de un día, si la comisión finaliza después de las veintidós horas.",
+      "El 50 por 100 de la dieta por manutención si la comisión dura al menos tres horas y se inicia antes de las doce horas."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 12.1 del RD 462/2002 excluye en general el alojamiento y la manutención en estas comisiones, salvo el 50 % de la manutención en el supuesto horario indicado. El alojamiento de un día solo se prevé para el personal de vuelo al servicio de altos cargos.",
+    "cita": {
+      "norma": "Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio",
+      "articulo": "art. 12.1",
+      "boe_id": "BOE-A-2002-10337",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-10337#a12"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-001",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Según el Estatuto Básico del Empleado Público, el personal laboral al servicio de las Administraciones Públicas se rige:",
+    "opciones": [
+      "Por el Estatuto en su integridad y, con carácter supletorio, por la legislación laboral.",
+      "Por la legislación laboral, por las demás normas convencionalmente aplicables y por los preceptos del Estatuto que así lo dispongan.",
+      "Exclusivamente por la legislación laboral y el convenio colectivo aplicable, sin que le resulte de aplicación precepto alguno del Estatuto.",
+      "Por el Estatuto en todo lo no regulado expresamente por el convenio colectivo, salvo en materia de retribuciones."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 7 TREBEP aplica al personal laboral la legislación laboral, las normas convencionales y los preceptos del Estatuto que así lo dispongan.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 7",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-002",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "¿En cuál de las siguientes materias el personal laboral de las Administraciones Públicas se rige por lo previsto en el Estatuto Básico, sin que le sean de aplicación las previsiones del Estatuto de los Trabajadores sobre suspensión del contrato por los mismos supuestos de hecho?",
+    "opciones": [
+      "Las vacaciones anuales retribuidas.",
+      "La excedencia voluntaria.",
+      "La incapacidad temporal.",
+      "El permiso por lactancia."
+    ],
+    "correcta": 3,
+    "explicacion": "El párrafo segundo del art. 7 TREBEP (redacción del RDL 9/2025) somete al Estatuto los permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 7",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-003",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Es personal laboral el que presta servicios retribuidos por las Administraciones Públicas en virtud de:",
+    "opciones": [
+      "Nombramiento legal sujeto al Derecho Administrativo, en cualquiera de las modalidades previstas en la legislación laboral.",
+      "Contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación previstas en la legislación laboral; en función de su duración, puede ser fijo, por tiempo indefinido o temporal.",
+      "Contrato de trabajo formalizado por escrito, que solo puede ser fijo o temporal.",
+      "Contrato de trabajo verbal o escrito, en las modalidades que determine el convenio colectivo aplicable."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 11.1 TREBEP exige contrato de trabajo formalizado por escrito y distingue personal laboral fijo, por tiempo indefinido o temporal (también art. 8.2.c).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 11.1",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-004",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "El ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales corresponde:",
+    "opciones": [
+      "Exclusivamente a los funcionarios públicos, en los términos que establezca la ley de desarrollo de cada Administración Pública.",
+      "A los funcionarios y al personal laboral fijo, pero no al personal laboral temporal.",
+      "Preferentemente a los funcionarios, pudiendo atribuirse al personal laboral mediante convenio colectivo.",
+      "Exclusivamente a los funcionarios de carrera, con exclusión en todo caso de los funcionarios interinos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 9.2 TREBEP reserva esas funciones a los funcionarios públicos, sin distinguir entre de carrera e interinos. El art. 11.2 obliga a respetar esa reserva al determinar los puestos que puede desempeñar el personal laboral.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 9.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-005",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Además de por los principios de igualdad, mérito y capacidad, ¿por qué principio se rige específicamente, según el artículo 11.3 del Estatuto Básico, la selección del personal laboral temporal?",
+    "opciones": [
+      "Por el principio de preferencia de quienes ya hayan prestado servicios temporales.",
+      "Por el principio de prioridad de la bolsa de trabajo de la Administración contratante.",
+      "Por el principio de libre designación por razones de urgencia.",
+      "Por el principio de celeridad."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 11.3 TREBEP añade, para el personal laboral temporal, el principio de celeridad, con la finalidad de atender razones expresamente justificadas de necesidad y urgencia.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 11.3",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-006",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Los extranjeros con residencia legal en España que no sean nacionales de Estados de la Unión Europea ni estén incluidos en los demás supuestos del artículo 57 del Estatuto Básico:",
+    "opciones": [
+      "Pueden acceder como personal laboral, siempre que acrediten al menos cinco años de residencia legal.",
+      "Pueden acceder como personal funcionario en igualdad de condiciones, salvo a los empleos que impliquen ejercicio de poder público.",
+      "Pueden acceder a las Administraciones Públicas como personal laboral, en igualdad de condiciones que los españoles.",
+      "Solo pueden acceder como personal laboral temporal."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 57.4 TREBEP permite a los extranjeros con residencia legal en España acceder como personal laboral en igualdad de condiciones. El acceso como funcionario con la excepción del poder público corresponde a los nacionales de la UE y asimilados (art. 57.1 a 3).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 57.4",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a57"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-007",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Los sistemas selectivos del personal laboral fijo son:",
+    "opciones": [
+      "La oposición y el concurso-oposición; el concurso de valoración de méritos solo puede aplicarse en virtud de ley.",
+      "El concurso de valoración de méritos con carácter general y, excepcionalmente, la oposición.",
+      "La oposición, el concurso-oposición o el concurso de valoración de méritos.",
+      "La oposición, el concurso-oposición y la libre designación."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 61.7 TREBEP admite para el personal laboral fijo el concurso de valoración de méritos junto con la oposición y el concurso-oposición. Para los funcionarios de carrera, el concurso solo cabe excepcionalmente en virtud de ley (art. 61.6).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "arts. 61.6 y 61.7",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a61"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-008",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "La provisión de puestos y la movilidad del personal laboral se realizarán:",
+    "opciones": [
+      "De conformidad con lo que establezcan los convenios colectivos aplicables y, en su defecto, por el sistema de provisión de puestos y movilidad del personal funcionario de carrera.",
+      "Por el sistema de provisión de puestos del personal funcionario de carrera y, supletoriamente, por lo que dispongan los convenios colectivos.",
+      "Exclusivamente conforme al Estatuto de los Trabajadores, sin que el Estatuto Básico contenga norma supletoria.",
+      "De conformidad con lo que establezcan los convenios colectivos y, en su defecto, por las reglas de movilidad geográfica del Estatuto de los Trabajadores."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 83 TREBEP remite a los convenios colectivos y, en su defecto, al sistema de provisión y movilidad del personal funcionario de carrera.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 83",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a83"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-009",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Según el Estatuto Básico, los órganos de gobierno de las Administraciones Públicas pueden suspender o modificar el cumplimiento de convenios colectivos o acuerdos ya firmados que afecten al personal laboral:",
+    "opciones": [
+      "Cuando lo acuerde la comisión paritaria del convenio, por causa grave de interés público.",
+      "En cualquier supuesto de insuficiencia presupuestaria sobrevenida, previa autorización de la jurisdicción social.",
+      "En ningún caso, porque el Estatuto garantiza sin excepciones el cumplimiento de los convenios y acuerdos firmados.",
+      "Excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, en la medida estrictamente necesaria e informando a las organizaciones sindicales."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 32.2 TREBEP garantiza el cumplimiento de los convenios salvo esa excepción, en la medida estrictamente necesaria y con información a las organizaciones sindicales sobre las causas.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 32.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a32"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-010",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Cuando se declare improcedente el despido de un trabajador laboral fijo de una Administración Pública acordado como consecuencia de la incoación de un expediente disciplinario por la comisión de una falta muy grave:",
+    "opciones": [
+      "La Administración podrá optar entre la readmisión y el abono de la indemnización.",
+      "Procederá la readmisión del trabajador.",
+      "Procederá el abono de la indemnización, sin posibilidad de readmisión.",
+      "Procederá la readmisión solo si el trabajador opta por ella en lugar de la indemnización."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 96.2 TREBEP impone la readmisión del personal laboral fijo en ese caso, a diferencia del régimen general de opción del Estatuto de los Trabajadores. El despido disciplinario solo puede sancionar faltas muy graves (art. 96.1.b).",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 96.2",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-011",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Las retribuciones del personal laboral de las Administraciones Públicas se determinan:",
+    "opciones": [
+      "Conforme a la estructura de retribuciones básicas y complementarias del personal funcionario, adaptada por el convenio colectivo.",
+      "De acuerdo con la legislación laboral, el convenio colectivo aplicable y el contrato de trabajo, respetando en todo caso lo establecido en el artículo 21 del Estatuto Básico.",
+      "Exclusivamente por el convenio colectivo, sin sujeción a los límites de la Ley de Presupuestos.",
+      "De acuerdo con el contrato de trabajo y, en su defecto, por las cuantías fijadas para los funcionarios del Subgrupo equivalente."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 27 TREBEP remite a la legislación laboral, el convenio y el contrato, con respeto al art. 21, que somete el incremento de la masa salarial del personal laboral a la ley de presupuestos.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "art. 27",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a27"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-012",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "El personal laboral fijo que a la entrada en vigor de la Ley 7/2007 estuviera desempeñando funciones de personal funcionario:",
+    "opciones": [
+      "Podrá integrarse directamente, sin pruebas selectivas, en el cuerpo o escala al que estén adscritas sus funciones.",
+      "Podrá participar en procesos de promoción interna por el sistema de concurso, valorándose únicamente los servicios prestados como laboral fijo.",
+      "Deberá cesar en esas funciones, aunque podrá optar a un puesto laboral de funciones equivalentes.",
+      "Podrá seguir desempeñándolas y participar en los procesos de promoción interna por concurso-oposición, valorándose como mérito los servicios prestados como laboral fijo y las pruebas selectivas superadas para acceder a esa condición."
+    ],
+    "correcta": 3,
+    "explicacion": "La disposición transitoria segunda TREBEP le permite seguir en esas funciones y participar en la promoción interna por concurso-oposición, si tiene la titulación y los demás requisitos.",
+    "cita": {
+      "norma": "Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público",
+      "articulo": "disposición transitoria segunda",
+      "boe_id": "BOE-A-2015-11719",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#dtsegunda"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-013",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "¿Cuál de los siguientes colectivos está incluido en el ámbito de aplicación del IV Convenio colectivo único para el personal laboral de la Administración General del Estado?",
+    "opciones": [
+      "El personal laboral que presta servicios en la Agencia Española de Protección de Datos.",
+      "El personal laboral que presta servicios en el exterior.",
+      "El personal de alta dirección contemplado en el artículo 2.1.a) del Estatuto de los Trabajadores.",
+      "El profesorado de religión contemplado en los acuerdos del Estado con las confesiones religiosas."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1.2.d) del IV Convenio Único incluye al personal laboral de la Agencia Española de Protección de Datos. Las otras tres opciones son exclusiones del art. 2, letras a), c) y h).",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "arts. 1.2 y 2",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a1"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-014",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Según el IV Convenio Único, las contrataciones de personal cuya relación se formalice expresamente fuera de convenio:",
+    "opciones": [
+      "Requieren la autorización previa de la Comisión Negociadora del Convenio, salvo en el personal de alta dirección.",
+      "Quedan incluidas en el ámbito del Convenio, salvo que el contrato disponga expresamente otra cosa.",
+      "Se realizarán de forma excepcional, informando a la Comisión Paritaria, en aquellos ámbitos en los que exista personal laboral del ámbito del Convenio que realice idénticas funciones.",
+      "Se realizarán de forma excepcional, previo informe favorable de la Dirección General de la Función Pública, en cualquier ámbito."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.f) del IV Convenio Único excluye a ese personal y exige que tales contrataciones sean excepcionales e informadas a la Comisión Paritaria.",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 2.f)",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a2"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-015",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "La inclusión en el ámbito del IV Convenio Único de nuevo personal con posterioridad a su entrada en vigor exige la conformidad de la mayoría del colectivo afectado. La propuesta se trata en la Subcomisión Paritaria correspondiente y se eleva para su aprobación a:",
+    "opciones": [
+      "La Comisión Negociadora del Convenio.",
+      "La Comisión Ejecutiva de la Comisión Interministerial de Retribuciones.",
+      "La Dirección General de Trabajo.",
+      "La Comisión Paritaria."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.3 del IV Convenio Único atribuye la aprobación a la Comisión Paritaria, previo informe favorable de las Direcciones Generales de Costes de Personal y de la Función Pública. La Comisión Negociadora aprueba, en cambio, la modificación de la clasificación de colectivos (art. 11.2).",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 1.3",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a1"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-016",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Según el IV Convenio Único, una vez denunciado el Convenio y hasta que se logre acuerdo expreso sobre otro que lo sustituya:",
+    "opciones": [
+      "Se mantendrá únicamente la vigencia de su contenido normativo.",
+      "Se mantendrá la vigencia de la totalidad de su contenido.",
+      "Perderá su vigencia transcurrido un año desde la denuncia, salvo pacto en contrario.",
+      "Se prorrogará automáticamente por un único periodo anual."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 3.3 del IV Convenio Único mantiene la vigencia de todo su contenido tras la denuncia. La prórroga automática por periodos anuales se aplica cuando no hay denuncia expresa.",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 3.3",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-017",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "En el sistema de clasificación del IV Convenio Único, ¿qué elemento agrupa el conjunto de titulaciones, cualificaciones, profesiones, oficios y ocupaciones atendiendo a criterios de afinidad de la competencia profesional?",
+    "opciones": [
+      "El grupo profesional.",
+      "La especialidad.",
+      "La familia profesional.",
+      "El área funcional."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 7.4 del IV Convenio Único define así la familia profesional. El grupo profesional agrupa aptitudes, titulaciones y contenido general de la prestación (art. 7.3), y la especialidad determina el contenido concreto y el perfil de cada puesto (art. 7.5).",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 7",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-018",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "Conforme al IV Convenio Único, el grupo profesional E1 corresponde a la siguiente titulación:",
+    "opciones": [
+      "Título de Graduado en Educación Secundaria Obligatoria o Título Profesional Básico, o equivalentes.",
+      "Título de Bachiller o Técnico, o equivalentes.",
+      "Sin titulación prevista en el sistema educativo.",
+      "Título clasificado en el Nivel 1 del Marco Español de Cualificaciones para la Educación Superior, o equivalentes."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 8.1.e) del IV Convenio Único asigna al grupo E1 el Graduado en ESO o el Título Profesional Básico. Bachiller o Técnico corresponde al E2, sin titulación al E0 y el Nivel 1 del MECES al M1.",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 8.1",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a8"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-019",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "En los puestos del grupo M1 cuyo contenido se corresponda con una cualificación profesional del Nivel 3 del Sistema Nacional de Cualificaciones Profesionales no incluida en ningún título de Formación Profesional de Grado Superior, la especialidad determinará:",
+    "opciones": [
+      "Dicha cualificación profesional.",
+      "La titulación o titulaciones universitarias exigidas para el ingreso.",
+      "La creación de una especialidad por la Comisión Ejecutiva de la Comisión Interministerial de Retribuciones, previa aprobación por la Comisión Paritaria.",
+      "La titulación de Formación Profesional de Grado Medio afín que fije la Comisión Paritaria."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 10.3.b) del IV Convenio Único dispone que, en ese caso, la especialidad determina la cualificación profesional. La titulación universitaria es propia de M3 y M2 (art. 10.2), y la creación por la Comisión Ejecutiva de la CIR se prevé para el resto de puestos de E2, E1 y E0.",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 10.3.b)",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a1-2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T47-020",
+    "bloque": "V",
+    "tema": 47,
+    "enunciado": "La modificación de la clasificación profesional de determinados colectivos de personal incluidos en el IV Convenio Único solo podrá ser aprobada por:",
+    "opciones": [
+      "La Comisión Paritaria, a propuesta de la Subcomisión Paritaria correspondiente y previo informe favorable de la Comisión Negociadora.",
+      "La Comisión Ejecutiva de la Comisión Interministerial de Retribuciones, previo informe de la Comisión Paritaria.",
+      "La Comisión Negociadora del Convenio, a propuesta de la Subcomisión Paritaria correspondiente y previo informe favorable de la Comisión Paritaria.",
+      "La Comisión Negociadora del Convenio, a propuesta del Departamento afectado y sin necesidad de informe previo."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 11.2 del IV Convenio Único atribuye la aprobación a la Comisión Negociadora, a propuesta de la Subcomisión Paritaria y previo informe favorable de la Comisión Paritaria. Según el art. 11.1, solo procede si cambia el contenido de la prestación del colectivo.",
+    "cita": {
+      "norma": "Resolución de 13 de mayo de 2019, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo único para el personal laboral de la Administración General del Estado",
+      "articulo": "art. 11.2",
+      "boe_id": "BOE-A-2019-7414",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2019-7414#a1-3"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]

@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T8-001",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En la organización central de la Administración General del Estado, ¿cuál de los siguientes es un órgano superior?",
+    "opciones": [
+      "Los Directores generales.",
+      "Los Subsecretarios.",
+      "Los Secretarios generales.",
+      "Los Secretarios de Estado."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 55.3.a) de la Ley 40/2015 solo considera órganos superiores a los Ministros y a los Secretarios de Estado; Subsecretarios, Secretarios generales y Directores generales son órganos directivos (art. 55.3.b).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 55.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a55"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-002",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Subdelegados del Gobierno en las provincias:",
+    "opciones": [
+      "Tienen nivel de Subdirector general y son nombrados por el Ministro del Interior, a propuesta del Delegado del Gobierno.",
+      "Tienen rango de Subsecretario y son nombrados por real decreto del Consejo de Ministros a propuesta del Presidente del Gobierno.",
+      "Tienen nivel de Subdirector general y son nombrados por el Delegado del Gobierno por libre designación entre funcionarios de carrera del Subgrupo A1.",
+      "Tienen categoría de Director general y son nombrados por el Delegado del Gobierno entre funcionarios de carrera de los Subgrupos A1 o A2."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 55.4 les da nivel de Subdirector general (el rango de Subsecretario es el de los Delegados) y el art. 74 dispone que los nombra el Delegado del Gobierno por libre designación entre funcionarios de carrera del Subgrupo A1.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 55.4 y 74",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a74"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-003",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "¿Cuál de los siguientes titulares de órganos de la Administración General del Estado NO tiene la condición de alto cargo según la Ley 40/2015?",
+    "opciones": [
+      "Los Secretarios generales técnicos.",
+      "Los Subdirectores generales.",
+      "Los Directores generales.",
+      "Los Delegados del Gobierno en las Comunidades Autónomas."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el art. 55.6, los órganos superiores y directivos tienen la condición de alto cargo, excepto los Subdirectores generales y asimilados; los Delegados del Gobierno son órganos directivos (art. 55.4).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 55.6",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a55"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-004",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "La determinación del número, la denominación y el ámbito de competencia respectivo de los Ministerios y las Secretarías de Estado se establece mediante:",
+    "opciones": [
+      "Real decreto del Presidente del Gobierno.",
+      "Real decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno.",
+      "Ley de las Cortes Generales, a iniciativa del Gobierno.",
+      "Real decreto del Consejo de Ministros, a iniciativa del Ministro interesado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 57.3 de la Ley 40/2015 atribuye esa determinación a un real decreto del Presidente del Gobierno, no del Consejo de Ministros.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 57.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a57"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-005",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En un Ministerio, las Subdirecciones Generales se crean, modifican y suprimen:",
+    "opciones": [
+      "Por real decreto del Consejo de Ministros, a iniciativa del Ministro interesado.",
+      "Por orden del Ministro respectivo.",
+      "A través de las relaciones de puestos de trabajo, que se aprueban conforme a su regulación específica.",
+      "Por real decreto del Presidente del Gobierno."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 59.1 exige real decreto del Consejo de Ministros, a iniciativa del Ministro interesado, para las Subdirecciones Generales; la orden ministerial es para los órganos de nivel inferior (art. 59.2) y la RPT para las unidades que no son órganos (art. 59.3).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 59",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a59"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-006",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Además de los principios generales del artículo 3 de la Ley 40/2015, la Administración General del Estado actúa y se organiza de acuerdo con los principios de:",
+    "opciones": [
+      "Descentralización territorial y desconcentración funcional.",
+      "Descentralización funcional y desconcentración funcional y territorial.",
+      "Autonomía de gestión, jerarquía y coordinación territorial.",
+      "Desconcentración territorial y descentralización política."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 54.1 añade a los principios del art. 3 los de descentralización funcional y desconcentración funcional y territorial.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 54.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a54"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-007",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En la ordenación jerárquica de los órganos ministeriales, señale la afirmación correcta:",
+    "opciones": [
+      "Tanto los Secretarios generales como los Secretarios generales técnicos tienen categoría de Subsecretario.",
+      "Los Secretarios generales tienen categoría de Secretario de Estado y los Secretarios generales técnicos, de Subsecretario.",
+      "Los Secretarios generales tienen categoría de Subsecretario y los Secretarios generales técnicos, de Director general.",
+      "Los Secretarios generales tienen categoría de Director general y los Secretarios generales técnicos, de Subdirector general."
+    ],
+    "correcta": 2,
+    "explicacion": "Así lo dispone el párrafo segundo del art. 60.2 de la Ley 40/2015, que el art. 65.2 confirma para los Secretarios generales técnicos.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 60.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a60"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-008",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En un Departamento ministerial, la imposición de la sanción de separación del servicio por faltas muy graves corresponde:",
+    "opciones": [
+      "Al Consejo de Ministros.",
+      "Al Subsecretario.",
+      "Al Secretario de Estado del que dependa el funcionario.",
+      "Al Ministro."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 61.s) atribuye al Ministro la sanción de separación del servicio; el Subsecretario ejerce la potestad disciplinaria por faltas graves o muy graves, salvo la separación del servicio (art. 63.1.ñ).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 61.s) y 63.1.ñ)",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a61"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-009",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Subdirectores generales son nombrados y cesados:",
+    "opciones": [
+      "Por el Director general del que dependan, con conocimiento del Subsecretario.",
+      "Por real decreto del Consejo de Ministros, a propuesta del titular del Departamento.",
+      "Por el Ministro, Secretario de Estado o Subsecretario del que dependan.",
+      "Por el Subsecretario del Departamento en todo caso, como jefe superior del personal."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 67.2 dispone que los Subdirectores generales son nombrados, respetando los principios de igualdad, mérito y capacidad, y cesados por el Ministro, Secretario de Estado o Subsecretario del que dependan.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 67.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a67"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-010",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los nombramientos de los Secretarios generales han de efectuarse entre:",
+    "opciones": [
+      "Funcionarios de carrera de la Administración General del Estado pertenecientes al Subgrupo A1, exclusivamente.",
+      "Funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales del Subgrupo A1, o personas que hubieran perdido tal condición por jubilación.",
+      "Funcionarios de carrera del Subgrupo A1, salvo que el real decreto de estructura permita otra cosa mediante memoria razonada.",
+      "Personas con cualificación y experiencia en el desempeño de puestos de responsabilidad en la gestión pública o privada."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 64.3 exige cualificación y experiencia en puestos de responsabilidad en la gestión pública o privada; las otras fórmulas corresponden a Subsecretarios (art. 63.3) y Directores generales (art. 66.2).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 64.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a64"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-011",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Respecto del nombramiento de los Directores generales, señale la afirmación correcta:",
+    "opciones": [
+      "Debe recaer siempre en funcionarios de carrera del Subgrupo A1, sin que quepa excepción alguna.",
+      "Puede recaer en quien no sea funcionario si el real decreto de estructura lo permite por las características específicas de las funciones, lo que debe motivarse mediante memoria razonada.",
+      "Se efectúa por orden del Ministro del Departamento entre funcionarios de carrera del Estado, de las Comunidades Autónomas o de las Entidades locales.",
+      "Debe recaer en funcionarios de carrera de los Subgrupos A1 o A2, salvo que la relación de puestos de trabajo disponga otra cosa."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 66.2 prevé su nombramiento por real decreto del Consejo de Ministros entre funcionarios del Subgrupo A1 (o jubilados), salvo que el real decreto de estructura permita, con memoria razonada, que el titular no sea funcionario.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 66.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a66"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-012",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Secretarios generales técnicos tienen, en todo caso, las competencias relativas a:",
+    "opciones": [
+      "Producción normativa, asistencia jurídica y publicaciones.",
+      "Gestión financiera, recursos humanos y publicaciones.",
+      "Producción normativa, inspección de servicios y estadística.",
+      "Asistencia jurídica, contratación y gestión patrimonial."
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 65.1, bajo la inmediata dependencia del Subsecretario, los Secretarios generales técnicos tienen en todo caso las competencias de producción normativa, asistencia jurídica y publicaciones.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 65.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a65"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-013",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En un Ministerio, la jefatura superior de todo el personal del Departamento corresponde:",
+    "opciones": [
+      "Al Secretario general técnico.",
+      "Al Ministro.",
+      "Al Subsecretario.",
+      "Al Secretario de Estado de mayor antigüedad."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 63.1.f) atribuye al Subsecretario la jefatura superior de todo el personal; el Ministro es el jefe superior del Departamento (art. 60.1), que es cosa distinta.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 60.1 y 63.1.f)",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a63"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-014",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Delegados del Gobierno en las Comunidades Autónomas dependen:",
+    "opciones": [
+      "Orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia.",
+      "Orgánica y funcionalmente del Ministerio del Interior.",
+      "Orgánicamente del Ministerio competente por razón de la materia y funcionalmente del Presidente del Gobierno.",
+      "Orgánicamente del Consejo de Ministros y funcionalmente del Presidente de la Comunidad Autónoma."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 72.3 dispone que son órganos directivos con rango de Subsecretario que dependen orgánicamente del Presidente del Gobierno y funcionalmente del Ministerio competente por razón de la materia.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 72.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a72"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-015",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Delegados del Gobierno en las Comunidades Autónomas son nombrados y separados:",
+    "opciones": [
+      "Por el Rey, a propuesta del Presidente del Gobierno y previa audiencia del Presidente de la Comunidad Autónoma.",
+      "Por real decreto del Presidente del Gobierno, entre funcionarios de carrera del Subgrupo A1.",
+      "Por real decreto del Consejo de Ministros, a propuesta del Ministro del Interior.",
+      "Por real decreto del Consejo de Ministros, a propuesta del Presidente del Gobierno."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 72.4 establece el real decreto del Consejo de Ministros a propuesta del Presidente del Gobierno, atendiendo a criterios de competencia profesional y experiencia.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 72.4",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a72"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-016",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "En caso de ausencia, vacante o enfermedad del Delegado del Gobierno en una Comunidad Autónoma pluriprovincial, será suplido:",
+    "opciones": [
+      "Por el Secretario General de la Delegación del Gobierno.",
+      "Por el Subdelegado del Gobierno que el Delegado designe y, en su defecto, por el de la provincia en que tenga su sede la Delegación.",
+      "Por el Subdelegado del Gobierno de mayor antigüedad en el cargo y, en su defecto, por el Secretario General de la Delegación del Gobierno.",
+      "Por quien designe el Consejo de Ministros a propuesta del Presidente del Gobierno."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 72.5 fija esa regla; la suplencia por el Secretario General solo opera en las Comunidades uniprovinciales en las que no exista Subdelegado.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 72.5",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a72"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-017",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "¿Cuál de las siguientes competencias corresponde al Subdelegado del Gobierno en la provincia?",
+    "opciones": [
+      "Nombrar a los Directores Insulares de la Administración General del Estado.",
+      "Dirigir y coordinar la protección civil en el ámbito de la provincia.",
+      "Elevar anualmente al Gobierno un informe sobre el funcionamiento de los servicios públicos estatales en el ámbito autonómico.",
+      "Resolver las reclamaciones de responsabilidad patrimonial derivadas de la actuación de la Subdelegación."
+    ],
+    "correcta": 1,
+    "explicacion": "La protección civil provincial es competencia del Subdelegado (art. 75.c); nombrar Directores Insulares y elevar el informe anual corresponden al Delegado (art. 73.1), y la responsabilidad patrimonial la resuelve el titular del Ministerio competente (art. 73.1.d).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 73 y 75",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a75"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-018",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los Directores Insulares de la Administración General del Estado:",
+    "opciones": [
+      "Son nombrados por el Ministro competente en materia de Administración territorial y dependen funcionalmente del Delegado del Gobierno.",
+      "Son nombrados por real decreto del Consejo de Ministros y dependen jerárquicamente del Presidente del Cabildo o Consejo Insular.",
+      "Son nombrados por el Subdelegado del Gobierno y tienen, en todo caso, rango de Subdirector general.",
+      "Son nombrados por el Delegado del Gobierno por libre designación y dependen jerárquicamente del Delegado o, cuando exista, del Subdelegado del Gobierno en la provincia."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 70 dispone que los nombra el Delegado del Gobierno por libre designación entre funcionarios del Subgrupo A1, con el nivel que fije la RPT, y que dependen jerárquicamente del Delegado o del Subdelegado en la provincia cuando exista.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 70",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a70"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-019",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Los servicios territoriales de la Administración General del Estado no integrados en las Delegaciones del Gobierno dependen:",
+    "opciones": [
+      "Del órgano central competente sobre el sector de actividad en el que operen.",
+      "Del Delegado del Gobierno, a través de la Secretaría General de la Delegación.",
+      "Del Subdelegado del Gobierno de la provincia en la que radiquen.",
+      "De la Comisión interministerial de coordinación de la Administración periférica del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 71.3, dependen del órgano central competente sobre su sector, que fija sus objetivos y controla su ejecución; son los integrados los que dependen del Delegado o Subdelegado a través de la Secretaría General (art. 71.4).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 71.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a71"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T8-020",
+    "bloque": "I",
+    "tema": 8,
+    "enunciado": "Según la Ley 2/2014, de la Acción y del Servicio Exterior del Estado, las Oficinas Consulares honorarias se crean:",
+    "opciones": [
+      "Por real decreto del Consejo de Ministros a propuesta del Ministro de Asuntos Exteriores, como los Embajadores.",
+      "Por real decreto del Consejo de Ministros, previo informe del Consejo Ejecutivo de Política Exterior.",
+      "Por orden del Ministro de Asuntos Exteriores.",
+      "Por acuerdo del Jefe de la Misión Diplomática Permanente correspondiente."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 48.1 de la Ley 2/2014 dispone que las Oficinas Consulares honorarias se crean por orden del Ministro de Asuntos Exteriores; el real decreto del Consejo de Ministros es para las Oficinas Consulares de carrera (art. 47.2) y la designación de Embajadores (art. 44.4).",
+    "cita": {
+      "norma": "Ley 2/2014, de 25 de marzo, de la Acción y del Servicio Exterior del Estado",
+      "articulo": "arts. 44.4, 47.2 y 48.1",
+      "boe_id": "BOE-A-2014-3248",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-3248#a48"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-001",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Según la Ley 40/2015, los organismos públicos vinculados o dependientes de la Administración General del Estado se clasifican en:",
+    "opciones": [
+      "Organismos autónomos, entidades públicas empresariales, agencias estatales y consorcios.",
+      "Organismos autónomos, entidades públicas empresariales y autoridades administrativas independientes.",
+      "Organismos autónomos, entidades públicas empresariales y agencias estatales.",
+      "Organismos autónomos, sociedades mercantiles estatales y entidades públicas empresariales."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 84.1.a) clasifica los organismos públicos estatales en organismos autónomos, entidades públicas empresariales y agencias estatales; las autoridades administrativas independientes, los consorcios y las sociedades mercantiles figuran en otras letras del mismo apartado.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 84.1.a)",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a84"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-002",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "La creación de un organismo público estatal y la aprobación de sus estatutos se efectúan, respectivamente, mediante:",
+    "opciones": [
+      "Real decreto del Consejo de Ministros y orden del Ministro de adscripción.",
+      "Ley y real decreto del Consejo de Ministros.",
+      "Ley y orden del Ministro al que esté vinculado el organismo.",
+      "Real decreto del Consejo de Ministros en ambos casos."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 91.1 exige ley para crear organismos públicos y el art. 93.2 dispone que sus estatutos se aprueban por real decreto del Consejo de Ministros.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 91.1 y 93.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a91"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-003",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Dentro de su esfera de competencia, a los organismos públicos les corresponden las potestades administrativas precisas para el cumplimiento de sus fines, en los términos que prevean sus estatutos, salvo la potestad:",
+    "opciones": [
+      "Expropiatoria.",
+      "Sancionadora.",
+      "De ordenar aspectos secundarios de su funcionamiento.",
+      "De revisión de oficio de sus actos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 89.2 exceptúa únicamente la potestad expropiatoria y permite que los estatutos atribuyan la de ordenar aspectos secundarios del funcionamiento.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 89.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a89"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-004",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "La transformación de una entidad del sector público institucional estatal en otra de distinta naturaleza jurídica se lleva a cabo:",
+    "opciones": [
+      "Mediante real decreto, aunque suponga modificación de la ley de creación, salvo la transformación en agencia estatal, que debe efectuarse por ley.",
+      "Mediante ley en todo caso, por afectar a la ley de creación de la entidad.",
+      "Mediante real decreto, salvo la transformación en sociedad mercantil estatal, que requiere acuerdo del Consejo de Ministros.",
+      "Mediante orden del Ministro de adscripción, previo informe preceptivo de la Intervención General de la Administración del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 87.3 prevé el real decreto aunque se modifique la ley de creación, con la única salvedad de la transformación en agencias estatales, que exige ley.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 87.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a87"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-005",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Cuando un organismo público estatal incurra en una de las causas de disolución de las letras a) a e) del artículo 96.1 de la Ley 40/2015, el titular de su máximo órgano de dirección debe comunicarlo al titular del departamento de adscripción en el plazo de:",
+    "opciones": [
+      "Un mes desde que concurra la causa de disolución.",
+      "Dos meses desde que concurra la causa de disolución.",
+      "Tres meses desde que concurra la causa de disolución.",
+      "Quince días hábiles desde que concurra la causa de disolución."
+    ],
+    "correcta": 1,
+    "explicacion": "Según el art. 96.2, el plazo es de dos meses; si transcurre sin comunicación, el organismo queda automáticamente disuelto.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 96.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a96"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-006",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "¿Cuál de las siguientes entidades tiene la consideración de Administración Pública a efectos de la Ley 40/2015?",
+    "opciones": [
+      "Una fundación del sector público estatal.",
+      "Una sociedad mercantil estatal.",
+      "Un organismo autónomo estatal.",
+      "Un fondo carente de personalidad jurídica."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.3 considera Administraciones Públicas, además de las territoriales, a los organismos públicos y entidades de derecho público del art. 2.2.a); las entidades de derecho privado y los fondos sin personalidad no lo son.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 2.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-007",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "En cuanto al régimen de su personal, señale la afirmación correcta:",
+    "opciones": [
+      "El personal de las sociedades mercantiles estatales se rige por el Derecho laboral, salvo el directivo, que se rige por el Derecho administrativo.",
+      "El personal de los organismos autónomos es exclusivamente funcionario.",
+      "El personal de las entidades públicas empresariales es funcionario o laboral, en las mismas condiciones que el de los organismos autónomos.",
+      "El personal de las entidades públicas empresariales se rige por el Derecho laboral, con las excepciones relativas a los funcionarios públicos de la Administración General del Estado."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 106.1 somete al personal de las entidades públicas empresariales al Derecho laboral, salvo los funcionarios de la AGE; el de los organismos autónomos es funcionario o laboral (art. 100.1), y en las sociedades mercantiles estatales también el directivo es laboral (art. 117.4).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 100.1 y 106.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a106"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-008",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Las entidades públicas empresariales se rigen por el Derecho privado, excepto:",
+    "opciones": [
+      "En sus relaciones con terceros, que se rigen en todo caso por el Derecho administrativo.",
+      "En su régimen de personal, que es siempre funcionarial, y en sus relaciones con los usuarios de los servicios que presten, que se rigen por el Derecho administrativo.",
+      "En la formación de la voluntad de sus órganos, en el ejercicio de sus potestades administrativas y en los aspectos regulados para ellas en las normas administrativas.",
+      "En lo relativo a su patrimonio y contratación, que se rigen por el Derecho administrativo, sin otras excepciones."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 104 enumera como excepciones al Derecho privado la formación de la voluntad de sus órganos, el ejercicio de potestades administrativas y los aspectos regulados en la Ley 40/2015, su ley de creación, sus estatutos y demás normas administrativas.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 104",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a104"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-009",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Las entidades públicas empresariales se financian mayoritariamente con ingresos de mercado, a excepción de:",
+    "opciones": [
+      "Las que dependan directamente de la Administración General del Estado.",
+      "Las que dependan de un organismo autónomo y no directamente de la Administración General del Estado.",
+      "Las que ejerzan potestades administrativas atribuidas por sus estatutos junto con actividades prestacionales o de gestión de servicios públicos.",
+      "Las que tengan la condición o reúnan los requisitos para ser declaradas medio propio personificado conforme a la Ley de Contratos del Sector Público."
+    ],
+    "correcta": 3,
+    "explicacion": "Los arts. 103.1 y 107.3 establecen la financiación mayoritaria con ingresos de mercado, con la única excepción de las que sean o puedan ser declaradas medio propio personificado.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 103.1 y 107.3",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a107"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-010",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Las autoridades administrativas independientes de ámbito estatal:",
+    "opciones": [
+      "Son organismos autónomos dotados de especial autonomía, cuya independencia puede atribuirse por real decreto.",
+      "Tienen atribuidas funciones de regulación o supervisión de carácter externo sobre sectores económicos o actividades determinadas, lo que debe determinarse en una norma con rango de ley.",
+      "Carecen de personalidad jurídica propia y se integran, con independencia funcional, en el Ministerio con competencia sobre el sector económico o la actividad supervisados.",
+      "Se rigen exclusivamente por su ley de creación, sin que les sea aplicable supletoriamente la Ley 40/2015."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 109.1 las define como entidades de derecho público con personalidad jurídica propia y exige norma con rango de ley; el art. 110.1 les aplica supletoriamente la Ley 40/2015.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 109.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a109"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-011",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Es sociedad mercantil estatal aquella en la que la participación directa en su capital social de la Administración General del Estado o de las entidades del sector público institucional estatal, sumadas, sea:",
+    "opciones": [
+      "Superior al 50 por 100.",
+      "Igual o superior al 50 por 100.",
+      "Superior al 25 por 100.",
+      "Igual o superior a dos tercios."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 111.1.a) exige una participación directa superior al 50 por 100, sumando las de la AGE y las de todas las entidades del sector público institucional estatal que participen.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 111.1.a)",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a111"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-012",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Respecto de las sociedades mercantiles estatales, señale la afirmación correcta:",
+    "opciones": [
+      "Su creación debe efectuarse por ley, que fijará su capital social y el Ministerio que ejercerá su tutela funcional, sin que quepa la adquisición sobrevenida de ese carácter.",
+      "Pueden ejercer potestades administrativas siempre que así lo prevean sus estatutos.",
+      "En ningún caso pueden disponer de facultades que impliquen el ejercicio de autoridad pública, aunque excepcionalmente la ley puede atribuirles potestades administrativas.",
+      "Se rigen íntegramente por el ordenamiento jurídico privado, también en materia presupuestaria y de contratación."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 113 excluye las facultades de autoridad pública salvo atribución excepcional por ley y las somete al Derecho privado salvo en materia presupuestaria, contable, de personal, de control y de contratación; su creación la autoriza el Consejo de Ministros (art. 114.1).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 113 y 114.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a113"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-013",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "En los consorcios en los que participe la Administración General del Estado:",
+    "opciones": [
+      "Su creación debe autorizarse por ley y el convenio de creación precisa autorización previa del Consejo de Ministros.",
+      "Su creación se efectúa por real decreto del Consejo de Ministros, sin necesidad de convenio.",
+      "El convenio de creación lo suscribe el titular del departamento ministerial participante, que puede delegar esta competencia en el Subsecretario.",
+      "Su creación debe autorizarse por ley, pero el convenio no requiere autorización del Consejo de Ministros."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 123.2 exige autorización por ley y autorización previa del Consejo de Ministros del convenio, cuya suscripción corresponde al titular del departamento y no puede delegarse.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 123.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a123"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-014",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Conforme a los criterios ordenados por prioridad que establece la Ley 40/2015, el consorcio queda adscrito en primer lugar a la Administración Pública que:",
+    "opciones": [
+      "Tenga mayor número de habitantes o extensión territorial.",
+      "Financie en más de un cincuenta por ciento la actividad desarrollada por el consorcio.",
+      "Ostente el mayor porcentaje de participación en el fondo patrimonial.",
+      "Disponga de la mayoría de votos en los órganos de gobierno."
+    ],
+    "correcta": 3,
+    "explicacion": "El primer criterio del art. 120.2 es la mayoría de votos en los órganos de gobierno (letra a); los demás son criterios posteriores en el orden de prioridad (letras f, g y h).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 120.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a120"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-015",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "El cambio de adscripción a una Administración Pública conlleva la modificación de los estatutos en un plazo no superior a ___ en el caso de los consorcios y a ___ en el de las fundaciones del sector público, contados desde el inicio del ejercicio presupuestario siguiente:",
+    "opciones": [
+      "Tres meses; seis meses.",
+      "Seis meses; tres meses.",
+      "Seis meses en ambos casos.",
+      "Tres meses en ambos casos."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 120.4 fija seis meses para los consorcios y el art. 129.4, tres meses para las fundaciones del sector público.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 120.4 y 129.4",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a129"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-016",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "El ejercicio del derecho de separación de un consorcio por uno de sus miembros:",
+    "opciones": [
+      "No produce en ningún caso la disolución del consorcio, que continúa con los miembros restantes.",
+      "Produce su disolución, salvo que los demás miembros acuerden su continuidad y sigan en él al menos dos Administraciones, o entidades u organismos de más de una Administración.",
+      "Produce en todo caso la disolución y liquidación del consorcio.",
+      "Produce la disolución del consorcio solo si el miembro que se separa es la Administración de adscripción, salvo que sus estatutos prevean otra cosa."
+    ],
+    "correcta": 1,
+    "explicacion": "Así lo establece el art. 126.1; si el consorcio continúa y estaba adscrito a quien se separa, debe acordarse una nueva adscripción (art. 126.2.b).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 126.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a126"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-017",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Respecto de las fundaciones del sector público estatal, señale la afirmación correcta:",
+    "opciones": [
+      "Su creación se autoriza por acuerdo del Consejo de Ministros.",
+      "Pueden ejercer potestades administrativas cuando así lo prevea su ley de creación.",
+      "No pueden contar con aportaciones del sector privado a su patrimonio.",
+      "No pueden ejercer potestades públicas."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 128.2 prohíbe que ejerzan potestades públicas, el art. 128.3 admite aportación privada no mayoritaria y el art. 133.1 exige ley para su creación.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "arts. 128 y 133.1",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a128"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-018",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "Los fondos carentes de personalidad jurídica del sector público estatal:",
+    "opciones": [
+      "Se crean por ley y se extinguen por norma de rango reglamentario.",
+      "Se crean y se extinguen por ley.",
+      "Se crean por real decreto y se extinguen por orden ministerial.",
+      "Se crean por ley, que puede adscribirlos a cualquier entidad del sector público institucional estatal."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 137 exige ley para su creación, permite su extinción por norma reglamentaria y dispone que la norma de creación los adscriba expresamente a la AGE.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 137",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a137"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-019",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "La norma o el acto jurídico de creación de una entidad del sector público institucional debe notificarse, a efectos de su inscripción, al Inventario de Entidades del Sector Público Estatal, Autonómico y Local en el plazo de:",
+    "opciones": [
+      "Un mes desde la publicación de la norma o del acto en el boletín oficial.",
+      "Quince días hábiles desde la entrada en vigor de la norma o del acto.",
+      "Treinta días hábiles desde la entrada en vigor de la norma o del acto.",
+      "Diez días hábiles desde la aprobación de sus estatutos."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 83.2.a) fija treinta días hábiles; los quince días hábiles son el plazo para practicar la inscripción desde que se recibe la solicitud (art. 83.2.b).",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 83",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a83"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T9-020",
+    "bloque": "I",
+    "tema": 9,
+    "enunciado": "La fusión de organismos públicos estatales de la misma naturaleza jurídica se lleva a cabo:",
+    "opciones": [
+      "Mediante orden conjunta de los Ministros de adscripción, previo informe de la Intervención General.",
+      "Mediante ley, cuando suponga modificación de la ley de creación de alguno de ellos.",
+      "Mediante acuerdo del Consejo de Ministros, sin necesidad de norma de fusión.",
+      "Mediante norma reglamentaria, aunque suponga modificación de la ley de creación."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 94.2 permite la fusión por norma reglamentaria aunque modifique la ley de creación; si crea un nuevo organismo, debe cumplir los requisitos del art. 91.2.",
+    "cita": {
+      "norma": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+      "articulo": "art. 94.2",
+      "boe_id": "BOE-A-2015-10566",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a94"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-001",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En la vía ordinaria de acceso a la autonomía, la iniciativa del proceso autonómico corresponde, según la Constitución, a todas las Diputaciones interesadas o al órgano interinsular correspondiente y a:",
+    "opciones": [
+      "Las tres cuartas partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia.",
+      "Las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla.",
+      "La mayoría absoluta de los municipios de cada provincia o isla, cualquiera que sea su población.",
+      "Las dos terceras partes de los municipios cuya población represente, al menos, dos tercios del censo electoral de cada provincia o isla."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 143.2 exige las dos terceras partes de los municipios que representen al menos la mayoría del censo de cada provincia o isla; las tres cuartas partes son las del art. 151.1.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 143.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-002",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Si la iniciativa del proceso autonómico prevista en el artículo 143 de la Constitución no prospera:",
+    "opciones": [
+      "Solamente podrá reiterarse pasados cinco años.",
+      "Solamente podrá reiterarse pasados tres años.",
+      "Podrá reiterarse en cualquier momento por las Cortes Generales mediante ley orgánica.",
+      "Solamente podrá reiterarse una vez transcurrido el plazo de seis meses desde el primer acuerdo."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 143.3 fija cinco años; no debe confundirse con los seis meses del art. 143.2 para cumplir los requisitos de la iniciativa.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 143.3 y 148.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-003",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Para acceder a la autonomía por la vía del artículo 151.1 de la Constitución, la iniciativa debe ser ratificada mediante referéndum por:",
+    "opciones": [
+      "El voto afirmativo de la mayoría absoluta de los electores de cada provincia.",
+      "La mayoría de los votos válidamente emitidos en cada provincia.",
+      "El voto afirmativo de la mayoría absoluta de los electores del conjunto del territorio.",
+      "El voto afirmativo de dos tercios de los votos emitidos en cada provincia."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 151.1 exige la ratificación por la mayoría absoluta de los electores de cada provincia; la mayoría de votos válidos es la del referéndum del proyecto de Estatuto (art. 151.2.4.º).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 151.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a151"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-004",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Las Cortes Generales, mediante ley orgánica y por motivos de interés nacional, podrán:",
+    "opciones": [
+      "Autorizar la federación de dos o más Comunidades Autónomas para la gestión de servicios propios.",
+      "Autorizar la constitución de una comunidad autónoma cuando su ámbito territorial no supere el de una provincia y no reúna las condiciones del artículo 143.1.",
+      "Acordar la iniciativa autonómica cuando haya sido rechazada en referéndum en alguna provincia.",
+      "Reducir el plazo de cinco años previsto para reiterar una iniciativa autonómica fallida cuando concurran en las provincias afectadas características históricas comunes."
+    ],
+    "correcta": 1,
+    "explicacion": "Es el supuesto del art. 144.a); la federación de Comunidades está prohibida en todo caso (art. 145.1).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 144",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a144"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-005",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En relación con la cooperación entre Comunidades Autónomas, la Constitución dispone que:",
+    "opciones": [
+      "La federación de Comunidades Autónomas se admite cuando la autorizan las Cortes Generales mediante ley orgánica.",
+      "Los convenios para la gestión y prestación de servicios propios necesitan en todo caso la autorización de las Cortes Generales.",
+      "Los acuerdos de cooperación distintos de los convenios para la gestión y prestación de servicios propios necesitan la autorización de las Cortes Generales.",
+      "Los acuerdos de cooperación solo necesitan comunicación al Gobierno de la Nación."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 145.2 remite a los Estatutos los convenios de gestión de servicios propios, con comunicación a las Cortes, y exige autorización de las Cortes para los demás acuerdos; el art. 145.1 prohíbe la federación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 145",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-006",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En la vía del artículo 143 de la Constitución, el proyecto de Estatuto de Autonomía es elaborado por:",
+    "opciones": [
+      "Las Diputaciones provinciales interesadas o el órgano interinsular correspondiente, que lo elevan al Gobierno para su remisión a las Cortes Generales como proyecto de ley.",
+      "Una asamblea formada únicamente por los Diputados y Senadores elegidos en las circunscripciones afectadas.",
+      "La Comisión Constitucional del Congreso, con una delegación de las Diputaciones interesadas.",
+      "Una asamblea compuesta por los miembros de la Diputación u órgano interinsular de las provincias afectadas y por los Diputados y Senadores elegidos en ellas."
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo establece el art. 146; la asamblea formada solo por Diputados y Senadores es la de la vía del art. 151.2.1.º.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 146 y 151.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a146"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-007",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "¿Cuál de los siguientes contenidos NO figura expresamente en la Constitución entre los que deben contener los Estatutos de Autonomía?",
+    "opciones": [
+      "La denominación, organización y sede de las instituciones autónomas propias.",
+      "La delimitación de su territorio.",
+      "El régimen de financiación de la Comunidad Autónoma.",
+      "Las bases para el traspaso de los servicios correspondientes a las competencias asumidas."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 147.2 enumera denominación de la Comunidad, delimitación del territorio, denominación, organización y sede de las instituciones, y competencias asumidas con las bases para el traspaso de servicios; no menciona la financiación.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 147.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-008",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Los Estatutos aprobados por el procedimiento del artículo 151 de la Constitución, una vez sancionados y promulgados:",
+    "opciones": [
+      "Solamente podrán ser modificados por la Asamblea Legislativa por mayoría de dos tercios, sin intervención de las Cortes Generales.",
+      "Podrán ser modificados por ley ordinaria de las Cortes Generales, sin necesidad de referéndum.",
+      "Podrán ser modificados mediante el procedimiento en ellos establecido, sin necesidad de aprobación por las Cortes Generales.",
+      "Solamente podrán ser modificados mediante los procedimientos en ellos establecidos y con referéndum entre los electores inscritos en los censos correspondientes."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 152.2 exige el procedimiento estatutario y referéndum; además, toda reforma estatutaria requiere en todo caso aprobación por las Cortes Generales mediante ley orgánica (art. 147.3).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 147.3 y 152.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-009",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Los Estatutos de Autonomía se aprueban mediante:",
+    "opciones": [
+      "Ley ordinaria de las Cortes Generales, previo referéndum en todo caso.",
+      "Ley orgánica, que exige mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto.",
+      "Ley orgánica, que exige mayoría de tres quintos de cada Cámara.",
+      "Ley orgánica, que exige mayoría absoluta del Congreso y del Senado en votación final sobre el conjunto."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 81.1 incluye entre las leyes orgánicas las que aprueban los Estatutos de Autonomía y el art. 81.2 exige mayoría absoluta del Congreso en una votación final sobre el conjunto del proyecto.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 81",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-010",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Según la Constitución, la representación ordinaria del Estado en la Comunidad Autónoma corresponde:",
+    "opciones": [
+      "Al Presidente de la Comunidad Autónoma.",
+      "Al Delegado del Gobierno en la Comunidad Autónoma.",
+      "Al Presidente de la Asamblea Legislativa.",
+      "Al Presidente del Tribunal Superior de Justicia."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 152.1 atribuye al Presidente autonómico la suprema representación de la Comunidad y la ordinaria del Estado en ella; el art. 72.1 de la Ley 40/2015 lo reitera al definir la representación del Gobierno que ejerce el Delegado.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 152.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-011",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En los Estatutos aprobados por el procedimiento del artículo 151 de la Constitución, el Presidente de la Comunidad Autónoma:",
+    "opciones": [
+      "Es elegido por la Asamblea, aunque no sea miembro de ella, y nombrado por el Presidente del Gobierno.",
+      "Es elegido por sufragio universal directo de los ciudadanos de la Comunidad.",
+      "Es elegido por la Asamblea de entre sus miembros y nombrado por el Rey.",
+      "Es nombrado por el Rey a propuesta del Consejo de Gobierno."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 152.1 dispone que el Presidente es elegido por la Asamblea de entre sus miembros y nombrado por el Rey, y que responde políticamente ante ella junto con el Consejo de Gobierno.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 152.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-012",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "¿Cuál de las siguientes materias figura en la Constitución entre aquellas sobre las que las Comunidades Autónomas podrán asumir competencias?",
+    "opciones": [
+      "Las ferias interiores.",
+      "El comercio exterior.",
+      "La pesca marítima.",
+      "Los puertos de interés general."
+    ],
+    "correcta": 0,
+    "explicacion": "Las ferias interiores figuran en el art. 148.1.12.ª; el comercio exterior, la pesca marítima y los puertos de interés general son competencia exclusiva del Estado (art. 149.1.10.ª, 19.ª y 20.ª).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 148.1 y 149.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-013",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En materia laboral, la Constitución atribuye al Estado la competencia exclusiva sobre:",
+    "opciones": [
+      "Las bases y la coordinación general de la legislación laboral.",
+      "La legislación básica laboral, sin perjuicio de su desarrollo legislativo y ejecución por las Comunidades Autónomas.",
+      "La legislación y la ejecución laboral en todo el territorio nacional.",
+      "La legislación laboral, sin perjuicio de su ejecución por los órganos de las Comunidades Autónomas."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 149.1.7.ª reserva al Estado toda la legislación laboral (no solo la básica) y deja la ejecución a las Comunidades Autónomas.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 149.1.7.ª",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-014",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "En materia de protección del medio ambiente, la Constitución atribuye al Estado:",
+    "opciones": [
+      "La legislación y la gestión, salvo en los espacios naturales de interés autonómico.",
+      "La legislación básica, sin perjuicio de las facultades de las Comunidades Autónomas de establecer normas adicionales de protección.",
+      "La gestión, correspondiendo la legislación a las Comunidades Autónomas.",
+      "La legislación completa y la gestión de los espacios protegidos que afecten a más de una Comunidad Autónoma, sin que estas puedan dictar normas propias."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 149.1.23.ª reserva al Estado la legislación básica y permite normas adicionales de protección autonómicas; la gestión es materia asumible por las Comunidades (art. 148.1.9.ª).",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 148.1.9.ª y 149.1.23.ª",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-015",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Según la Constitución, la competencia sobre las materias que no se hayan asumido por los Estatutos de Autonomía:",
+    "opciones": [
+      "Corresponderá a las Comunidades Autónomas que la reclamen mediante reforma de su Estatuto.",
+      "Corresponderá al Estado.",
+      "Podrá corresponder a las Comunidades Autónomas por delegación de las Cortes Generales.",
+      "Corresponderá a quien determine el Tribunal Constitucional en cada caso."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 149.3 atribuye al Estado las materias no asumidas por los Estatutos, cuyas normas prevalecen en caso de conflicto en lo no atribuido en exclusiva a las Comunidades, y declara el derecho estatal supletorio.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 149.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-016",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "La apreciación de la necesidad de dictar leyes de armonización de las disposiciones normativas de las Comunidades Autónomas corresponde:",
+    "opciones": [
+      "A las Cortes Generales, por mayoría de tres quintos de cada Cámara.",
+      "Al Gobierno, previo dictamen del Consejo de Estado.",
+      "Al Congreso de los Diputados, por mayoría absoluta.",
+      "A las Cortes Generales, por mayoría absoluta de cada Cámara."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 150.3 atribuye esa apreciación a las Cortes Generales por mayoría absoluta de cada Cámara, cuando lo exija el interés general.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 150.3",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-017",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Según el artículo 153 de la Constitución, el control del ejercicio por las Comunidades Autónomas de las funciones delegadas conforme a su artículo 150.2 corresponde:",
+    "opciones": [
+      "Al Gobierno, previo dictamen del Consejo de Estado.",
+      "Al Tribunal Constitucional.",
+      "A la jurisdicción contencioso-administrativa.",
+      "A las Cortes Generales, en la forma que establezca la ley marco."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 153.b) atribuye al Gobierno, previo dictamen del Consejo de Estado, el control de las funciones delegadas del art. 150.2; el control de las leyes marco del art. 150.1 se fija en cada ley marco.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "arts. 150.2 y 153.b)",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a153"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-018",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Cuando el Gobierno impugna ante el Tribunal Constitucional disposiciones o resoluciones de los órganos de las Comunidades Autónomas:",
+    "opciones": [
+      "La impugnación produce la suspensión, que el Tribunal deberá ratificar o levantar en un plazo no superior a tres meses.",
+      "La impugnación no produce la suspensión, salvo que el Tribunal la acuerde en un plazo no superior a cinco meses.",
+      "La impugnación produce la suspensión, que el Tribunal deberá ratificar o levantar en un plazo no superior a cinco meses.",
+      "La impugnación produce la suspensión hasta que el Tribunal dicte sentencia."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 161.2 establece la suspensión automática y obliga al Tribunal a ratificarla o levantarla en un plazo no superior a cinco meses.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 161.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-019",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "Para que el Gobierno pueda adoptar las medidas necesarias para obligar a una Comunidad Autónoma al cumplimiento forzoso de sus obligaciones constitucionales, se requiere:",
+    "opciones": [
+      "Autorización de las Cortes Generales mediante ley orgánica.",
+      "Requerimiento previo al Presidente de la Comunidad Autónoma y, si no es atendido, la aprobación por mayoría absoluta del Congreso.",
+      "Dictamen previo del Consejo de Estado y aprobación por mayoría simple del Senado.",
+      "Requerimiento previo al Presidente de la Comunidad Autónoma y, si no es atendido, la aprobación por mayoría absoluta del Senado."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 155.1 exige requerimiento previo al Presidente autonómico y, si no se atiende, la aprobación por mayoría absoluta del Senado.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 155.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a155"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T10-020",
+    "bloque": "I",
+    "tema": 10,
+    "enunciado": "El Fondo de Compensación que la Constitución prevé para corregir desequilibrios económicos interterritoriales:",
+    "opciones": [
+      "Garantiza un nivel mínimo en la prestación de los servicios públicos fundamentales y lo distribuye el Consejo de Política Fiscal y Financiera.",
+      "Tiene como destino gastos corrientes y sus recursos son distribuidos por el Gobierno entre las Comunidades Autónomas.",
+      "Tiene como destino gastos de inversión y sus recursos son distribuidos por las Cortes Generales entre las Comunidades Autónomas y provincias, en su caso.",
+      "Tiene como destino gastos de inversión y sus recursos son distribuidos por el Gobierno entre los municipios."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 158.2 lo destina a gastos de inversión y atribuye su distribución a las Cortes Generales; la garantía de un nivel mínimo de servicios corresponde a la asignación del art. 158.1.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 158.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a158"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-001",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "¿Cuál de las siguientes tiene la consideración de Entidad Local territorial según la Ley 7/1985?",
+    "opciones": [
+      "La Isla en los archipiélagos balear y canario.",
+      "La Comarca.",
+      "El Área Metropolitana.",
+      "La Mancomunidad de Municipios."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 3.1 considera territoriales al Municipio, la Provincia y la Isla en los archipiélagos balear y canario; comarcas, áreas metropolitanas y mancomunidades son Entidades Locales no territoriales (art. 3.2).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 3",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-002",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Según la Constitución, los Alcaldes serán elegidos:",
+    "opciones": [
+      "Por los Concejales o por los vecinos.",
+      "Exclusivamente por los Concejales.",
+      "Por los vecinos mediante sufragio universal, igual, libre, directo y secreto.",
+      "Por el Pleno, a propuesta de la lista más votada."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 140 CE dispone que los Alcaldes serán elegidos por los Concejales o por los vecinos, y el art. 19.2 de la Ley 7/1985 lo reitera remitiéndose a la legislación electoral.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 140",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a140"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-003",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Cualquier alteración de los límites provinciales:",
+    "opciones": [
+      "Se regulará por la legislación de las Comunidades Autónomas sobre régimen local.",
+      "Habrá de ser aprobada por las Cortes Generales mediante ley orgánica.",
+      "Podrá producirse como consecuencia de la alteración de términos municipales acordada por la Comunidad Autónoma.",
+      "Habrá de ser aprobada por el Gobierno mediante real decreto, previo informe de la Comunidad Autónoma."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 141.1 CE exige ley orgánica de las Cortes Generales; el art. 13.1 de la Ley 7/1985 añade que la alteración de términos municipales no puede suponer en ningún caso modificación de los límites provinciales.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 141.1",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-004",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "La creación de nuevos municipios solo podrá realizarse sobre la base de núcleos de población territorialmente diferenciados de, al menos:",
+    "opciones": [
+      "3.000 habitantes.",
+      "5.000 habitantes.",
+      "4.000 habitantes.",
+      "10.000 habitantes."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 13.2 de la Ley 7/1985, en la redacción dada por el Real Decreto-ley 6/2023, exige al menos 4.000 habitantes, además de sostenibilidad financiera y suficiencia de recursos.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 13.2",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a13"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-005",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "El nuevo municipio resultante de una fusión acordada mediante convenio de fusión no podrá segregarse hasta transcurridos:",
+    "opciones": [
+      "Cuatro años, coincidentes con el primer mandato de la corporación.",
+      "Cinco años desde la adopción del convenio de fusión.",
+      "Ocho años desde la constitución de la nueva corporación.",
+      "Diez años desde la adopción del convenio de fusión."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 13.4 fija diez años; los cinco años son el plazo mínimo de preferencia en la asignación de planes de cooperación y subvenciones (art. 13.4.g).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 13.4",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a13"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-006",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Las potestades enumeradas en el artículo 4.1 de la Ley 7/1985 (reglamentaria, tributaria, expropiatoria, sancionadora, etc.) corresponden en todo caso:",
+    "opciones": [
+      "A los municipios, las provincias, las islas y las mancomunidades de municipios.",
+      "A todas las Entidades Locales, territoriales o no.",
+      "A los municipios, las provincias y las islas.",
+      "Únicamente a los municipios."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 4.1 las atribuye en todo caso a municipios, provincias e islas; para las demás entidades lo concretan las leyes autonómicas y para las mancomunidades, sus estatutos (art. 4.2 y 4.3).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 4",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a4"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-007",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "La Junta de Gobierno Local existe:",
+    "opciones": [
+      "En los municipios con población superior a 20.000 habitantes y en los de menos cuando lo decida el Alcalde.",
+      "En todos los ayuntamientos, cualquiera que sea su población.",
+      "En todos los municipios de gran población del título X y en los demás cuando lo acuerde el Pleno por mayoría absoluta del número legal de sus miembros.",
+      "En todos los municipios con población superior a 5.000 habitantes y en los de menos cuando así lo disponga su reglamento orgánico o lo acuerde el Pleno."
+    ],
+    "correcta": 3,
+    "explicacion": "Así lo dispone el art. 20.1.b) de la Ley 7/1985; el Alcalde, los Tenientes de Alcalde y el Pleno son los órganos que existen en todos los ayuntamientos (art. 20.1.a).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 20.1.b)",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-008",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "¿Cuál de los siguientes órganos existe en todos los municipios de régimen común?",
+    "opciones": [
+      "La Junta de Gobierno Local.",
+      "La Comisión Especial de Cuentas.",
+      "La Comisión Especial de Sugerencias y Reclamaciones.",
+      "Los órganos de estudio, informe o consulta de los asuntos que se someten al Pleno."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 20.1.e) dispone que la Comisión Especial de Cuentas existe en todos los municipios; la Junta de Gobierno Local y los órganos de estudio dependen de la población o de la decisión municipal, y la de Sugerencias y Reclamaciones es propia del título X o de acuerdo plenario.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 20.1",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a20"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-009",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "¿Cuál de las siguientes atribuciones puede delegar el Alcalde?",
+    "opciones": [
+      "El otorgamiento de licencias.",
+      "Dictar bandos.",
+      "La jefatura superior de todo el personal.",
+      "Adoptar personalmente medidas en caso de catástrofe o infortunios públicos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 21.3 declara indelegables, entre otras, la jefatura superior del personal y las atribuciones de las letras e) (bandos) y m) (catástrofes); el otorgamiento de licencias (letra q) no figura entre ellas.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 21.3",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a21"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-010",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "¿Cuál de las siguientes atribuciones del Pleno municipal puede delegarse en el Alcalde o en la Junta de Gobierno Local?",
+    "opciones": [
+      "La aprobación y modificación de los presupuestos.",
+      "La aprobación del reglamento orgánico y de las ordenanzas.",
+      "La declaración de lesividad de los actos del Ayuntamiento.",
+      "La aprobación de la plantilla de personal y de la relación de puestos de trabajo."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 22.4 excluye de la delegación las letras a) a i), l) y p) del art. 22.2; la declaración de lesividad es la letra k), que no figura entre las indelegables.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 22.4",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a22"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-011",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "La Junta de Gobierno Local se integra por el Alcalde y un número de Concejales:",
+    "opciones": [
+      "No superior al tercio del número legal de los mismos, nombrados y separados libremente por el Alcalde, dando cuenta al Pleno.",
+      "No superior a la mitad del número legal de los mismos, elegidos por el Pleno a propuesta del Alcalde.",
+      "No superior al tercio del número legal de los mismos, nombrados por el Alcalde previa aprobación del Pleno.",
+      "Igual al de Tenientes de Alcalde, nombrados por el Alcalde entre los Concejales de su grupo político."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 23.1 limita su número al tercio del número legal de Concejales y atribuye su libre nombramiento y separación al Alcalde, que solo da cuenta al Pleno.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 23.1",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a23"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-012",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Los Tenientes de Alcalde:",
+    "opciones": [
+      "Sustituyen al Alcalde por orden de antigüedad como Concejales en los casos de vacante, ausencia o enfermedad.",
+      "Son elegidos por el Pleno de entre los Concejales que formen parte de la Junta de Gobierno Local, por mayoría absoluta del número legal de miembros.",
+      "Son libremente designados por el Alcalde de entre cualesquiera Concejales, aunque exista Junta de Gobierno Local.",
+      "Son libremente designados y removidos por el Alcalde de entre los miembros de la Junta de Gobierno Local y, donde esta no exista, de entre los Concejales."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 23.3 dispone esa forma de designación y que sustituyen al Alcalde por el orden de su nombramiento, no por antigüedad; el art. 21.2 atribuye su nombramiento al Alcalde.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 23.3",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a23"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-013",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "En los municipios con población superior a 5.000 habitantes deben prestarse, además de los servicios obligatorios en todos los municipios:",
+    "opciones": [
+      "Protección civil, prevención y extinción de incendios e instalaciones deportivas de uso público.",
+      "Parque público, biblioteca pública y tratamiento de residuos.",
+      "Transporte colectivo urbano de viajeros y medio ambiente urbano.",
+      "Parque público, biblioteca pública y protección civil."
+    ],
+    "correcta": 1,
+    "explicacion": "Esos son los servicios del art. 26.1.b); protección civil, incendios e instalaciones deportivas son de los de más de 20.000 habitantes (letra c) y el transporte colectivo urbano y el medio ambiente urbano, de los de más de 50.000 (letra d).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 26.1.b)",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a26"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-014",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Las competencias propias de los Municipios, las Provincias, las Islas y demás Entidades Locales territoriales:",
+    "opciones": [
+      "Pueden determinarse por ley o por reglamento del Estado o de la Comunidad Autónoma.",
+      "Solo podrán ser determinadas por ley y se ejercen en régimen de autonomía y bajo la propia responsabilidad.",
+      "Se ejercen en los términos establecidos en la disposición o acuerdo de atribución, con técnicas de control de oportunidad.",
+      "Se determinan por cada entidad en su reglamento orgánico, dentro del marco de la ley."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 7.2 reserva a la ley la determinación de las competencias propias, que se ejercen con autonomía; el control de oportunidad y eficiencia es propio de las competencias delegadas (art. 7.3).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "arts. 2.1 y 7.2",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-015",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "La delegación de competencias del Estado o de las Comunidades Autónomas en los Municipios deberá determinar su duración, que no podrá ser inferior a:",
+    "opciones": [
+      "Diez años.",
+      "Cuatro años.",
+      "Tres años.",
+      "Cinco años."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 27.1 fija una duración mínima de cinco años; además, la efectividad de la delegación requiere su aceptación por el Municipio (art. 27.5).",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 27.1",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a27"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-016",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "La Diputación provincial garantizará la prestación de los servicios de secretaría e intervención en los municipios de menos de:",
+    "opciones": [
+      "1.000 habitantes.",
+      "5.000 habitantes.",
+      "2.000 habitantes.",
+      "20.000 habitantes."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 36.1.b) incluye entre las competencias propias de la Diputación garantizar esos servicios en los municipios de menos de 1.000 habitantes.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 36.1.b)",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a36"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-017",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Cuando los municipios no procedan a su prestación, la Diputación provincial asumirá la prestación del servicio de prevención y extinción de incendios en los municipios de menos de:",
+    "opciones": [
+      "50.000 habitantes.",
+      "5.000 habitantes.",
+      "20.000 habitantes.",
+      "10.000 habitantes."
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 36.1.c), la Diputación asume los incendios en los de menos de 20.000 habitantes y el tratamiento de residuos en los de menos de 5.000, coincidiendo con los umbrales del art. 26.1 a partir de los cuales esos servicios son obligatorios.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "arts. 26.1 y 36.1.c)",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a36"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-018",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Son fines propios y específicos de la Provincia, según la Ley 7/1985:",
+    "opciones": [
+      "Garantizar la autonomía de los municipios frente a la Comunidad Autónoma.",
+      "Prestar directamente los servicios mínimos obligatorios en todos los municipios de su territorio.",
+      "Ejercer la tutela financiera sobre los municipios de su territorio.",
+      "Garantizar los principios de solidaridad y equilibrio intermunicipales, en el marco de la política económica y social."
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 31.2 fija como fines propios de la Provincia garantizar la solidaridad y el equilibrio intermunicipales, asegurando la prestación integral de los servicios municipales y participando en la coordinación interadministrativa.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 31.2",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a31"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-019",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "Los Vicepresidentes de la Diputación provincial:",
+    "opciones": [
+      "Son libremente designados por el Presidente entre cualesquiera Diputados, pertenezcan o no a la Junta de Gobierno.",
+      "Son elegidos por el Pleno de la Diputación por mayoría absoluta.",
+      "Son libremente designados por el Presidente entre los miembros de la Junta de Gobierno y le sustituyen por el orden de su nombramiento.",
+      "Son designados por el Presidente entre los Diputados, previa conformidad de la Comunidad Autónoma."
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 35.4 dispone que los designa libremente el Presidente entre los miembros de la Junta de Gobierno y que le sustituyen por el orden de su nombramiento; el art. 34.3 atribuye su nombramiento al Presidente.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 35.4",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a35"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T11-020",
+    "bloque": "I",
+    "tema": 11,
+    "enunciado": "¿En cuál de los siguientes supuestos la aplicación del régimen de organización de los municipios de gran población exige que así lo decida la Asamblea Legislativa autonómica a iniciativa del ayuntamiento?",
+    "opciones": [
+      "Municipios cuya población supere los 250.000 habitantes.",
+      "Municipios que sean capitales autonómicas o sedes de las instituciones autonómicas.",
+      "Municipios capitales de provincia cuya población sea superior a 175.000 habitantes.",
+      "Municipios de más de 50.000 habitantes que presenten circunstancias económicas o sociales especiales."
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 121.1 exige decisión de la Asamblea Legislativa en los supuestos de las letras c) y d); el umbral de la letra d) es de 75.000 habitantes, no de 50.000, y los supuestos de las letras a) y b) se aplican directamente.",
+    "cita": {
+      "norma": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local",
+      "articulo": "art. 121.1",
+      "boe_id": "BOE-A-1985-5392",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-5392#a121"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]
