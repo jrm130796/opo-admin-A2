@@ -22,6 +22,11 @@ CLAUDE.md y deja de recordarla.
 - [ ] 4. Tener una cuenta de GitHub para publicar la web en GitHub Pages. (El repositorio
       jrm130796/opo-admin-A2 ya existe y es público; falta que el usuario lo confirme.)
 
+- [ ] 5. Descargar a mano de EUR-Lex las versiones consolidadas en español del TUE y del TFUE
+      (PDF o HTML) y guardarlas en /referencias como TUE_consolidado y TFUE_consolidado. EUR-Lex
+      bloquea las descargas automáticas con un desafío anti-robots (29/11/2026) y no se salta.
+      Sin esto no se hace el bloque II.
+
 Sin las tareas 2 y 3 no se hace la calibración (fase 2) ni el banco definitivo (fase 3).
 
 ## Antes de trabajar
