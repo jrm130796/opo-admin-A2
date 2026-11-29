@@ -1,0 +1,333 @@
+{
+  "fuente": "BOE-A-2025-26262, Anexo VII",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26262",
+  "fecha_descarga": "2026-11-29",
+  "bloques": [
+    {
+      "id": "I",
+      "nombre": "Organización del Estado y de la Administración Pública",
+      "temas": [
+        {
+          "id": 1,
+          "numero_en_bloque": 1,
+          "titulo": "La Constitución Española de 1978: estructura y contenido. La reforma de la Constitución."
+        },
+        {
+          "id": 2,
+          "numero_en_bloque": 2,
+          "titulo": "Derechos y deberes fundamentales. Su garantía y suspensión. El Defensor del Pueblo."
+        },
+        {
+          "id": 3,
+          "numero_en_bloque": 3,
+          "titulo": "El Tribunal Constitucional. Organización, composición y atribuciones."
+        },
+        {
+          "id": 4,
+          "numero_en_bloque": 4,
+          "titulo": "La Corona. Funciones constitucionales del Rey. Sucesión y regencia. El refrendo."
+        },
+        {
+          "id": 5,
+          "numero_en_bloque": 5,
+          "titulo": "El poder legislativo. Las Cortes Generales. Composición y atribuciones del Congreso de los Diputados y del Senado."
+        },
+        {
+          "id": 6,
+          "numero_en_bloque": 6,
+          "titulo": "El poder ejecutivo. El Presidente del Gobierno y el Consejo de Ministros. Relaciones entre el Gobierno y las Cortes Generales. Designación, causas de cese y responsabilidad del Gobierno. El Consejo de Estado."
+        },
+        {
+          "id": 7,
+          "numero_en_bloque": 7,
+          "titulo": "El Poder Judicial. El principio de unidad jurisdiccional. El Consejo General del Poder Judicial. La organización judicial española."
+        },
+        {
+          "id": 8,
+          "numero_en_bloque": 8,
+          "titulo": "La Administración General del Estado. Principios de organización y funcionamiento. Órganos centrales. Órganos superiores y órganos directivos: creación, nombramiento, cese y funciones. Los servicios comunes de los ministerios. Órganos territoriales. La Administración del Estado en el Exterior."
+        },
+        {
+          "id": 9,
+          "numero_en_bloque": 9,
+          "titulo": "El sector público institucional: entidades que lo integran y régimen jurídico."
+        },
+        {
+          "id": 10,
+          "numero_en_bloque": 10,
+          "titulo": "Organización territorial (I): las Comunidades Autónomas. Los Estatutos de Autonomía. Organización política y administrativa. La delimitación de competencias entre el Estado y las Comunidades Autónomas en la Constitución y en los Estatutos de Autonomía."
+        },
+        {
+          "id": 11,
+          "numero_en_bloque": 11,
+          "titulo": "Organización territorial (II): la Administración local: entidades que la integran. La autonomía local. El municipio: organización y competencias. La provincia: organización y competencias."
+        }
+      ]
+    },
+    {
+      "id": "II",
+      "nombre": "Unión Europea",
+      "temas": [
+        {
+          "id": 12,
+          "numero_en_bloque": 1,
+          "titulo": "La Unión Europea: Antecedentes. Objetivos y naturaleza jurídica. Los Tratados originarios y modificativos. El Tratado de la Unión Europea y el Tratado de Funcionamiento de la Unión Europea. El proceso de ampliación. Las cooperaciones reforzadas."
+        },
+        {
+          "id": 13,
+          "numero_en_bloque": 2,
+          "titulo": "La organización de la Unión Europea (I): el Consejo Europeo, el Consejo y la Comisión Europea. Composición y funciones. El procedimiento decisorio. La participación de los Estados miembros en las diferentes fases del proceso."
+        },
+        {
+          "id": 14,
+          "numero_en_bloque": 3,
+          "titulo": "La organización de la Unión Europea (II): el Parlamento Europeo. El Tribunal de Justicia de la Unión Europea. El Tribunal de Cuentas. El Banco Central Europeo."
+        },
+        {
+          "id": 15,
+          "numero_en_bloque": 4,
+          "titulo": "Las fuentes del derecho de la Unión Europea. Derecho originario. Derecho derivado: Reglamentos, directivas y decisiones. Otras fuentes. Las relaciones entre el Derecho de la Unión Europea y el ordenamiento jurídico de los Estados miembros."
+        },
+        {
+          "id": 16,
+          "numero_en_bloque": 5,
+          "titulo": "El presupuesto comunitario. Los fondos europeos. La cohesión económica y social."
+        },
+        {
+          "id": 17,
+          "numero_en_bloque": 6,
+          "titulo": "Políticas de la Unión Europea: mercado interior. Política económica y monetaria. Política exterior y de seguridad común. El espacio de seguridad, libertad y justicia. Defensa de la competencia. Política agrícola y pesquera."
+        }
+      ]
+    },
+    {
+      "id": "III",
+      "nombre": "Políticas públicas",
+      "temas": [
+        {
+          "id": 18,
+          "numero_en_bloque": 1,
+          "titulo": "Políticas de modernización de la Administración General del Estado. La Administración electrónica. Acceso electrónico de los ciudadanos a los servicios públicos. La Agenda Digital para España. La calidad de los servicios públicos y de atención al ciudadano. Mejora Regulatoria y Análisis de Impacto Normativo."
+        },
+        {
+          "id": 19,
+          "numero_en_bloque": 2,
+          "titulo": "Política económica actual. Política presupuestaria. Evolución y distribución actual del gasto público. Política fiscal. La unidad de mercado."
+        },
+        {
+          "id": 20,
+          "numero_en_bloque": 3,
+          "titulo": "Política ambiental. Distribución de competencias. Conservación de la biodiversidad. Prevención de la contaminación y el cambio climático."
+        },
+        {
+          "id": 21,
+          "numero_en_bloque": 4,
+          "titulo": "La Seguridad Social: estructura y financiación. Problemas actuales y líneas de actuación. El régimen general y los regímenes especiales. La acción protectora de la Seguridad Social. Tipos y características de las prestaciones."
+        },
+        {
+          "id": 22,
+          "numero_en_bloque": 5,
+          "titulo": "La evolución del empleo en España. Los servicios públicos de empleo: régimen de prestaciones y políticas de empleo."
+        },
+        {
+          "id": 23,
+          "numero_en_bloque": 6,
+          "titulo": "Política de inmigración. Régimen de los extranjeros en España. Derecho de asilo y condición de refugiado."
+        },
+        {
+          "id": 24,
+          "numero_en_bloque": 7,
+          "titulo": "El Gobierno Abierto: concepto, principios informadores y planes de acción de España. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno."
+        },
+        {
+          "id": 25,
+          "numero_en_bloque": 8,
+          "titulo": "La protección de datos personales y su régimen jurídico: principios, derechos, responsable y encargado del tratamiento, delegado y autoridades de protección de datos. Derechos digitales."
+        },
+        {
+          "id": 26,
+          "numero_en_bloque": 9,
+          "titulo": "Políticas de igualdad y contra la violencia de género: régimen jurídico. Políticas de igualdad de trato y no discriminación de las personas LGTBI. Discapacidad y dependencia: régimen jurídico."
+        },
+        {
+          "id": 27,
+          "numero_en_bloque": 10,
+          "titulo": "Otras políticas públicas. El sistema sanitario: distribución de competencias, gestión y financiación. Política exterior y de cooperación al desarrollo. Régimen de telecomunicaciones y desarrollo de la sociedad de la información. La Agenda 2030 y los Objetivos de Desarrollo Sostenible."
+        }
+      ]
+    },
+    {
+      "id": "IV",
+      "nombre": "Derecho administrativo general",
+      "temas": [
+        {
+          "id": 28,
+          "numero_en_bloque": 1,
+          "titulo": "Las fuentes del derecho administrativo: concepto y clases. La jerarquía de las fuentes."
+        },
+        {
+          "id": 29,
+          "numero_en_bloque": 2,
+          "titulo": "La ley. Tipos de leyes. Reserva de ley. Disposiciones del Gobierno con fuerza de ley: decreto-ley y decreto legislativo."
+        },
+        {
+          "id": 30,
+          "numero_en_bloque": 3,
+          "titulo": "El reglamento: concepto, clases y límites. Los principios generales del Derecho. Los tratados internacionales."
+        },
+        {
+          "id": 31,
+          "numero_en_bloque": 4,
+          "titulo": "El acto administrativo: concepto, clases y elementos. Eficacia y validez de los actos administrativos. Su motivación y notificación."
+        },
+        {
+          "id": 32,
+          "numero_en_bloque": 5,
+          "titulo": "Los contratos del sector público (I): concepto, clases y elementos. Preparación, adjudicación, efectos, cumplimiento y extinción. La revisión de precios y otras alteraciones contractuales. Régimen de invalidez y recursos."
+        },
+        {
+          "id": 33,
+          "numero_en_bloque": 6,
+          "titulo": "Los contratos regulados por la Ley de Contratos del Sector Público (II). Tipos. Características generales."
+        },
+        {
+          "id": 34,
+          "numero_en_bloque": 7,
+          "titulo": "Procedimientos y formas de la actividad administrativa. La actividad de intervención, arbitral, de servicio público y de fomento. Formas de gestión de los servicios públicos. Ayudas y subvenciones públicas: régimen jurídico."
+        },
+        {
+          "id": 35,
+          "numero_en_bloque": 8,
+          "titulo": "La expropiación forzosa: concepto, naturaleza y elementos. Procedimientos de expropiación. Garantías jurisdiccionales."
+        },
+        {
+          "id": 36,
+          "numero_en_bloque": 9,
+          "titulo": "El régimen patrimonial de las Administraciones públicas. El dominio público. Los bienes patrimoniales del Estado. El Patrimonio Nacional. Los bienes comunales."
+        },
+        {
+          "id": 37,
+          "numero_en_bloque": 10,
+          "titulo": "La responsabilidad patrimonial de las Administraciones públicas. Procedimiento de responsabilidad patrimonial."
+        },
+        {
+          "id": 38,
+          "numero_en_bloque": 11,
+          "titulo": "Las Leyes del Procedimiento Administrativo Común de las Administraciones Públicas y del Régimen Jurídico del Sector Público. Procedimiento administrativo común y su alcance: iniciación, ordenación, instrucción y terminación. La obligación de resolver. El silencio administrativo."
+        },
+        {
+          "id": 39,
+          "numero_en_bloque": 12,
+          "titulo": "Los derechos de los ciudadanos en el procedimiento administrativo. Las garantías en el desarrollo del procedimiento. La revisión de los actos en vía administrativa: revisión de oficio y recursos administrativos."
+        },
+        {
+          "id": 40,
+          "numero_en_bloque": 13,
+          "titulo": "La jurisdicción contencioso-administrativa: funciones, órganos y competencias. El recurso contencioso-administrativo. Actividad administrativa impugnable. Las partes: capacidad, legitimación, representación y defensa."
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "nombre": "Administración de recursos humanos",
+      "temas": [
+        {
+          "id": 41,
+          "numero_en_bloque": 1,
+          "titulo": "El personal al servicio de las Administraciones públicas: concepto y clases. Adquisición y pérdida de la relación de servicio. Régimen jurídico."
+        },
+        {
+          "id": 42,
+          "numero_en_bloque": 2,
+          "titulo": "Derechos y deberes del personal al servicio de las Administraciones Públicas. Régimen disciplinario."
+        },
+        {
+          "id": 43,
+          "numero_en_bloque": 3,
+          "titulo": "Planificación de recursos humanos. Ofertas de empleo público. Selección de personal. Las competencias en materia de personal."
+        },
+        {
+          "id": 44,
+          "numero_en_bloque": 4,
+          "titulo": "Formas de provisión de puestos de trabajo y movilidad en la Administración del Estado. Promoción interna y carrera profesional."
+        },
+        {
+          "id": 45,
+          "numero_en_bloque": 5,
+          "titulo": "Situaciones administrativas del personal al servicio de las administraciones públicas. Incompatibilidades."
+        },
+        {
+          "id": 46,
+          "numero_en_bloque": 6,
+          "titulo": "El sistema de retribuciones de los funcionarios. Retribuciones básicas y retribuciones complementarias. Las indemnizaciones por razón del servicio."
+        },
+        {
+          "id": 47,
+          "numero_en_bloque": 7,
+          "titulo": "El personal laboral al servicio de las Administraciones públicas: su régimen jurídico. El IV Convenio Único para el personal laboral al servicio de la Administración General del Estado: ámbito de aplicación y sistema de clasificación."
+        },
+        {
+          "id": 48,
+          "numero_en_bloque": 8,
+          "titulo": "Negociación colectiva, representación y participación institucional de los empleados públicos. El derecho de huelga y su ejercicio."
+        },
+        {
+          "id": 49,
+          "numero_en_bloque": 9,
+          "titulo": "El régimen especial de la Seguridad Social de los funcionarios civiles del Estado. MUFACE y las clases pasivas: acción protectora. Concepto y clases de prestaciones. Derechos pasivos."
+        },
+        {
+          "id": 50,
+          "numero_en_bloque": 10,
+          "titulo": "Acceso al empleo público y provisión de puestos de trabajo de las personas con discapacidad."
+        }
+      ]
+    },
+    {
+      "id": "VI",
+      "nombre": "Gestión financiera y Seguridad Social",
+      "temas": [
+        {
+          "id": 51,
+          "numero_en_bloque": 1,
+          "titulo": "El presupuesto. Concepto y clases. La Ley General Presupuestaria: principios generales y estructura. Las leyes de estabilidad presupuestaria."
+        },
+        {
+          "id": 52,
+          "numero_en_bloque": 2,
+          "titulo": "Las leyes anuales de presupuestos. Su contenido. El presupuesto del Estado. Principios de programación y de gestión. Contenido, elaboración y estructura. Desglose de aplicaciones presupuestarias."
+        },
+        {
+          "id": 53,
+          "numero_en_bloque": 3,
+          "titulo": "Gastos plurianuales. Modificaciones de los créditos iniciales. Transferencias de crédito. Créditos extraordinarios. Suplementos de crédito. Ampliaciones de créditos. Incorporaciones de créditos. Generaciones de créditos."
+        },
+        {
+          "id": 54,
+          "numero_en_bloque": 4,
+          "titulo": "Control del gasto público en España. La Intervención General de la Administración del Estado. Función interventora, control financiero permanente y auditoría pública. El Tribunal de Cuentas."
+        },
+        {
+          "id": 55,
+          "numero_en_bloque": 5,
+          "titulo": "El procedimiento administrativo de ejecución del presupuesto de gasto. Órganos competentes. Fases del procedimiento y su relación con la actuación administrativa. Especial referencia a la contratación administrativa y la gestión de subvenciones. Documentos contables que intervienen en la ejecución de los gastos y de los pagos. Gestión de la tesorería del Estado."
+        },
+        {
+          "id": 56,
+          "numero_en_bloque": 6,
+          "titulo": "Gastos para la compra de bienes y servicios. Gastos de inversión. Gastos de transferencias: corrientes y de capital. Anticipos de caja fija. Pagos «a justificar». Justificación de libramientos."
+        },
+        {
+          "id": 57,
+          "numero_en_bloque": 7,
+          "titulo": "Los ingresos públicos: concepto y clasificación. El sistema tributario español: régimen actual. Especial referencia al régimen de tasas y precios públicos."
+        },
+        {
+          "id": 58,
+          "numero_en_bloque": 8,
+          "titulo": "Retribuciones de los funcionarios públicos. Nóminas: estructura y normas de confección. Altas y bajas, su justificación. Ingresos en formalización. Devengo y liquidación de derechos económicos."
+        }
+      ]
+    }
+  ]
+}
