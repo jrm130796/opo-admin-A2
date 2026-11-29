@@ -13,3 +13,11 @@
 4. **29/11/2026 — Preguntas de reserva.** En el simulacro las 5 de reserva se muestran pero no
    puntúan (en el examen real solo cuentan si se anula alguna). Pendiente de confirmar por el
    usuario.
+5. **29/11/2026 — No repetición (propuesta del programador, pendiente de confirmar).** Las 105
+   preguntas de un simulacro cuentan como usadas desde que empieza, aunque se abandone. Cuando un
+   bloque se agota, su ciclo se reinicia. El modo práctica no consume preguntas. Se puede reanudar
+   un simulacro en curso.
+6. **29/11/2026 — Incidente.** Durante la verificación visual el programador sobrescribió y borró
+   `datos/preguntas.json`. Se regeneró con el script del redactor y el contenido salió idéntico.
+   Regla nueva: los agentes de código no escriben nunca en `datos/preguntas.json`; las pruebas usan
+   una copia en un directorio temporal.

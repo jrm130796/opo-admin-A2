@@ -11,3 +11,4 @@ Eres el programador de la web. Lee docs/encargo.md (fase 4) y docs/formato_datos
   `node --test`, separada de la interfaz.
 - Progreso por perfil en localStorage, con try/catch.
 - No inventes contenido jurídico: las preguntas solo salen de datos/preguntas.json.
+- Nunca escribas, sobrescribas ni borres datos/preguntas.json; para probar, sirve la web desde una copia en un directorio temporal.
