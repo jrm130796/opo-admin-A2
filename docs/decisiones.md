@@ -24,3 +24,8 @@
 7. **29/11/2026 — Piloto revisado.** De 30 preguntas (temas 31 y 37), 26 aceptadas, 3 corregidas y 1
    descartada (T31-014, distractor defendible). Las lecciones del revisor se añaden a las
    instrucciones del redactor. Las preguntas siguen como "piloto_sin_calibrar".
+8. **29/11/2026 — Producción a escala sin calibrar (pedido por el usuario: "avanzar ASAP").** Ronda 1
+   de 20 preguntas por tema en los bloques I, IV, V y VI, en 11 lotes paralelos con revisión
+   independiente por lote (docs/produccion.md). El bloque III, más conceptual, va después, y el II
+   cuando se confirme el acceso a los tratados. Motivo: el reparto se ajusta luego en
+   calibracion.json sin tocar las preguntas; el estilo se corrige con una pasada de revisión.
