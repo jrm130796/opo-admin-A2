@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "T32-001",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "A efectos de la Ley de Contratos del Sector Público, ¿cuándo se entiende que un contrato tiene carácter oneroso?",
+    "opciones": [
+      "Cuando el poder adjudicador abone al contratista un precio cierto expresado en dinero",
+      "Cuando el contratista obtenga algún tipo de beneficio económico, ya sea de forma directa o indirecta",
+      "Cuando el contratista perciba una contraprestación dineraria, con exclusión de los beneficios indirectos",
+      "Cuando su valor estimado supere, con carácter general, el umbral de los contratos menores"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 2.1, párrafo segundo, LCSP considera oneroso el contrato en que el contratista obtenga algún tipo de beneficio económico, directo o indirecto; no exige un precio en dinero ni depende del valor estimado.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 2.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-002",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Un ministerio celebra un contrato cuyo objeto es la suscripción a bases de datos y publicaciones periódicas. ¿Qué carácter tiene ese contrato?",
+    "opciones": [
+      "Administrativo, por tratarse de un contrato de servicios celebrado por una Administración Pública",
+      "Administrativo especial, por estar vinculado al giro o tráfico específico de la Administración",
+      "Administrativo de suministro, por recaer sobre la adquisición de bienes",
+      "Privado, aunque se celebre por una Administración Pública"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 25.1.a).2.º LCSP atribuye carácter privado a los contratos cuyo objeto sea la suscripción a revistas, publicaciones periódicas y bases de datos, aunque los celebre una Administración Pública.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 25.1.a).2.º",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-003",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Una entidad del sector público que tiene la condición de poder adjudicador, pero no la de Administración Pública, celebra un contrato de obras. Según la LCSP, ese contrato es:",
+    "opciones": [
+      "Administrativo, porque los contratos de obras son siempre administrativos",
+      "Privado",
+      "Administrativo especial, salvo que su valor estimado no alcance el umbral de regulación armonizada",
+      "Administrativo, al estar su objeto comprendido en el ámbito de la LCSP"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 25.1 solo atribuye carácter administrativo a los contratos celebrados por una Administración Pública; el art. 26.1.b) califica como privados los de los poderes adjudicadores que no son Administraciones Públicas, aunque su preparación y adjudicación se rijan por la LCSP (art. 26.3).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 25.1 y 26.1.b)",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-8"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-004",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "En relación con la prórroga de los contratos del sector público, señale la respuesta correcta:",
+    "opciones": [
+      "Puede producirse por el consentimiento tácito de las partes cuando así lo prevea el pliego",
+      "Es obligatoria para el contratista aunque la Administración se haya demorado en el pago del precio más de seis meses",
+      "Es obligatoria para el empresario siempre que el preaviso se produzca al menos con dos meses de antelación a la finalización del plazo, salvo que el pliego establezca uno mayor",
+      "Requiere un preaviso mínimo de tres meses, salvo que el pliego establezca uno menor"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 29.2 LCSP fija un preaviso mínimo de dos meses (salvo plazo mayor en el pliego), prohíbe en todo caso la prórroga tácita y la declara no obligatoria si concurre la causa de resolución del art. 198.6 (demora en el pago superior a seis meses).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 29.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-005",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "¿Cuál de las siguientes afirmaciones sobre los contratos menores de servicios es correcta?",
+    "opciones": [
+      "Su valor estimado debe ser inferior a 15.000 euros y, con carácter general, no pueden durar más de un año ni ser objeto de prórroga",
+      "Su valor estimado debe ser inferior a 40.000 euros y pueden prorrogarse una sola vez por un año",
+      "Su valor estimado debe ser inferior a 15.000 euros y pueden durar hasta dos años, incluidas las prórrogas",
+      "Su valor estimado debe ser inferior a 18.000 euros y, salvo previsión en contrario del pliego, no pueden prorrogarse"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 118.1 LCSP fija el límite de los contratos menores de servicios en un valor estimado inferior a 15.000 euros (40.000 en obras) y el art. 29.8 les impide durar más de un año o ser prorrogados; el art. 29.7 admite una excepción para servicios complementarios de un contrato menor de obras.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 118.1 y 29.8",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-30"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-006",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "En la tramitación urgente del expediente de contratación, los plazos de licitación, adjudicación y formalización se reducen a la mitad. ¿Cuál de los siguientes plazos queda exceptuado de esa reducción?",
+    "opciones": [
+      "El de diez días hábiles para que el licitador que ha presentado la mejor oferta aporte la documentación requerida",
+      "El de cinco días hábiles para adjudicar el contrato una vez recibida dicha documentación",
+      "El de quince días hábiles para formalizar los contratos no susceptibles de recurso especial",
+      "El de quince días hábiles de espera antes de la formalización de los contratos susceptibles de recurso especial"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 119.2.b).1.º LCSP exceptúa de la reducción a la mitad el plazo de quince días hábiles del art. 153.3 como período de espera antes de la formalización; los demás plazos citados (arts. 150.2, 150.3 y 153.3, párrafo tercero) sí se reducen.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 119.2.b)",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-31"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-007",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Cuando la Administración General del Estado contrata por el régimen excepcional de tramitación de emergencia:",
+    "opciones": [
+      "Debe dar cuenta de los acuerdos al Consejo de Ministros en el plazo máximo de treinta días",
+      "Debe acreditar con carácter previo la existencia de crédito adecuado y suficiente",
+      "El inicio de la ejecución de las prestaciones no puede demorarse más de quince días desde el acuerdo",
+      "Los actos del procedimiento son susceptibles de recurso especial en materia de contratación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 120.1.b) LCSP obliga a dar cuenta al Consejo de Ministros en el plazo máximo de treinta días; la emergencia permite contratar sin crédito previo (art. 120.1.a), el plazo de inicio es de un mes (art. 120.1.c) y no cabe recurso especial (art. 44.4).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 120.1.b)",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-32"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-008",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Con arreglo a la LCSP, los contratos de concesión de servicios especiales del anexo IV que celebren las Administraciones Públicas se adjudicarán mediante el procedimiento:",
+    "opciones": [
+      "Abierto",
+      "Restringido",
+      "De licitación con negociación",
+      "Negociado sin publicidad"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 131.2 LCSP dispone que la adjudicación se realizará ordinariamente por procedimiento abierto o restringido, salvo los contratos de concesión de servicios especiales del anexo IV, que se adjudicarán mediante este último procedimiento, es decir, el restringido.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 131.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-43"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-009",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Los órganos de contratación pueden acordar el procedimiento abierto simplificado en un contrato de obras cuando concurran, entre otras, las siguientes condiciones:",
+    "opciones": [
+      "Valor estimado inferior a 5.404.000 euros y criterios evaluables mediante juicio de valor que no superen el 25 % del total",
+      "Valor estimado igual o inferior a 2.000.000 de euros y criterios evaluables mediante juicio de valor que no superen el 45 % del total, salvo en prestaciones intelectuales, en que el límite es del 25 %",
+      "Valor estimado igual o inferior a 2.000.000 de euros y criterios evaluables mediante juicio de valor que no superen el 25 % del total, salvo en prestaciones intelectuales, en que el límite es del 45 %",
+      "Valor estimado igual o inferior a 1.000.000 de euros y ausencia total de criterios evaluables mediante juicio de valor"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 159.1 LCSP exige, en obras, un valor estimado igual o inferior a 2.000.000 de euros y que los criterios sujetos a juicio de valor no superen el 25 % (45 % en prestaciones de carácter intelectual, como ingeniería y arquitectura).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 159.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-71"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-010",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Si el licitador que ha presentado la mejor oferta no cumplimenta adecuadamente, en el plazo señalado, el requerimiento de documentación previo a la adjudicación:",
+    "opciones": [
+      "Se le concede un plazo adicional de cinco días hábiles para subsanar, antes de pasar al siguiente licitador",
+      "Se declara desierta la licitación, salvo que el pliego prevea otra cosa",
+      "Se entiende que ha retirado su oferta y se le exige el 3 % del presupuesto base de licitación, IVA excluido, en concepto de penalidad",
+      "Se le incauta la garantía definitiva, que asciende al 5 % del precio final ofertado"
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 150.2 LCSP, se entiende retirada la oferta y se exige una penalidad del 3 % del presupuesto base de licitación, IVA excluido, que se hace efectiva en primer lugar contra la garantía provisional, y se recaba la documentación al licitador siguiente.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 150.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-62"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-011",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Si un contrato es susceptible de recurso especial en materia de contratación, su formalización:",
+    "opciones": [
+      "No podrá efectuarse antes de que transcurran quince días hábiles desde que se remita la notificación de la adjudicación a los licitadores y candidatos",
+      "No podrá efectuarse antes de que transcurran diez días naturales desde la publicación de la adjudicación en el perfil de contratante",
+      "Deberá efectuarse no más tarde de los quince días hábiles siguientes a la notificación de la adjudicación",
+      "No podrá efectuarse antes de un mes desde la adjudicación, salvo que la Comunidad Autónoma reduzca ese plazo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 153.3 LCSP impone, para los contratos recurribles, un período de espera de quince días hábiles desde la remisión de la notificación de la adjudicación, que las Comunidades Autónomas pueden ampliar hasta un mes; el plazo máximo de quince días hábiles se aplica a los restantes contratos.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 153.3",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-65"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-012",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "¿Cuál de las siguientes NO figura entre las prerrogativas del órgano de contratación en los contratos administrativos?",
+    "opciones": [
+      "Suspender la ejecución del contrato",
+      "Declarar la responsabilidad imputable al contratista a raíz de la ejecución del contrato",
+      "Determinar los efectos de la resolución del contrato",
+      "Ceder el contrato a un tercero sin necesidad de solicitud del contratista"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 190 LCSP enumera las prerrogativas de interpretar, resolver dudas, modificar por razones de interés público, declarar la responsabilidad del contratista, suspender, resolver y determinar los efectos de la resolución; la cesión es una modificación subjetiva que corresponde al contratista con autorización previa del órgano de contratación (art. 214.2).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 190",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-102"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-013",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Cuando el contratista, por causas imputables a él, incurra en demora respecto del plazo total, y el pliego no haya fijado penalidades distintas, la Administración podrá imponer penalidades diarias en la proporción de:",
+    "opciones": [
+      "0,20 euros por cada 1.000 euros del precio del contrato, IVA excluido",
+      "0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido",
+      "0,60 euros por cada 1.000 euros del precio del contrato, IVA incluido",
+      "1 euro por cada 1.000 euros del presupuesto base de licitación"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 193.3 LCSP fija las penalidades diarias en 0,60 euros por cada 1.000 euros del precio del contrato, IVA excluido; cada vez que alcancen un múltiplo del 5 % del precio, el órgano de contratación puede resolver o continuar la ejecución (art. 193.4).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 193.3",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-105"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-014",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Un contratista lleva cinco meses sin cobrar por demora de la Administración en el pago. ¿Qué puede hacer, según la LCSP?",
+    "opciones": [
+      "Resolver el contrato y pedir el resarcimiento de los perjuicios, porque la demora supera los cuatro meses",
+      "Solo reclamar los intereses de demora, porque la suspensión exige que la demora supere los seis meses",
+      "Suspender el cumplimiento del contrato, previa comunicación a la Administración con un mes de antelación",
+      "Suspender el cumplimiento del contrato de forma inmediata y sin comunicación previa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 198.5 LCSP permite suspender el cumplimiento cuando la demora en el pago supera cuatro meses, comunicándolo con un mes de antelación; el derecho a resolver exige una demora superior a seis meses (arts. 198.6 y 211.1.e).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 198.5 y 198.6",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-110"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-015",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Salvo en los contratos de suministro de energía, la revisión periódica y predeterminada de precios, cuando proceda, tendrá lugar:",
+    "opciones": [
+      "Cuando el contrato se haya ejecutado al menos en el 20 % de su importe y haya transcurrido un año desde su formalización",
+      "Cuando el contrato se haya ejecutado al menos en el 20 % de su importe o haya transcurrido un año desde su adjudicación",
+      "Cuando haya transcurrido un año desde la formalización, cualquiera que sea el porcentaje ejecutado, también en las concesiones de servicios",
+      "Cuando el contrato se haya ejecutado al menos en el 50 % de su importe y hayan transcurrido dos años desde su formalización"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 103.5 LCSP exige, de forma cumulativa, la ejecución de al menos el 20 % del importe y el transcurso de un año desde la formalización; la condición del porcentaje no se exige en las concesiones de servicios, pero sí el año.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 103.5",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-15"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-016",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "En la revisión periódica y predeterminada de precios, ¿cuál de los siguientes costes puede llegar a ser objeto de revisión?",
+    "opciones": [
+      "Los costes asociados a las amortizaciones",
+      "Los gastos generales o de estructura",
+      "El beneficio industrial",
+      "Los costes de mano de obra, en los supuestos y límites fijados reglamentariamente"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 103.2 LCSP declara no revisables en ningún caso las amortizaciones, los costes financieros, los gastos generales o de estructura y el beneficio industrial, y prevé la revisión de los costes de mano de obra en los supuestos y límites del real decreto de desindexación.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 103.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-15"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-017",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Respecto de los límites cuantitativos de la modificación de los contratos de las Administraciones Públicas, señale la respuesta correcta:",
+    "opciones": [
+      "Las modificaciones previstas en el pliego pueden alcanzar hasta el 50 % del precio inicial, y las no previstas por prestaciones adicionales, hasta el 20 %",
+      "Las modificaciones previstas en el pliego pueden alcanzar hasta el 20 % del precio inicial, y las no previstas por prestaciones adicionales o circunstancias imprevisibles, hasta el 50 % del precio inicial, IVA excluido",
+      "Tanto las previstas como las no previstas pueden alcanzar hasta el 20 % del precio inicial",
+      "Las modificaciones previstas en el pliego no tienen límite cuantitativo si la cláusula es clara, precisa e inequívoca"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 204.1 LCSP permite modificar hasta un máximo del 20 % del precio inicial cuando el pliego lo haya previsto, y el art. 205.2.a) y b) limita las modificaciones no previstas por prestaciones adicionales o circunstancias imprevisibles al 50 % del precio inicial, IVA excluido.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 204.1 y 205.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-16"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-018",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "¿Cuál de las siguientes es causa de anulabilidad, y no de nulidad, de los contratos de las Administraciones Públicas?",
+    "opciones": [
+      "La carencia o insuficiencia de crédito, salvo en los supuestos de emergencia",
+      "La falta de publicación del anuncio de licitación en el perfil de contratante cuando sea preceptiva",
+      "El incumplimiento de las circunstancias y requisitos exigidos para la modificación de los contratos en los artículos 204 y 205",
+      "La formalización del contrato sin respetar la suspensión automática derivada de un recurso especial"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 40.a) LCSP incluye entre las causas de anulabilidad el incumplimiento de los requisitos de modificación de los arts. 204 y 205; las otras tres son causas de nulidad del art. 39.2, letras b), c) y e).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 39.2 y 40",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-019",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "Serán susceptibles de recurso especial en materia de contratación los actos relativos a contratos de:",
+    "opciones": [
+      "Obras de valor estimado superior a tres millones de euros y suministro y servicios de valor estimado superior a cien mil euros",
+      "Obras, suministro y servicios sujetos a regulación armonizada, y solo ellos",
+      "Obras de valor estimado superior a un millón de euros y servicios de valor estimado superior a ciento cuarenta mil euros",
+      "Cualquier cuantía, salvo los contratos menores"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 44.1.a) LCSP fija los umbrales en tres millones de euros para obras y cien mil euros para suministro y servicios, por debajo de los de regulación armonizada; también son recurribles las concesiones de más de tres millones (letra c).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 44.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a4-6"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T32-020",
+    "bloque": "IV",
+    "tema": 32,
+    "enunciado": "La interposición del recurso especial en materia de contratación:",
+    "opciones": [
+      "Es preceptiva antes del recurso contencioso-administrativo y debe hacerse en el plazo de quince días hábiles",
+      "Es potestativa y gratuita, y el escrito debe presentarse, con carácter general, en el plazo de quince días hábiles",
+      "Es potestativa, devenga una tasa y debe hacerse en el plazo de un mes",
+      "Es potestativa y gratuita, y el plazo es, con carácter general, de diez días hábiles"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 44.7 LCSP declara el recurso especial potestativo y gratuito, y el art. 50.1 fija con carácter general un plazo de quince días hábiles, con plazos especiales en el art. 50.2 cuando se funda en determinadas causas de nulidad.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 44.7 y 50.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a5-2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-001",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "A efectos del contrato de obras, la LCSP entiende por «obra»:",
+    "opciones": [
+      "El resultado de un conjunto de trabajos de construcción o de ingeniería civil, destinado a cumplir por sí mismo una función económica o técnica, que tenga por objeto un bien mueble o inmueble",
+      "Cualquier trabajo de construcción que se ejecute sobre un bien de dominio público, con independencia de su función",
+      "El resultado de un conjunto de trabajos de construcción o de ingeniería civil, destinado a cumplir por sí mismo una función económica o técnica, que tenga por objeto un bien inmueble",
+      "El conjunto de trabajos de construcción definidos en un proyecto aprobado, siempre que su presupuesto supere los 40.000 euros"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 13.2 LCSP define la obra como el resultado de trabajos de construcción o ingeniería civil destinado a cumplir por sí mismo una función económica o técnica que tenga por objeto un bien inmueble; también lo son los trabajos que modifiquen la forma o sustancia del terreno o de su vuelo.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 13.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-5"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-002",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "¿Qué rasgo distingue, según la LCSP, a los contratos de concesión de obras y de concesión de servicios?",
+    "opciones": [
+      "Que la contraprestación del concesionario consista exclusivamente en un precio abonado por el poder adjudicador",
+      "Que el derecho de explotación implique la transferencia al concesionario de un riesgo operacional, que abarque el riesgo de demanda, el de suministro o ambos",
+      "Que su duración, incluidas las prórrogas, sea en todo caso superior a cinco años",
+      "Que el poder adjudicador garantice al concesionario la recuperación de las inversiones en condiciones normales de funcionamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "Los arts. 14.4 y 15.2 LCSP exigen que el derecho de explotación transfiera al concesionario un riesgo operacional (de demanda, de suministro o de ambos); no lo hay si está garantizada la recuperación de las inversiones en condiciones normales de funcionamiento.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 14.4 y 15.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-6"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-003",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "¿Cuál de los siguientes contratos NO tiene la consideración de contrato de suministro, sino de servicios?",
+    "opciones": [
+      "El de adquisición de energía primaria o transformada",
+      "El de fabricación de bienes con arreglo a características peculiares fijadas previamente por la entidad contratante",
+      "El de entrega sucesiva de una pluralidad de bienes por precio unitario, subordinada a las necesidades del adquirente",
+      "El de adquisición de programas de ordenador desarrollados a medida"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 16.3 LCSP considera suministros los de energía, fabricación y entregas sucesivas por precio unitario, pero su letra b) exceptúa la adquisición de programas de ordenador desarrollados a medida, que se consideran contratos de servicios.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 16.3",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-8"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-004",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "La exclusión de las prestaciones que impliquen el ejercicio de la autoridad inherente a los poderes públicos se establece expresamente en la LCSP para:",
+    "opciones": [
+      "Los contratos de servicios, pero no para los de concesión de servicios",
+      "Los contratos de concesión de servicios, pero no para los de servicios",
+      "Tanto los contratos de servicios como los de concesión de servicios",
+      "Ninguno de ellos, salvo acuerdo en contrario del Consejo de Ministros"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 17 LCSP prohíbe que sean objeto del contrato de servicios los que impliquen ejercicio de la autoridad inherente a los poderes públicos, y el art. 284.1 impide igualmente prestarlos mediante concesión de servicios.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "arts. 17 y 284.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-9"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-005",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En un contrato mixto compuesto en parte por servicios y en parte por suministros, el objeto principal, a efectos de determinar las normas de adjudicación, se determina:",
+    "opciones": [
+      "En función de cuál sea el mayor de los valores estimados de los respectivos servicios o suministros",
+      "Por la prestación que el órgano de contratación declare principal en el pliego, con independencia de su valor",
+      "Aplicando siempre las normas del contrato de servicios, por ser estas más exigentes",
+      "En función de la prestación de mayor duración"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 18.1.a), párrafo segundo, LCSP dispone que en los contratos mixtos de servicios y suministros el objeto principal se determina por el mayor de los valores estimados de los respectivos servicios o suministros.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 18.1.a)",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a1-10"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-006",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En la redacción vigente de la LCSP, ¿a partir de qué valor estimado están sujetos a regulación armonizada los contratos de obras, de concesión de obras y de concesión de servicios?",
+    "opciones": [
+      "Igual o superior a 5.538.000 euros",
+      "Igual o superior a 5.404.000 euros",
+      "Superior a 3.000.000 de euros",
+      "Igual o superior a 5.382.000 euros"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 20.1 LCSP, en la redacción dada por la Orden HAC/1517/2025 (vigente desde el 1 de enero de 2026), fija el umbral en 5.404.000 euros; tres millones es el umbral del recurso especial para obras (art. 44.1).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 20.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-2"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-007",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Un contrato de servicios que vaya a adjudicar un organismo autónomo de la Administración General del Estado está sujeto a regulación armonizada, en la redacción vigente, cuando su valor estimado sea igual o superior a:",
+    "opciones": [
+      "216.000 euros",
+      "143.000 euros",
+      "750.000 euros, por tratarse de un organismo autónomo",
+      "140.000 euros"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 22.1.a) LCSP, en la redacción de la Orden HAC/1517/2025, fija en 140.000 euros el umbral para la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social; 216.000 euros rige para las demás entidades y 750.000 euros para los servicios sociales del anexo IV.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 22.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-4"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-008",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Según la LCSP, son contratos administrativos especiales, cuando se celebren por una Administración Pública:",
+    "opciones": [
+      "Los de objeto distinto a los de obras, concesiones, suministro y servicios que estén vinculados al giro o tráfico específico de la Administración contratante o satisfagan de forma directa o inmediata una finalidad pública de su específica competencia",
+      "Todos los contratos de objeto distinto a los de obras, concesiones, suministro y servicios",
+      "Los contratos de servicios financieros y los de creación e interpretación artística y literaria",
+      "Los contratos de obras y servicios que no estén sujetos a regulación armonizada"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 25.1.b) LCSP define así los contratos administrativos especiales; los demás contratos de objeto distinto son privados (art. 26.1.a) y los servicios financieros y artísticos citados son privados por el art. 25.1.a).1.º.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 25.1.b)",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-009",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Si un contrato de concesión de servicios sobrepasa los cinco años, su duración máxima, incluidas las prórrogas, cuando comprenda la explotación de un servicio no relacionado con la prestación de servicios sanitarios y no incluya la ejecución de obras, es de:",
+    "opciones": [
+      "Cuarenta años",
+      "Diez años",
+      "Veinticinco años",
+      "Setenta y cinco años"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 29.6 LCSP fija como máximos cuarenta años para concesiones de obras y de servicios con ejecución de obras, veinticinco años para concesiones de servicios no sanitarios y diez años para las de servicios sanitarios; setenta y cinco años es el plazo máximo de las concesiones demaniales (art. 93.3 de la Ley 33/2003).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 29.6",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-010",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Con carácter general, ¿cuál es el plazo máximo de duración de los contratos de suministros y de servicios de prestación sucesiva?",
+    "opciones": [
+      "Cuatro años, más dos de prórroga",
+      "Cinco años, a los que pueden añadirse las prórrogas que acuerde el órgano de contratación",
+      "Seis años, incluidas las posibles prórrogas",
+      "Cinco años, incluidas las posibles prórrogas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 29.4 LCSP fija un plazo máximo de cinco años incluidas las prórrogas, con excepciones como la recuperación de inversiones o la continuidad de tratamientos en servicios a las personas.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 29.4",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-11"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-011",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Antes de aprobar el proyecto de obras, el órgano de contratación debe solicitar el informe de la oficina o unidad de supervisión de proyectos:",
+    "opciones": [
+      "Cuando el presupuesto base de licitación sea igual o superior a 500.000 euros, IVA excluido, o cuando, siendo inferior, la obra afecte a la estabilidad, seguridad o estanqueidad",
+      "Solo cuando el presupuesto base de licitación sea igual o superior a 350.000 euros, IVA incluido",
+      "En todo caso, cualquiera que sea el presupuesto, salvo en los contratos menores",
+      "Cuando el valor estimado supere el umbral de regulación armonizada"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 235 LCSP hace preceptivo el informe de supervisión cuando el presupuesto base de licitación es igual o superior a 500.000 euros, IVA excluido; por debajo es facultativo, salvo que la obra afecte a la estabilidad, seguridad o estanqueidad.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 235",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-47"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-012",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "La clasificación del empresario es requisito indispensable para contratar con los poderes adjudicadores en:",
+    "opciones": [
+      "Los contratos de obras de valor estimado igual o superior a 500.000 euros",
+      "Los contratos de obras y de servicios de valor estimado igual o superior a 500.000 euros",
+      "Los contratos de obras de valor estimado igual o superior a 350.000 euros y los de servicios de valor estimado igual o superior a 120.000 euros",
+      "Todos los contratos de obras, salvo los menores"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 77.1.a) LCSP exige la clasificación en los contratos de obras de valor estimado igual o superior a 500.000 euros; en los de servicios no es exigible (letra b), aunque puede servir para acreditar la solvencia.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 77.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a7-9"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-013",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "La ejecución del contrato de obras comienza con el acta de comprobación del replanteo, que debe realizarse dentro del plazo consignado en el contrato, el cual no podrá ser superior, salvo casos excepcionales justificados, a:",
+    "opciones": [
+      "Quince días desde la adjudicación",
+      "Un mes desde la formalización del contrato",
+      "Un mes desde la notificación de la adjudicación",
+      "Dos meses desde la formalización del contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 237 LCSP fija un plazo máximo de un mes desde la formalización del contrato para la comprobación del replanteo, salvo casos excepcionales justificados.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 237",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-49"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-014",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Una vez recibidas las obras, el órgano de contratación debe aprobar la certificación final de las obras ejecutadas en el plazo de:",
+    "opciones": [
+      "Treinta días, ampliable a sesenta en obras complejas",
+      "Tres meses, salvo que el pliego lo amplíe hasta un máximo de cinco meses en obras de valor estimado superior a doce millones de euros con operaciones de liquidación y medición especialmente complejas",
+      "Seis meses, cualquiera que sea el valor de la obra",
+      "Tres meses, sin posibilidad de ampliación"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 243.1 LCSP fija tres meses desde la recepción para aprobar la certificación final, ampliables en los pliegos hasta cinco meses en obras de valor estimado superior a doce millones de euros de liquidación especialmente compleja.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 243.1",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-55"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-015",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Si una obra se arruina con posterioridad a la expiración del plazo de garantía por vicios ocultos de la construcción debidos a incumplimiento del contrato por el contratista, este responde de los daños y perjuicios que se produzcan o manifiesten durante un plazo de:",
+    "opciones": [
+      "Diez años desde la recepción",
+      "Quince años desde la formalización del contrato",
+      "Quince años desde la recepción",
+      "Cinco años desde la expiración del plazo de garantía"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 244.1 LCSP fija un plazo de quince años a contar desde la recepción; las acciones para exigir esa responsabilidad prescriben a los dos años desde que se producen o manifiestan los daños (art. 244.2).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 244",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-56"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-016",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "Además de las causas generales, es causa de resolución específica del contrato de obras:",
+    "opciones": [
+      "La suspensión de la iniciación de las obras por plazo superior a seis meses",
+      "La suspensión de las obras por parte de la Administración por plazo superior a cuatro meses",
+      "La demora en la comprobación del replanteo, aunque esté justificada",
+      "La suspensión de la iniciación de las obras por plazo superior a cuatro meses"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 245 LCSP prevé como causas específicas la demora injustificada en la comprobación del replanteo, la suspensión de la iniciación de las obras por más de cuatro meses, la suspensión de las obras por más de ocho meses por parte de la Administración y el desistimiento.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 245",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a2-57"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-017",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En un contrato de suministro cuyo precio se determine mediante precios unitarios, ¿hasta qué porcentaje puede incrementarse el número de unidades a suministrar sin tramitar expediente de modificación, si así lo prevé el pliego y se ha acreditado la financiación?",
+    "opciones": [
+      "Hasta el 20 % del precio del contrato",
+      "Hasta el 10 % del precio del contrato",
+      "Hasta el 15 % del precio del contrato",
+      "Hasta el 50 % del precio del contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 301.2 LCSP permite incrementar las unidades hasta el 10 % del precio del contrato, por remisión al art. 205.2.c).3.º, sin expediente de modificación, siempre que lo prevea el pliego y conste la financiación en el expediente originario.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 301.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-13"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-018",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En el contrato de suministro, por las pérdidas, averías o perjuicios ocasionados en los bienes antes de su entrega a la Administración:",
+    "opciones": [
+      "El adjudicatario tiene derecho a indemnización si se deben a fuerza mayor",
+      "Responde siempre la Administración, una vez formalizado el contrato",
+      "El adjudicatario no tiene derecho a indemnización, salvo que la Administración hubiere incurrido en mora al recibirlos",
+      "El riesgo se reparte por mitad entre ambas partes, salvo pacto en contrario"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 300.2 LCSP niega al adjudicatario, cualquiera que sea el tipo de suministro, el derecho a indemnización por pérdidas o averías anteriores a la entrega, salvo mora de la Administración al recibir los bienes.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 300.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-12"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-019",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En relación con los contratos de servicios, la LCSP establece que:",
+    "opciones": [
+      "Pueden utilizarse para contratar personal cuando se tramiten como contratos menores",
+      "A su extinción, el personal que haya realizado los trabajos se consolida como personal de la entidad contratante si ha prestado servicios más de tres años",
+      "La entidad contratante no podrá en ningún caso instrumentar la contratación de personal a través de ellos, incluidos los que se tramiten como contratos menores",
+      "Los empleados de la Administración pueden ejercer sobre el personal de la contratista las facultades propias del empresario"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 308.2 LCSP prohíbe en todo caso instrumentar la contratación de personal mediante contratos de servicios, incluidos los menores, y excluye la consolidación de ese personal a la extinción del contrato.",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 308.2",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-20"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T33-020",
+    "bloque": "IV",
+    "tema": 33,
+    "enunciado": "En un contrato de servicios, si el órgano de contratación desiste una vez iniciada la prestación, el contratista tiene derecho a percibir, por todos los conceptos y en concepto de beneficio industrial:",
+    "opciones": [
+      "El 6 % del precio de adjudicación de los servicios dejados de prestar, IVA excluido",
+      "El 3 % del precio de adjudicación del contrato, IVA excluido",
+      "El 6 % del precio de adjudicación del contrato completo, IVA incluido",
+      "El 10 % del precio de los servicios dejados de prestar"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 313.3 LCSP reconoce el 6 % del precio de adjudicación de los servicios dejados de prestar en los supuestos de su apartado 1.b) (desistimiento tras el inicio o suspensión de más de ocho meses); el 3 % corresponde a los supuestos de las letras a) y c).",
+    "cita": {
+      "norma": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público",
+      "articulo": "art. 313.3",
+      "boe_id": "BOE-A-2017-12902",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902#a3-25"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-001",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "¿Cuál de los siguientes supuestos queda fuera del ámbito de la Ley de Expropiación Forzosa?",
+    "opciones": [
+      "La ocupación temporal de bienes de un particular, cuando se acuerde imperativamente por la Administración",
+      "Las ventas forzosas de la legislación especial sobre abastecimientos, comercio exterior y divisas",
+      "La mera cesación del ejercicio de un derecho o interés patrimonial legítimo, acordada imperativamente",
+      "El arrendamiento forzoso de bienes de un particular, cuando se acuerde imperativamente por la Administración"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 1.1 LEF incluye cualquier privación singular acordada imperativamente, ya implique venta, permuta, censo, arrendamiento, ocupación temporal o mera cesación de su ejercicio; el art. 1.2 excluye las ventas forzosas de la legislación sobre abastecimientos, comercio exterior y divisas.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 1",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#aprimero"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-002",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Según la Ley de Expropiación Forzosa, ¿quién puede ser beneficiario de la expropiación?",
+    "opciones": [
+      "Por interés social, solo las entidades y concesionarios a los que la ley reconozca esa condición; por utilidad pública, cualquier persona que cumpla los requisitos de la ley especial",
+      "Únicamente el Estado, la Provincia y el Municipio, tanto en las expropiaciones por utilidad pública como en las de interés social",
+      "Cualquier persona natural o jurídica, tanto por utilidad pública como por interés social, sin necesidad de reconocimiento legal",
+      "Por utilidad pública, las entidades y concesionarios legalmente reconocidos; por interés social, además, cualquier persona que reúna los requisitos de la ley especial"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 2 LEF reserva al Estado, la Provincia y el Municipio la potestad de acordar la expropiación, pero admite como beneficiarios a entidades y concesionarios legalmente reconocidos (utilidad pública) y, por interés social, a cualquier persona que cumpla la ley especial.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 2",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#asegundo"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-003",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "El Reglamento de la Ley de Expropiación Forzosa define al sujeto que representa el interés público o social para cuya realización está autorizado a instar de la Administración expropiante el ejercicio de la potestad expropiatoria, y que adquiere el bien o derecho expropiados, como:",
+    "opciones": [
+      "Expropiante",
+      "Expropiado",
+      "Beneficiario",
+      "Interesado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 3.1 del Reglamento distingue al expropiante (titular de la potestad), al beneficiario (quien insta su ejercicio y adquiere el bien) y al expropiado (propietario o titular de derechos sobre la cosa).",
+    "cita": {
+      "norma": "Decreto de 26 de abril de 1957 por el que se aprueba el Reglamento de la Ley de Expropiación Forzosa",
+      "articulo": "art. 3.1",
+      "boe_id": "BOE-A-1957-7998",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1957-7998#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-004",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "En relación con la expropiación de inmuebles, la utilidad pública se entiende implícita:",
+    "opciones": [
+      "En todos los planes de obras y servicios del Estado, Provincia y Municipio",
+      "Solo cuando la declare una ley aprobada en Cortes, de forma expresa y singular, para cada caso concreto",
+      "En todos los planes de obras y servicios de cualquier Administración, siempre que los ratifique el Consejo de Ministros",
+      "Únicamente en los proyectos de obras de la Administración General del Estado aprobados por el Consejo de Ministros"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 10 LEF entiende implícita la utilidad pública en los planes de obras y servicios del Estado, Provincia y Municipio; en los demás casos en que una ley la declare genéricamente se requiere acuerdo del Consejo de Ministros, y en los no previstos, una ley (art. 11).",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 10",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#adiez"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-005",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Cuando se trate de bienes muebles, la declaración de utilidad pública a efectos expropiatorios deberá hacerse:",
+    "opciones": [
+      "Por acuerdo del Consejo de Ministros en todo caso, a propuesta del ministerio competente por razón de la materia",
+      "Por orden del ministerio competente, salvo que una ley disponga expresamente otra cosa para esa clase de bienes",
+      "De forma implícita, mediante la aprobación del correspondiente plan de obras y servicios del Estado, Provincia o Municipio",
+      "Mediante ley expresa y singular en cada caso, salvo que una ley haya autorizado la expropiación de una categoría especial de bienes, en que basta acuerdo del Consejo de Ministros"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 12 LEF exige ley expresa y singular para los bienes muebles, salvo que una ley autorice la expropiación de una categoría especial de bienes, supuesto en que basta el acuerdo del Consejo de Ministros.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 12",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#adoce"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-006",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "En el procedimiento expropiatorio general, el plazo de información pública sobre la relación de bienes y derechos y el plazo máximo para resolver sobre la necesidad de la ocupación son, respectivamente:",
+    "opciones": [
+      "Veinte días y quince días",
+      "Diez días y veinte días",
+      "Quince días y veinte días",
+      "Quince días y un mes"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 18.1 LEF fija una información pública de quince días y el art. 20 obliga a resolver sobre la necesidad de la ocupación en el plazo máximo de veinte días.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "arts. 18.1 y 20",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#adieciocho"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-007",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "¿Qué acto inicia el expediente expropiatorio?",
+    "opciones": [
+      "La declaración de utilidad pública o interés social",
+      "El acuerdo de necesidad de ocupación",
+      "El requerimiento a los propietarios para que presenten la hoja de aprecio",
+      "La apertura de la información pública sobre la relación de bienes"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 21.1 LEF dispone que el acuerdo de necesidad de ocupación inicia el expediente expropiatorio; la declaración de utilidad pública es un presupuesto previo (art. 9).",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 21.1",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#aveintiuno"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-008",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Sobre la adquisición por mutuo acuerdo de los bienes objeto de expropiación, señale la respuesta correcta:",
+    "opciones": [
+      "Solo cabe antes de que se inicie la pieza separada de justiprecio; después, el justo precio debe fijarlo necesariamente el Jurado",
+      "Si no se alcanza en quince días, se sigue el procedimiento de justiprecio, pero cabe en cualquier estado posterior",
+      "Si no se alcanza en el plazo de un mes desde el acuerdo de necesidad de ocupación, ya no es posible en ninguna fase posterior",
+      "Requiere en todo caso la aprobación del Jurado Provincial de Expropiación, que verifica que el precio convenido no es lesivo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 24 LEF concede quince días para el acuerdo amistoso y permite alcanzarlo en cualquier estado posterior de la tramitación, dando por concluido el expediente.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 24",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#aveinticuatro"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-009",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "En la fijación del justiprecio, el propietario dispone de un plazo para presentar su hoja de aprecio y, si la Administración la rechaza y le notifica la suya, de otro plazo para aceptarla o rechazarla. Esos plazos son, respectivamente:",
+    "opciones": [
+      "Veinte días y diez días",
+      "Diez días y veinte días",
+      "Quince días y quince días",
+      "Veinte días y veinte días"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 29.1 LEF da al propietario veinte días para presentar la hoja de aprecio; la Administración tiene igual plazo de veinte días para aceptarla o rechazarla, y el propietario, diez días para aceptar o rechazar la hoja de la Administración (art. 30).",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "arts. 29 y 30",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#atreinta"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-010",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Sobre la resolución del Jurado Provincial de Expropiación en materia de justiprecio, señale la respuesta correcta:",
+    "opciones": [
+      "Es una propuesta de justiprecio que debe ser aprobada por el Ministro del departamento expropiante",
+      "Es recurrible en alzada ante el Ministerio correspondiente, con carácter previo a la vía contencioso-administrativa",
+      "Decide ejecutoriamente el justo precio y pone fin a la vía administrativa; contra ella solo cabe recurso contencioso",
+      "Solo debe motivarse cuando se aparte de la hoja de aprecio formulada por la Administración o por el propietario"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 34 LEF atribuye al Jurado la decisión ejecutoria sobre el justo precio, y el art. 35 exige que sea siempre motivada y dispone que ultima la vía gubernativa, procediendo solo el recurso contencioso-administrativo.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "arts. 34 y 35",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#atreintaycinco"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-011",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "En todos los casos de expropiación se abona al expropiado, además del justo precio, un premio de afección del:",
+    "opciones": [
+      "Tres por ciento",
+      "Diez por ciento",
+      "Cinco por ciento",
+      "Veinte por ciento"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 47 LEF fija el premio de afección en un cinco por ciento del justo precio, en todos los casos de expropiación.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 47",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acuarentasiete"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-012",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Si transcurren seis meses desde la iniciación legal del expediente expropiatorio sin haberse determinado por resolución definitiva el justo precio:",
+    "opciones": [
+      "La Administración culpable de la demora abona el interés legal del justo precio hasta que este se determine",
+      "El expropiado puede exigir la retasación de los bienes conforme a los criterios de valoración vigentes en ese momento",
+      "Caduca el expediente y debe iniciarse uno nuevo, con una nueva declaración de necesidad de ocupación de los bienes",
+      "El beneficiario debe abonar un recargo del cinco por ciento sobre el justo precio, además del premio de afección"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 56 LEF impone a la Administración culpable de la demora el pago del interés legal del justo precio, liquidado con efectos retroactivos; la retasación es una figura distinta, ligada a la falta de pago durante cuatro años (art. 58).",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 56",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acincuentayseis"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-013",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Una vez determinado el justo precio, ¿en qué plazo debe pagarse y desde cuándo devenga intereses a favor del expropiado?",
+    "opciones": [
+      "En el plazo máximo de tres meses; devenga el interés legal desde que transcurre ese plazo y hasta el pago",
+      "En el plazo máximo de seis meses; devenga el interés legal desde la fecha de la resolución del Jurado Provincial",
+      "En el plazo máximo de un año; devenga el interés legal desde que transcurren seis meses desde su determinación",
+      "En el plazo máximo de seis meses; devenga el interés legal desde que transcurren esos seis meses hasta su pago"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 48.1 LEF fija un plazo máximo de seis meses para el pago y el art. 57 dispone que el justo precio devenga el interés legal desde que transcurren esos seis meses hasta que se paga.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "arts. 48.1 y 57",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acincuentaysiete"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-014",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Procede evaluar de nuevo los bienes o derechos expropiados (retasación) cuando:",
+    "opciones": [
+      "Transcurran dos años sin que se pague o consigne el justo precio",
+      "Transcurran cuatro años sin que se pague o consigne el justo precio, aunque después se haya efectuado el pago",
+      "Transcurran cuatro años sin que se pague o consigne el justo precio, salvo que ya se haya efectuado el pago o la consignación",
+      "El justo precio fijado difiera en más de una sexta parte del valor de mercado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 58 LEF, en la redacción dada por la Ley 17/2012, fija el plazo en cuatro años y excluye la retasación si ya se ha efectuado el pago o la consignación, aunque haya transcurrido ese plazo.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 58",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acincuentayocho"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-015",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "La declaración de urgente ocupación de los bienes afectados por una expropiación corresponde:",
+    "opciones": [
+      "Al Ministro del departamento expropiante, previo informe del Jurado Provincial de Expropiación",
+      "Al Consejo de Ministros, y en el expediente debe figurar la oportuna retención de crédito",
+      "Al Delegado del Gobierno en la Comunidad Autónoma, sin necesidad de retención de crédito previa",
+      "Al Consejo de Ministros, pero solo antes de que se haya declarado la necesidad de ocupación de los bienes"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 52 LEF atribuye la declaración de urgencia al Consejo de Ministros, exige la retención de crédito en el expediente y permite hacerla en cualquier momento, entendiéndose cumplido el trámite de necesidad de ocupación.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 52",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acincuentaydos"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-016",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Si la Administración no ha notificado nada al expropiado, este podrá ejercer el derecho de reversión cuando, desde la toma de posesión del bien, hayan transcurrido sin iniciarse la ejecución de la obra o la implantación del servicio:",
+    "opciones": [
+      "Dos años",
+      "Diez años",
+      "Veinte años",
+      "Cinco años"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 54.3.b) LEF fija cinco años sin iniciar la obra; los dos años se refieren a la suspensión de la ejecución, los diez a la afectación prolongada que excluye la reversión y los veinte al exceso de expropiación o la desafectación.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 54.3",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acincuentaycuatro"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-017",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Si la Administración ocupa o intenta ocupar un bien sin haber cumplido los requisitos sustanciales de declaración de utilidad pública o interés social, necesidad de ocupación y previo pago o depósito, el interesado podrá utilizar, aparte de los demás medios legales procedentes:",
+    "opciones": [
+      "Los interdictos de retener y recobrar, para que los jueces le amparen y le reintegren en su posesión",
+      "Únicamente el recurso de alzada ante el Ministerio correspondiente, que tendrá efectos suspensivos",
+      "Solo la reclamación de responsabilidad patrimonial, una vez consumada la ocupación de los bienes",
+      "Únicamente el recurso potestativo de reposición ante el órgano expropiante, en el plazo de un mes desde la ocupación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 125 LEF permite al interesado utilizar los interdictos de retener y recobrar, aparte de los demás medios legales procedentes, cuando la Administración ocupa sin cumplir esos requisitos sustanciales.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 125",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acientoveinticinco"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-018",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Cuando el recurso contencioso-administrativo contra el acuerdo sobre el justo precio se funda en lesión, esta exige que la cantidad fijada sea inferior o superior a la alegada por el recurrente en más de:",
+    "opciones": [
+      "Una cuarta parte",
+      "Una sexta parte",
+      "Una décima parte",
+      "Un tercio"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 126.2 LEF exige que el justo precio fijado difiera en más de una sexta parte del alegado por el recurrente; según el art. 126.3, el recurso puede fundarse también en vicio sustancial de forma o en infracción de la Ley.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 126.2",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acientoveintiseis"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-019",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "Ante una ocupación material por la Administración que constituya vía de hecho, si el interesado NO formula requerimiento previo, el plazo para interponer recurso contencioso-administrativo es de:",
+    "opciones": [
+      "Diez días desde la terminación del plazo de requerimiento",
+      "Dos meses desde el día siguiente a la notificación",
+      "Veinte días desde el día en que se inició la actuación administrativa en vía de hecho",
+      "Seis meses desde que se inició la actuación administrativa en vía de hecho, por asimilarse a un acto presunto"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 30 LJCA permite el requerimiento previo, que es potestativo; el art. 46.3 fija diez días tras el plazo del requerimiento y, si no hubo requerimiento, veinte días desde que se inició la vía de hecho.",
+    "cita": {
+      "norma": "Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa",
+      "articulo": "arts. 30 y 46.3",
+      "boe_id": "BOE-A-1998-16718",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718#a46"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T35-020",
+    "bloque": "IV",
+    "tema": 35,
+    "enunciado": "En la ocupación temporal regulada en la Ley de Expropiación Forzosa, las viviendas:",
+    "opciones": [
+      "Pueden ser ocupadas temporalmente si la obra para la que se precisan ha sido declarada de utilidad pública",
+      "Están exceptuadas de la ocupación temporal; si es necesario franquearlas, se requiere permiso expreso del morador",
+      "Solo pueden ocuparse temporalmente previa autorización del Consejo de Ministros y audiencia previa de su morador",
+      "Pueden ocuparse por un plazo máximo de seis meses, previo depósito de la indemnización que corresponda"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 109 LEF exceptúa las viviendas de la ocupación temporal y de la imposición de servidumbres, y exige el permiso expreso del morador cuando su franqueamiento sea necesario.",
+    "cita": {
+      "norma": "Ley de 16 de diciembre de 1954 sobre expropiación forzosa",
+      "articulo": "art. 109",
+      "boe_id": "BOE-A-1954-15431",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1954-15431#acientonueve"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-001",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Según la Ley del Patrimonio de las Administraciones Públicas, ¿cuál de los siguientes elementos NO se entiende incluido en el patrimonio de las Administraciones públicas?",
+    "opciones": [
+      "Los derechos de arrendamiento de los que sea titular la Administración",
+      "Los créditos y demás recursos financieros de su hacienda",
+      "Los derechos de propiedad incorporal",
+      "Los bienes muebles destinados a la decoración de dependencias oficiales"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 3.2 LPAP excluye del patrimonio el dinero, los valores, los créditos y los demás recursos financieros de la hacienda; los arrendamientos y la propiedad incorporal son bienes patrimoniales (art. 7.2) y los muebles de decoración, demaniales (art. 66.2.e).",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 3.2",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a3"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-002",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Un inmueble de titularidad de la Administración General del Estado en el que se alojan las oficinas de un ministerio tiene la consideración de:",
+    "opciones": [
+      "Bien patrimonial, salvo que haya sido afectado expresamente por ley",
+      "Bien patrimonial afectado, sujeto al Derecho privado en cuanto a su administración",
+      "Bien de dominio público, solo si así consta en el Inventario General de Bienes y Derechos del Estado",
+      "Bien de dominio público en todo caso"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 5.3 LPAP considera en todo caso de dominio público los inmuebles de la AGE o de sus organismos públicos en que se alojen servicios, oficinas o dependencias de sus órganos o de los órganos constitucionales.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 5.3",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a5"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-003",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "¿Cuál de los siguientes bienes NO menciona expresamente el artículo 132.2 de la Constitución como bien de dominio público estatal en todo caso?",
+    "opciones": [
+      "La zona marítimo-terrestre",
+      "El mar territorial",
+      "Las aguas continentales superficiales",
+      "Los recursos naturales de la zona económica y la plataforma continental"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 132.2 CE menciona la zona marítimo-terrestre, las playas, el mar territorial y los recursos naturales de la zona económica y la plataforma continental; la demanialidad de otros bienes depende de lo que determine la ley. El art. 5.2 LPAP remite a ese precepto.",
+    "cita": {
+      "norma": "Constitución Española",
+      "articulo": "art. 132.2",
+      "boe_id": "BOE-A-1978-31229",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a132"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-004",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "¿Cuál de los siguientes es un principio de gestión propio de los bienes y derechos demaniales, y no de los patrimoniales, en la Ley 33/2003?",
+    "opciones": [
+      "Identificación y control a través de inventarios o registros adecuados",
+      "Eficacia y rentabilidad en la explotación de los bienes",
+      "Publicidad, transparencia, concurrencia y objetividad en la adquisición, explotación y enajenación",
+      "Dedicación preferente al uso común frente a su uso privativo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 6.d) LPAP recoge para los demaniales la dedicación preferente al uso común; la eficacia y rentabilidad y la publicidad y concurrencia son principios de los bienes patrimoniales (art. 8.1), y la identificación mediante inventarios es común a ambos.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "arts. 6 y 8",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a6"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-005",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "De los siguientes bienes y derechos de la Administración General del Estado, ¿cuál tiene en todo caso la consideración de patrimonial?",
+    "opciones": [
+      "Las acciones y participaciones en el capital de sociedades mercantiles",
+      "El inmueble en que se aloja la sede de un organismo público estatal",
+      "Los bienes muebles adquiridos para la decoración de dependencias oficiales",
+      "Los bienes adquiridos por expropiación forzosa para una obra pública"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 7.2 LPAP califica en todo caso como patrimoniales los valores y títulos representativos de acciones y participaciones en sociedades mercantiles; los otros tres son demaniales por los arts. 5.3 y 66.2, letras c) y e).",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 7.2",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a7"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-006",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "En cuanto al régimen de disponibilidad de los bienes y derechos patrimoniales de las Administraciones públicas, señale la respuesta correcta:",
+    "opciones": [
+      "Son inalienables mientras no se acuerde su desafectación",
+      "Pueden ser objeto de prescripción adquisitiva por terceros de acuerdo con el Código Civil y las leyes especiales",
+      "Son inembargables en todo caso, cualquiera que sea su destino",
+      "Solo pueden enajenarse mediante ley"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 30.2 LPAP permite enajenarlos con el procedimiento y requisitos legales y admite su prescripción adquisitiva; solo son inembargables en los supuestos del art. 30.3, por ejemplo cuando están materialmente afectados a un servicio público.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 30.2",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a30"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-007",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Las entidades públicas empresariales dependientes de la Administración General del Estado pueden ejercer las potestades de investigación, deslinde, recuperación de oficio y desahucio administrativo:",
+    "opciones": [
+      "Para la defensa de todos los bienes de su patrimonio",
+      "Solo para la defensa de sus bienes patrimoniales",
+      "Solo para la defensa de bienes que tengan el carácter de demaniales",
+      "En ningún caso, pues estas potestades corresponden exclusivamente a la Dirección General del Patrimonio del Estado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 41.3 LPAP limita el ejercicio de estas potestades por las entidades públicas empresariales a la defensa de bienes que tengan el carácter de demaniales.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 41.3",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a41"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-008",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Si se trata de recuperar en vía administrativa la posesión de bienes patrimoniales usurpados:",
+    "opciones": [
+      "La potestad puede ejercitarse en cualquier tiempo, igual que respecto de los demaniales",
+      "La iniciación del procedimiento debe notificarse antes de que transcurra un año desde el día siguiente al de la usurpación; pasado ese plazo hay que acudir al orden jurisdiccional civil",
+      "El procedimiento debe iniciarse en el plazo de seis meses desde que la Administración tenga conocimiento de la usurpación",
+      "La recuperación debe instarse siempre ante el orden jurisdiccional contencioso-administrativo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 55.3 LPAP exige notificar la iniciación antes de un año desde el día siguiente a la usurpación; para los bienes demaniales la potestad puede ejercitarse en cualquier tiempo (art. 55.2).",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 55",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a55"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-009",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "En el procedimiento de recuperación posesoria, comprobada la usurpación, se requiere al ocupante para que cese en su actuación en un plazo no superior a ocho días. En caso de resistencia al desalojo, ¿qué multas coercitivas pueden imponerse?",
+    "opciones": [
+      "Hasta el 10 % del valor de los bienes ocupados, por una sola vez",
+      "Hasta el 5 % del valor de los bienes ocupados, reiteradas por períodos de quince días",
+      "Hasta el 5 % del valor de los bienes ocupados, reiteradas por períodos de ocho días hasta que se produzca el desalojo",
+      "Hasta 3.000 euros, reiteradas mensualmente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 56 LPAP prevé un requerimiento con plazo no superior a ocho días y, en caso de resistencia, multas coercitivas de hasta el 5 % del valor de los bienes ocupados, reiteradas por períodos de ocho días.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 56",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a56"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-010",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Una vez iniciado el procedimiento administrativo de deslinde de un inmueble de la Administración, y mientras dure su tramitación:",
+    "opciones": [
+      "No podrá instarse procedimiento judicial con igual pretensión",
+      "El particular colindante podrá instar en paralelo la acción de deslinde ante el orden civil",
+      "Queda suspendido el uso común del bien",
+      "Solo podrá continuarse si el colindante presta su conformidad"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 50.2 LPAP impide instar un procedimiento judicial con igual pretensión mientras dure la tramitación del deslinde administrativo.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 50.2",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a50"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-011",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "¿Cuál de los siguientes hechos o actos NO figura expresamente entre los que la Ley 33/2003 equipara, en sus efectos, a la afectación expresa?",
+    "opciones": [
+      "La utilización pública, notoria y continuada por la AGE o sus organismos públicos de bienes de su titularidad para un servicio público o un uso general",
+      "La adquisición de bienes o derechos por expropiación forzosa",
+      "La inclusión del bien en el Inventario General de Bienes y Derechos del Estado",
+      "La adquisición de los bienes muebles necesarios para el desenvolvimiento de los servicios públicos"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 66.2 LPAP equipara a la afectación expresa la utilización pública, notoria y continuada, la usucapión, la expropiación, la aprobación de planes o proyectos por el Consejo de Ministros y la adquisición de muebles para los servicios públicos; la inclusión en el inventario no figura en esa lista.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 66.2",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a66"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-012",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "El uso privativo de bienes de dominio público que se efectúe únicamente con instalaciones desmontables o bienes muebles está sujeto a:",
+    "opciones": [
+      "Concesión en todo caso",
+      "Autorización o, si la duración excede de cuatro años, a concesión",
+      "Autorización en todo caso, cualquiera que sea su duración",
+      "Autorización o, si la duración excede de dos años, a concesión"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 86.2 LPAP somete el aprovechamiento especial y el uso privativo con instalaciones desmontables o muebles a autorización o, si su duración excede de cuatro años, a concesión; el uso privativo con obras o instalaciones fijas requiere concesión (art. 86.3).",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 86",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a86"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-013",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "El plazo máximo de duración, incluidas las prórrogas, de las autorizaciones y de las concesiones sobre bienes de dominio público es, respectivamente, salvo normas especiales:",
+    "opciones": [
+      "Cuatro años y setenta y cinco años",
+      "Cinco años y noventa y nueve años",
+      "Cuatro años y cincuenta años",
+      "Dos años y setenta y cinco años"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 92.3 LPAP fija en cuatro años la duración máxima de las autorizaciones y el art. 93.3 en setenta y cinco años la de las concesiones, salvo que las normas especiales establezcan otra menor.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "arts. 92.3 y 93.3",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a93"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-014",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Puede acordarse la adjudicación directa de un inmueble del Patrimonio del Estado cuando la subasta o el concurso promovidos para su enajenación se hayan declarado desiertos, siempre que no haya transcurrido desde su celebración más de:",
+    "opciones": [
+      "Seis meses",
+      "Dos años",
+      "Un año",
+      "Tres meses"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 137.4.d) LPAP permite la adjudicación directa si la subasta o el concurso quedan desiertos o fallidos, siempre que no haya transcurrido más de un año desde su celebración y en condiciones no inferiores a las anunciadas.",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 137.4.d)",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a137"
+    },
+    "tipo": "plazo_cifra",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-015",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Cuando la cesión gratuita de bienes patrimoniales de la Administración General del Estado tenga por objeto la propiedad del bien, solo podrán ser cesionarios:",
+    "opciones": [
+      "Las comunidades autónomas, las entidades locales y las fundaciones públicas",
+      "Las comunidades autónomas, las entidades locales, las fundaciones públicas y las asociaciones declaradas de utilidad pública",
+      "Las entidades locales y las asociaciones declaradas de utilidad pública",
+      "Cualquier entidad del sector público y los Estados extranjeros en operaciones de mantenimiento de la paz"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 145.4 LPAP limita la cesión de la propiedad a comunidades autónomas, entidades locales y fundaciones públicas; las asociaciones de utilidad pública y los Estados extranjeros solo pueden recibir cesiones de uso (art. 145.1 a 145.3).",
+    "cita": {
+      "norma": "Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas",
+      "articulo": "art. 145.4",
+      "boe_id": "BOE-A-2003-20254",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-20254#a145"
+    },
+    "tipo": "organo",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-016",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Según la Ley 23/1982, tienen la calificación jurídica de bienes del Patrimonio Nacional:",
+    "opciones": [
+      "Los de titularidad de la Corona destinados al uso privado de la Familia Real",
+      "Todos los bienes de valor histórico-artístico de titularidad estatal",
+      "Los bienes de titularidad del Estado afectados al uso y servicio del Rey y de los miembros de la Real Familia para el ejercicio de la alta representación que la Constitución y las leyes les atribuyen",
+      "Los bienes de titularidad del Estado adscritos a la Presidencia del Gobierno"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2 de la Ley 23/1982 define el Patrimonio Nacional por la titularidad estatal y la afectación al uso y servicio del Rey y de la Real Familia para la alta representación; también lo integran los derechos de patronato sobre los Reales Patronatos.",
+    "cita": {
+      "norma": "Ley 23/1982, de 16 de junio, reguladora del Patrimonio Nacional",
+      "articulo": "art. 2",
+      "boe_id": "BOE-A-1982-15230",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-15230#asegundo"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-017",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "¿Cuál de los siguientes bienes NO figura en la enumeración de bienes que integran el Patrimonio Nacional?",
+    "opciones": [
+      "El Palacio de la Almudaina, en Palma de Mallorca",
+      "El Palacio de Pedralbes, en Barcelona",
+      "Los Palacios Reales de la Granja y de Riofrío",
+      "El Palacio Real de Aranjuez y la Casita del Labrador"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4 de la Ley 23/1982 enumera, entre otros, el Palacio Real de Oriente, Aranjuez, El Escorial, La Granja y Riofrío, El Pardo, La Zarzuela y la Almudaina; el Palacio de Pedralbes no figura en esa enumeración.",
+    "cita": {
+      "norma": "Ley 23/1982, de 16 de junio, reguladora del Patrimonio Nacional",
+      "articulo": "art. 4",
+      "boe_id": "BOE-A-1982-15230",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-15230#acuao"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-018",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "En relación con el régimen jurídico de los bienes del Patrimonio Nacional, señale la respuesta correcta:",
+    "opciones": [
+      "Son inalienables, imprescriptibles e inembargables, y pueden desafectarse a propuesta del Consejo de Administración cuando hayan dejado de cumplir sus finalidades, salvo los de valor histórico-artístico",
+      "Son inalienables e imprescriptibles, pero embargables cuando no estén afectados al uso de la Corona",
+      "Se rigen supletoriamente por el Derecho privado y se inscriben en el Registro de la Propiedad a nombre de la Corona",
+      "Pueden desafectarse cualquiera que sea su valor, por acuerdo del Consejo de Administración"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 6.Dos de la Ley 23/1982 los declara inalienables, imprescriptibles e inembargables e inscribibles como de titularidad estatal; el art. 8.Dos.k) atribuye al Consejo de Administración la propuesta de desafectación al Gobierno, excluyendo en todo caso los bienes de valor histórico-artístico.",
+    "cita": {
+      "norma": "Ley 23/1982, de 16 de junio, reguladora del Patrimonio Nacional",
+      "articulo": "arts. 6 y 8",
+      "boe_id": "BOE-A-1982-15230",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-15230#asexto"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-019",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "Según el Reglamento de Bienes de las Entidades Locales, los bienes comunales:",
+    "opciones": [
+      "Son bienes patrimoniales cuyo aprovechamiento corresponde al común de los vecinos y pueden pertenecer a cualquier entidad local",
+      "Son bienes de dominio público cuyo aprovechamiento corresponde al común de los vecinos y pueden pertenecer a los municipios, las provincias y las entidades locales menores",
+      "Son bienes de propios que pueden constituir fuentes de ingresos para el erario de la entidad",
+      "Son bienes de dominio público cuyo aprovechamiento corresponde al común de los vecinos y solo pueden pertenecer a los municipios y a las entidades locales menores"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 2.3 y 2.4 del Reglamento de Bienes los define como bienes de dominio público de aprovechamiento vecinal que solo pueden pertenecer a los municipios y a las entidades locales menores; el art. 80.1 LBRL los declara inalienables, inembargables, imprescriptibles y no sujetos a tributo.",
+    "cita": {
+      "norma": "Real Decreto 1372/1986, de 13 de junio, por el que se aprueba el Reglamento de Bienes de las Entidades Locales",
+      "articulo": "art. 2",
+      "boe_id": "BOE-A-1986-17958",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958#art2"
+    },
+    "tipo": "concepto",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  },
+  {
+    "id": "T36-020",
+    "bloque": "IV",
+    "tema": 36,
+    "enunciado": "El aprovechamiento y disfrute de los bienes comunales se efectuará, con carácter preferente, en régimen de:",
+    "opciones": [
+      "Adjudicación mediante precio, en subasta con preferencia de los vecinos",
+      "Explotación común o cultivo colectivo",
+      "Adjudicación por lotes o suertes",
+      "Aprovechamiento peculiar, según costumbre o reglamentación local"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 94 del Reglamento de Bienes establece como regla la explotación común o cultivo colectivo; solo si es impracticable se acude al aprovechamiento peculiar o a la adjudicación por lotes, y en último término a la adjudicación mediante precio.",
+    "cita": {
+      "norma": "Real Decreto 1372/1986, de 13 de junio, por el que se aprueba el Reglamento de Bienes de las Entidades Locales",
+      "articulo": "art. 94",
+      "boe_id": "BOE-A-1986-17958",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-17958#art94"
+    },
+    "tipo": "literal",
+    "origen": "propia",
+    "estado": "piloto_sin_calibrar",
+    "fecha_verificacion": "2026-11-29"
+  }
+]
